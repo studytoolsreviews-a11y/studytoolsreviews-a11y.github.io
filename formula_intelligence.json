@@ -1,70 +1,81 @@
 {
   "framework": "The YouTube Formula (Derral Eves) + 2026 Shorts Retention OS",
-  "avg_catalog_formula_score": 97.2,
+  "avg_catalog_formula_score": 84.1,
   "adaptive_buckets": {
-    "updated_at": "2026-11-22T21:53:30Z",
-    "channel_median_views": 23.5,
+    "updated_at": "2026-11-27T17:27:14Z",
+    "channel_median_views": 19.0,
     "recommended_focus_bucket": "mind_traps",
     "weights": {
-      "mind_traps": 0.3145,
-      "decision_paradoxes": 0.2675,
-      "money_math_traps": 0.1937,
-      "ai_system_secrets": 0.2243
+      "mind_traps": 0.3381,
+      "decision_paradoxes": 0.2844,
+      "money_math_traps": 0.1775,
+      "ai_system_secrets": 0.2
     },
     "buckets": {
       "mind_traps": {
         "label": "Psychology & Mind Traps",
         "playlist": "MindTrap 3D: Psychology & Mind Traps",
         "videos_count": 11,
-        "total_views": 641,
-        "avg_views": 71.2,
-        "outlier_x": 3.03,
+        "total_views": 420,
+        "avg_views": 42.0,
+        "outlier_x": 2.21,
         "base_weight": 0.35,
-        "adaptive_weight": 0.3145
+        "adaptive_weight": 0.3381
       },
       "decision_paradoxes": {
         "label": "Decision Paradoxes & Game Theory",
         "playlist": "MindTrap 3D: Decision Paradoxes & Game Theory",
-        "videos_count": 2,
-        "total_views": 295,
-        "avg_views": 147.5,
-        "outlier_x": 6.28,
+        "videos_count": 4,
+        "total_views": 2127,
+        "avg_views": 531.8,
+        "outlier_x": 27.99,
         "base_weight": 0.25,
-        "adaptive_weight": 0.2675
+        "adaptive_weight": 0.2844
       },
       "money_math_traps": {
         "label": "Money Math & Pricing Illusions",
         "playlist": "MindTrap 3D: Money Math & Pricing Illusions",
+        "videos_count": 2,
+        "total_views": 10,
+        "avg_views": 10.0,
+        "outlier_x": 0.53,
+        "base_weight": 0.2,
+        "adaptive_weight": 0.1775
+      },
+      "ai_system_secrets": {
+        "label": "How AI & Algorithms Work",
+        "playlist": "MindTrap 3D: How AI & Algorithms Work",
         "videos_count": 0,
         "total_views": 0,
         "avg_views": 0.0,
         "outlier_x": 1.0,
         "base_weight": 0.2,
-        "adaptive_weight": 0.1937
-      },
-      "ai_system_secrets": {
-        "label": "How AI & Algorithms Work",
-        "playlist": "MindTrap 3D: How AI & Algorithms Work",
-        "videos_count": 1,
-        "total_views": 40,
-        "avg_views": 40.0,
-        "outlier_x": 1.7,
-        "base_weight": 0.2,
-        "adaptive_weight": 0.2243
+        "adaptive_weight": 0.2
       }
     }
   },
   "episode_audits": [
+    {
+      "id": "v8_second_wine",
+      "title": "Never Order the 2nd Cheapest Menu Item",
+      "niche": "mind_traps",
+      "diorama": "decoy_counter",
+      "hook_badge": "NEVER ORDER #2!",
+      "score": 100,
+      "grade": "A+",
+      "title_chars": 38,
+      "est_duration_sec": 35.6
+    },
     {
       "id": "decoy_popcorn",
       "title": "Why the Medium Popcorn Exists (It Is Not For You)",
       "niche": "mind_traps",
       "diorama": "decoy_counter",
       "hook_badge": "THE $6.50 DECOY TRAP",
-      "score": 98,
-      "grade": "A+",
+      "score": 83,
+      "grade": "B",
       "title_chars": 49,
-      "est_duration_sec": 72.5
+      "est_duration_sec": 63.3
     },
     {
       "id": "loss_aversion_scale",
@@ -72,10 +83,10 @@
       "niche": "mind_traps",
       "diorama": "balance_scale",
       "hook_badge": "-$100 HURTS 2X MORE",
-      "score": 100,
-      "grade": "A+",
+      "score": 85,
+      "grade": "A",
       "title_chars": 51,
-      "est_duration_sec": 63.8
+      "est_duration_sec": 55.6
     },
     {
       "id": "supermarket_maze_trap",
@@ -83,10 +94,10 @@
       "niche": "mind_traps",
       "diorama": "supermarket_maze",
       "hook_badge": "THE BACK-WALL MILK TRAP",
-      "score": 98,
-      "grade": "A+",
+      "score": 83,
+      "grade": "B",
       "title_chars": 50,
-      "est_duration_sec": 67.5
+      "est_duration_sec": 58.9
     },
     {
       "id": "jam_choice_overload",
@@ -94,10 +105,10 @@
       "niche": "mind_traps",
       "diorama": "jam_table",
       "hook_badge": "6 JARS BEAT 24 (10X)",
-      "score": 100,
-      "grade": "A+",
+      "score": 85,
+      "grade": "A",
       "title_chars": 39,
-      "est_duration_sec": 64.2
+      "est_duration_sec": 56.0
     },
     {
       "id": "ben_franklin_favor",
@@ -105,10 +116,10 @@
       "niche": "mind_traps",
       "diorama": "balance_scale",
       "hook_badge": "FAVOR WINS ANY RIVAL",
-      "score": 98,
-      "grade": "A+",
+      "score": 83,
+      "grade": "B",
       "title_chars": 44,
-      "est_duration_sec": 72.1
+      "est_duration_sec": 62.9
     },
     {
       "id": "zeigarnik_open_loop",
@@ -116,10 +127,10 @@
       "niche": "mind_traps",
       "diorama": "drip_tank",
       "hook_badge": "THE OPEN-LOOP BRAIN DRAIN",
-      "score": 98,
-      "grade": "A+",
+      "score": 73,
+      "grade": "B",
       "title_chars": 45,
-      "est_duration_sec": 64.6
+      "est_duration_sec": 56.4
     },
     {
       "id": "sunk_cost_trap",
@@ -127,10 +138,10 @@
       "niche": "mind_traps",
       "diorama": "balance_scale",
       "hook_badge": "PAID = TRAPPED BRAIN",
-      "score": 92,
-      "grade": "A+",
+      "score": 77,
+      "grade": "B",
       "title_chars": 46,
-      "est_duration_sec": 69.2
+      "est_duration_sec": 60.4
     },
     {
       "id": "anchoring_first_number",
@@ -138,10 +149,10 @@
       "niche": "mind_traps",
       "diorama": "balance_scale",
       "hook_badge": "1ST NUMBER HIJACKS YOU",
-      "score": 98,
-      "grade": "A+",
+      "score": 83,
+      "grade": "B",
       "title_chars": 47,
-      "est_duration_sec": 67.5
+      "est_duration_sec": 58.9
     },
     {
       "id": "spotlight_effect_ring",
@@ -149,10 +160,10 @@
       "niche": "mind_traps",
       "diorama": "birthday_ring",
       "hook_badge": "NOBODY ACTUALLY NOTICED",
-      "score": 92,
-      "grade": "A+",
+      "score": 67,
+      "grade": "C",
       "title_chars": 44,
-      "est_duration_sec": 64.6
+      "est_duration_sec": 56.4
     },
     {
       "id": "ikea_effort_bias",
@@ -160,10 +171,10 @@
       "niche": "mind_traps",
       "diorama": "decoy_counter",
       "hook_badge": "EFFORT = FAKE VALUE",
-      "score": 92,
-      "grade": "A+",
+      "score": 67,
+      "grade": "C",
       "title_chars": 50,
-      "est_duration_sec": 63.3
+      "est_duration_sec": 55.3
     },
     {
       "id": "bystander_crowd_trap",
@@ -171,10 +182,10 @@
       "niche": "mind_traps",
       "diorama": "birthday_ring",
       "hook_badge": "BIG CROWD = ZERO HELP",
-      "score": 92,
-      "grade": "A+",
+      "score": 77,
+      "grade": "B",
       "title_chars": 49,
-      "est_duration_sec": 61.7
+      "est_duration_sec": 53.8
     },
     {
       "id": "mere_exposure_loop",
@@ -182,10 +193,10 @@
       "niche": "mind_traps",
       "diorama": "slot_scroll",
       "hook_badge": "REPEATED = TRUSTED",
-      "score": 92,
-      "grade": "A+",
+      "score": 67,
+      "grade": "C",
       "title_chars": 49,
-      "est_duration_sec": 62.5
+      "est_duration_sec": 54.5
     },
     {
       "id": "halo_first_impression",
@@ -193,10 +204,10 @@
       "niche": "mind_traps",
       "diorama": "balance_scale",
       "hook_badge": "1 TRAIT BLINDS YOUR BRAIN",
-      "score": 98,
-      "grade": "A+",
+      "score": 73,
+      "grade": "B",
       "title_chars": 50,
-      "est_duration_sec": 59.6
+      "est_duration_sec": 52.0
     },
     {
       "id": "baader_meinhof_illusion",
@@ -204,10 +215,32 @@
       "niche": "mind_traps",
       "diorama": "supermarket_maze",
       "hook_badge": "1 CAR = EVERYWHERE NOW",
+      "score": 77,
+      "grade": "B",
+      "title_chars": 53,
+      "est_duration_sec": 52.4
+    },
+    {
+      "id": "v8_bat_ball_110",
+      "title": "90% Fail This $1.10 Math Test",
+      "niche": "decision_paradoxes",
+      "diorama": "balance_scale",
+      "hook_badge": "$1.10 = NOT 10¢?!",
       "score": 92,
       "grade": "A+",
-      "title_chars": 53,
-      "est_duration_sec": 60.0
+      "title_chars": 29,
+      "est_duration_sec": 37.8
+    },
+    {
+      "id": "v8_braess_road",
+      "title": "Why Deleting a Road Fixes Traffic",
+      "niche": "decision_paradoxes",
+      "diorama": "traffic_bridge",
+      "hook_badge": "NEW ROAD = WORSE JAM",
+      "score": 98,
+      "grade": "A+",
+      "title_chars": 33,
+      "est_duration_sec": 34.2
     },
     {
       "id": "monty_hall_trap",
@@ -215,10 +248,10 @@
       "niche": "decision_paradoxes",
       "diorama": "monty_doors",
       "hook_badge": "SWITCHING DOUBLES ODDS",
-      "score": 100,
-      "grade": "A+",
+      "score": 85,
+      "grade": "A",
       "title_chars": 50,
-      "est_duration_sec": 65.4
+      "est_duration_sec": 57.1
     },
     {
       "id": "birthday_paradox_ring",
@@ -226,10 +259,10 @@
       "niche": "decision_paradoxes",
       "diorama": "birthday_ring",
       "hook_badge": "23 PEOPLE = 50% MATCH",
-      "score": 100,
-      "grade": "A+",
+      "score": 85,
+      "grade": "A",
       "title_chars": 49,
-      "est_duration_sec": 59.6
+      "est_duration_sec": 52.0
     },
     {
       "id": "braess_traffic_paradox",
@@ -237,10 +270,10 @@
       "niche": "decision_paradoxes",
       "diorama": "traffic_bridge",
       "hook_badge": "NEW ROADS = MORE TRAFFIC",
-      "score": 100,
-      "grade": "A+",
+      "score": 85,
+      "grade": "A",
       "title_chars": 43,
-      "est_duration_sec": 62.5
+      "est_duration_sec": 54.5
     },
     {
       "id": "cobra_effect_incentives",
@@ -248,10 +281,43 @@
       "niche": "decision_paradoxes",
       "diorama": "balance_scale",
       "hook_badge": "WRONG METRIC BACKFIRES",
+      "score": 83,
+      "grade": "B",
+      "title_chars": 48,
+      "est_duration_sec": 52.4
+    },
+    {
+      "id": "v8_penny_million",
+      "title": "Would You Take $1M or 1¢ Doubled?",
+      "niche": "money_math_traps",
+      "diorama": "coin_compound",
+      "hook_badge": "1¢ BEATS $1,000,000?!",
       "score": 98,
       "grade": "A+",
-      "title_chars": 48,
-      "est_duration_sec": 60.0
+      "title_chars": 33,
+      "est_duration_sec": 34.5
+    },
+    {
+      "id": "v8_shrink_3mm",
+      "title": "How 3 Millimeters Steals 20% of Food",
+      "niche": "money_math_traps",
+      "diorama": "shrink_box",
+      "hook_badge": "3MM = 20% GONE",
+      "score": 100,
+      "grade": "A+",
+      "title_chars": 36,
+      "est_duration_sec": 34.2
+    },
+    {
+      "id": "v8_drip_999",
+      "title": "Why $9.99 Quietly Costs You $4,200",
+      "niche": "money_math_traps",
+      "diorama": "drip_tank",
+      "hook_badge": "$9.99 -> $4,200 GONE",
+      "score": 100,
+      "grade": "A+",
+      "title_chars": 34,
+      "est_duration_sec": 34.5
     },
     {
       "id": "compounding_hockey_stick",
@@ -259,10 +325,10 @@
       "niche": "money_math_traps",
       "diorama": "coin_compound",
       "hook_badge": "EARLY BEATS 2X CASH",
-      "score": 100,
-      "grade": "A+",
+      "score": 85,
+      "grade": "A",
       "title_chars": 51,
-      "est_duration_sec": 64.2
+      "est_duration_sec": 56.0
     },
     {
       "id": "subscription_drip_illusion",
@@ -270,10 +336,10 @@
       "niche": "money_math_traps",
       "diorama": "drip_tank",
       "hook_badge": "THE $9.99 SILENT DRAIN",
-      "score": 100,
-      "grade": "A+",
+      "score": 85,
+      "grade": "A",
       "title_chars": 48,
-      "est_duration_sec": 63.8
+      "est_duration_sec": 55.6
     },
     {
       "id": "shrinkflation_geometry",
@@ -281,10 +347,10 @@
       "niche": "money_math_traps",
       "diorama": "shrink_box",
       "hook_badge": "3MM DEPTH = 20% GONE",
-      "score": 98,
-      "grade": "A+",
+      "score": 83,
+      "grade": "B",
       "title_chars": 46,
-      "est_duration_sec": 66.2
+      "est_duration_sec": 57.8
     },
     {
       "id": "rule_of_72_clock",
@@ -292,10 +358,32 @@
       "niche": "money_math_traps",
       "diorama": "coin_compound",
       "hook_badge": "DIVIDE 72 = DOUBLE TIME",
-      "score": 100,
-      "grade": "A+",
+      "score": 85,
+      "grade": "A",
       "title_chars": 46,
-      "est_duration_sec": 60.4
+      "est_duration_sec": 52.7
+    },
+    {
+      "id": "v8_slot_scroll",
+      "title": "Why Your Feed Copies a Slot Machine",
+      "niche": "ai_system_secrets",
+      "diorama": "slot_scroll",
+      "hook_badge": "THE INFINITE PULL TRAP",
+      "score": 92,
+      "grade": "A+",
+      "title_chars": 35,
+      "est_duration_sec": 34.9
+    },
+    {
+      "id": "v8_ai_vectors",
+      "title": "How AI Turns Words Into 3D Space",
+      "niche": "ai_system_secrets",
+      "diorama": "neural_cube",
+      "hook_badge": "KING - MAN + WOMAN = ?",
+      "score": 93,
+      "grade": "A+",
+      "title_chars": 32,
+      "est_duration_sec": 32.4
     },
     {
       "id": "infinite_scroll_slot",
@@ -303,10 +391,10 @@
       "niche": "ai_system_secrets",
       "diorama": "slot_scroll",
       "hook_badge": "YOUR PHONE = SLOT MACHINE",
-      "score": 92,
-      "grade": "A+",
+      "score": 77,
+      "grade": "B",
       "title_chars": 45,
-      "est_duration_sec": 63.8
+      "est_duration_sec": 55.6
     },
     {
       "id": "how_ai_reads_vectors",
@@ -314,10 +402,10 @@
       "niche": "ai_system_secrets",
       "diorama": "neural_cube",
       "hook_badge": "AI NEVER READS LETTERS",
-      "score": 100,
-      "grade": "A+",
+      "score": 85,
+      "grade": "A",
       "title_chars": 42,
-      "est_duration_sec": 59.6
+      "est_duration_sec": 52.0
     },
     {
       "id": "ai_attention_spotlight",
@@ -325,10 +413,10 @@
       "niche": "ai_system_secrets",
       "diorama": "neural_cube",
       "hook_badge": "1 WORD BROKE OLD AI",
-      "score": 98,
-      "grade": "A+",
+      "score": 83,
+      "grade": "B",
       "title_chars": 38,
-      "est_duration_sec": 62.1
+      "est_duration_sec": 54.2
     },
     {
       "id": "algorithm_twelve_seconds",
@@ -336,10 +424,10 @@
       "niche": "ai_system_secrets",
       "diorama": "slot_scroll",
       "hook_badge": "0 LIKES = STILL TRACKED",
-      "score": 100,
-      "grade": "A+",
+      "score": 85,
+      "grade": "A",
       "title_chars": 47,
-      "est_duration_sec": 63.8
+      "est_duration_sec": 55.6
     }
   ],
   "retention_targets": {

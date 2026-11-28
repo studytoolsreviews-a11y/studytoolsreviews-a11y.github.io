@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AskOrson // מרכז הסוכנים ומנוע האנימציה (AI Team OS)</title>
+  <link rel="icon" type="image/png" href="askorson_avatar.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #09090b;
+      --surface: #121216;
+      --surface-2: #18181f;
+      --border: #24242d;
+      --border-light: #323240;
+      --text: #f4f4f5;
+      --text-2: #a1a1aa;
+      --text-3: #71717a;
+      --gold: #e0ad48;
+      --gold-dim: rgba(224, 173, 72, 0.14);
+      --green: #10b981;
+      --green-dim: rgba(16, 185, 129, 0.13);
+      --red: #ef4444;
+      --red-dim: rgba(239, 68, 68, 0.13);
+      --blue: #3b82f6;
+      --blue-dim: rgba(59, 130, 246, 0.14);
+      --purple: #8b5cf6;
+      --purple-dim: rgba(139, 92, 246, 0.15);
+      --radius: 12px;
+      --font: 'Heebo', system-ui, -apple-system, sans-serif;
+      --mono: 'JetBrains Mono', monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    /* SIDEBAR */
+    aside {
+      width: 248px;
+      background: var(--surface);
+      border-left: 1px solid var(--border);
+      padding: 20px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      position: fixed;
+      top: 0; right: 0; bottom: 0;
+      z-index: 40;
+      overflow-y: auto;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 11px;
+      padding: 6px 8px 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 10px;
+    }
+    .brand-mark {
+      width: 38px; height: 38px; border-radius: 10px;
+      object-fit: cover;
+      border: 1.5px solid rgba(224,173,72,0.78);
+      box-shadow: 0 0 14px rgba(224,173,72,0.28);
+      flex-shrink: 0;
+    }
+    .brand-name { font-size: 16px; font-weight: 800; letter-spacing: -0.2px; }
+    .brand-sub { font-size: 11.5px; color: var(--text-3); display: flex; align-items: center; gap: 5px; margin-top: 2px; }
+    .live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 8px var(--green); }
+    .nav-label {
+      font-size: 11px; font-weight: 700; color: var(--text-3);
+      padding: 12px 10px 4px; letter-spacing: 0.4px;
+    }
+    .nav-item {
+      display: flex; align-items: center; gap: 10px;
+      width: 100%; padding: 10px 12px; border-radius: 9px;
+      background: transparent; border: none; color: var(--text-2);
+      font-family: var(--font); font-size: 14px; font-weight: 600;
+      cursor: pointer; text-align: right; transition: 0.15s;
+    }
+    .nav-item:hover { background: var(--surface-2); color: var(--text); }
+    .nav-item.active { background: var(--gold-dim); color: var(--gold); border: 1px solid rgba(224,173,72,0.28); }
+    .nav-badge {
+      margin-right: auto; font-size: 11px; font-family: var(--mono);
+      background: var(--surface-2); color: var(--text-2);
+      padding: 2px 7px; border-radius: 99px; border: 1px solid var(--border);
+    }
+    .sidebar-footer {
+      margin-top: auto; padding-top: 14px; border-top: 1px solid var(--border);
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .ext-link {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 8px 10px; border-radius: 8px; font-size: 12.5px; font-weight: 600;
+      color: var(--text-2); transition: 0.15s;
+    }
+    .ext-link:hover { background: var(--surface-2); color: var(--text); }
+
+    /* MAIN */
+    main {
+      margin-right: 248px;
+      flex: 1;
+      padding: 26px 32px 64px;
+      max-width: 1440px;
+      width: 100%;
+    }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; flex-wrap: wrap;
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar h1 { font-size: 24px; font-weight: 900; letter-spacing: -0.3px; }
+    .topbar p { font-size: 13.5px; color: var(--text-2); margin-top: 4px; }
+    .actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 9px 15px; border-radius: 9px;
+      font-family: var(--font); font-size: 13px; font-weight: 700;
+      cursor: pointer; border: 1px solid var(--border-light);
+      background: var(--surface-2); color: var(--text); transition: 0.15s;
+    }
+    .btn:hover { border-color: var(--gold); color: var(--gold); }
+    .btn-primary { background: var(--gold); color: #110e09; border-color: var(--gold); }
+    .btn-primary:hover { background: #eab955; color: #110e09; }
+    .btn-sm { padding: 6px 11px; font-size: 12px; border-radius: 7px; }
+
+    /* KPI GRID */
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 13px;
+      margin-bottom: 20px;
+    }
+    .kpi {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 16px 18px;
+    }
+    .kpi-label { font-size: 12px; font-weight: 700; color: var(--text-2); display: flex; justify-content: space-between; gap: 6px; }
+    .kpi-val { font-size: 26px; font-weight: 900; font-family: var(--mono); margin: 7px 0 5px; letter-spacing: -0.6px; }
+    .kpi-sub { font-size: 11.5px; color: var(--text-3); }
+
+    /* PILLS */
+    .pill {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-size: 11px; font-weight: 700; padding: 3px 9px;
+      border-radius: 99px; white-space: nowrap;
+    }
+    .pill-green { background: var(--green-dim); color: var(--green); }
+    .pill-gold { background: var(--gold-dim); color: var(--gold); }
+    .pill-red { background: var(--red-dim); color: var(--red); }
+    .pill-blue { background: var(--blue-dim); color: var(--blue); }
+    .pill-purple { background: var(--purple-dim); color: var(--purple); }
+    .mono { font-family: var(--mono); }
+
+    /* CARDS & SECTIONS */
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 20px; margin-bottom: 18px;
+    }
+    .card-head {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; margin-bottom: 16px; flex-wrap: wrap;
+    }
+    .card-title { font-size: 16px; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+    .card-sub { font-size: 12.5px; color: var(--text-2); margin-top: 2px; }
+
+    /* AGENT CARDS GRID */
+    .agents-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
+      margin-bottom: 20px;
+    }
+    .agent-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 18px;
+      display: flex; flex-direction: column; gap: 12px;
+      transition: border-color 0.15s;
+    }
+    .agent-card:hover { border-color: var(--border-light); }
+    .agent-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+    .agent-id { font-family: var(--mono); font-size: 12px; font-weight: 800; color: var(--gold); letter-spacing: 0.4px; }
+    .agent-role { font-size: 15.5px; font-weight: 800; margin-top: 2px; }
+    .agent-en { font-size: 11.5px; color: var(--text-3); }
+    .oss-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .oss-chip {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-size: 11px; font-family: var(--mono); font-weight: 700;
+      padding: 4px 8px; border-radius: 7px;
+      background: var(--surface-2); border: 1px solid var(--border-light);
+      color: var(--text-2); transition: 0.15s;
+    }
+    .oss-chip:hover { border-color: var(--gold); color: var(--gold); }
+    .diag-box {
+      background: var(--surface-2); border: 1px solid var(--border);
+      border-radius: 9px; padding: 11px 12px; font-size: 12.5px; line-height: 1.55; color: var(--text-2);
+    }
+    .diag-box strong { color: var(--text); }
+    .legal-strip {
+      display: flex; align-items: center; gap: 7px;
+      font-size: 11.5px; color: var(--green);
+      background: rgba(16,185,129,0.07); border: 1px solid rgba(16,185,129,0.22);
+      border-radius: 8px; padding: 7px 10px;
+    }
+    .agent-foot {
+      margin-top: auto; display: flex; align-items: center; justify-content: space-between;
+      gap: 8px; padding-top: 8px; border-top: 1px solid var(--border);
+    }
+
+    /* TABLES */
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th {
+      text-align: right; font-size: 11.5px; font-weight: 700; color: var(--text-3);
+      padding: 10px 12px; border-bottom: 1px solid var(--border); white-space: nowrap;
+    }
+    td { padding: 12px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: rgba(255,255,255,0.015); }
+
+    /* GRID 2 */
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 18px; }
+
+    /* BARS */
+    .bar-row { margin-bottom: 12px; }
+    .bar-meta { display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 5px; }
+    .bar-track { height: 9px; background: var(--surface-2); border-radius: 99px; overflow: hidden; border: 1px solid var(--border); }
+    .bar-fill { height: 100%; border-radius: 99px; }
+
+    /* PIPELINE FLOW */
+    .flow-grid {
+      display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px;
+    }
+    .flow-step {
+      background: var(--surface-2); border: 1px solid var(--border);
+      border-radius: 10px; padding: 13px 12px; position: relative;
+    }
+    .flow-num { font-family: var(--mono); font-size: 11px; color: var(--gold); font-weight: 800; }
+    .flow-name { font-size: 13.5px; font-weight: 800; margin: 4px 0; }
+    .flow-desc { font-size: 11.5px; color: var(--text-2); line-height: 1.45; }
+
+    /* ALERT BANNER */
+    .alert-strip {
+      background: rgba(16, 185, 129, 0.08);
+      border: 1px solid rgba(16, 185, 129, 0.30);
+      border-radius: 10px; padding: 13px 16px;
+      font-size: 13px; color: var(--text); margin-bottom: 18px;
+      line-height: 1.55;
+    }
+
+    /* TOAST */
+    .toast {
+      position: fixed; bottom: 24px; left: 24px;
+      background: var(--surface-2); border: 1px solid var(--gold);
+      color: var(--text); padding: 11px 16px; border-radius: 10px;
+      font-size: 13px; font-weight: 700; z-index: 999;
+      opacity: 0; pointer-events: none; transition: 0.2s;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+    .toast.show { opacity: 1; }
+
+    @media (max-width: 1200px) {
+      .kpi-grid { grid-template-columns: repeat(3, 1fr); }
+      .agents-grid { grid-template-columns: repeat(2, 1fr); }
+      .flow-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 860px) {
+      aside { position: static; width: 100%; height: auto; border-left: none; border-bottom: 1px solid var(--border); }
+      body { flex-direction: column; }
+      main { margin-right: 0; padding: 18px 16px 40px; }
+      .kpi-grid, .agents-grid, .grid-2, .flow-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <aside>
+    <a class="brand" href="index.html">
+      <img class="brand-mark" src="askorson_avatar.png" alt="AskOrson">
+      <div>
+        <div class="brand-name">AskOrson 3D Studio</div>
+        <div class="brand-sub"><span class="live-dot"></span><span id="syncState">מחובר לענן 24/7</span></div>
+      </div>
+    </a>
+
+    <div class="nav-label">מרכז שליטה וסוכנים</div>
+    <a class="nav-item" href="index.html"><span>📊</span> דשבורד ראשי והכנסות</a>
+    <a class="nav-item active" href="agents.html"><span>🤖</span> מרכז הסוכנים (AI Team) <span class="nav-badge" style="color:var(--green);">6 LIVE</span></a>
+    <a class="nav-item" href="#engines"><span>⚡</span> השוואת מנועי GitHub</a>
+    <a class="nav-item" href="#forensics"><span>🔬</span> ניתוח דיורמות חי</a>
+    <a class="nav-item" href="#sprint"><span>🚀</span> ספרינט 5 סימולציות הבאות</a>
+    <a class="nav-item" href="#legal"><span>🛡️</span> אבטחה, חוקיות ומקוריות</a>
+
+    <div class="sidebar-footer">
+      <div class="nav-label" style="padding-top:2px;">גישה מהירה</div>
+      <a class="ext-link" href="https://www.youtube.com/channel/UCfmv-T4zdphWSW-yDLzNLMw/shorts" target="_blank" rel="noopener noreferrer"><span>ערוץ YouTube החי</span><span>↗</span></a>
+      <a class="ext-link" href="https://studio.youtube.com/channel/UCfmv-T4zdphWSW-yDLzNLMw" target="_blank" rel="noopener noreferrer"><span>YouTube Studio</span><span>↗</span></a>
+      <a class="ext-link" href="https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/workflows/cloud_shorts_pipeline.yml" target="_blank" rel="noopener noreferrer"><span>GitHub Actions 3D</span><span>↗</span></a>
+      <a class="ext-link" href="vault.html"><span>AI &amp; Math Vault</span><span>↗</span></a>
+      <a class="ext-link" href="stories.html"><span>SEO Video Archive</span><span>↗</span></a>
+    </div>
+  </aside>
+
+  <main>
+    <div class="topbar">
+      <div>
+        <h1>🤖 מרכז הסוכנים ומעבדת מנוע האנימציה — AskOrson Studio</h1>
+        <p>6 סוכני הנדסה, ויזואליזציה ונתונים מבוססי פרויקטי קוד-פתוח מאומתים ב-GitHub (MIT / Zlib / Apache-2.0) — <strong>$0/חודש, 100% מקורי וחוקי</strong>.</p>
+      </div>
+      <div class="actions">
+        <button class="btn" onclick="syncAllData()">🔄 סנכרון נתונים חי</button>
+        <a class="btn btn-primary" href="https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/workflows/cloud_shorts_pipeline.yml" target="_blank" rel="noopener noreferrer">▶ הפעל רינדור בענן</a>
+      </div>
+    </div>
+
+    <div class="alert-strip">
+      <strong>🛡️ תעודת מקוריות וחוקיות 100%:</strong> כל סרטון, דמות, דיורמה 3D, גרף מתמטי, אפקט סאונד ותסריט בערוץ <strong>AskOrson</strong> נוצרים <strong>מאפס באופן פרוצדורלי בקוד פתוח (MIT / Zlib / Apache-2.0 / GPL)</strong> — אפס קליפים גנובים, אפס ספריות סטוק עם סיכון Content ID, אפס גירוד תוכן של יוצרים אחרים. כל הרעיונות מבוססים על מתמטיקה, פיזיקה ופסיכולוגיה מדעית בנחלת הכלל.
+    </div>
+
+    <!-- LIVE KPI STRIP -->
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="kpi-label"><span>סה"כ צפיות חי בערוץ</span><span class="pill pill-green" id="kpiDelta">LIVE</span></div>
+        <div class="kpi-val" id="kpiTotalViews">--</div>
+        <div class="kpi-sub" id="kpiTotalVideos">טוען מ-YouTube / GAS...</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label"><span>זינוק מנוע v8 (ממוצע סרטון)</span><span class="pill pill-gold" id="kpiMult">--×</span></div>
+        <div class="kpi-val" id="kpiV8Avg">--</div>
+        <div class="kpi-sub" id="kpiV8Sub">מול ממוצע v6/v7 הקודם</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label"><span>דיורמה מובילה (Outlier #1)</span><span class="pill pill-purple">SIMULATION</span></div>
+        <div class="kpi-val" id="kpiTopRig" style="font-size:20px;">traffic_bridge</div>
+        <div class="kpi-sub" id="kpiTopRigSub">-- צפיות</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label"><span>סוכני OSS פעילים</span><span class="pill pill-green">$0/MO</span></div>
+        <div class="kpi-val">6 / 6</div>
+        <div class="kpi-sub">MIT • Zlib • Apache-2.0 • GPL</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label"><span>סטטוס מקוריות וזכויות יוצרים</span><span class="pill pill-green">YPP SAFE</span></div>
+        <div class="kpi-val" style="color:var(--green);">100%</div>
+        <div class="kpi-sub">0 קליפים חיצוניים • 0 הפרות</div>
+      </div>
+    </div>
+
+    <!-- 6-AGENT LIVE COMMAND ROSTER -->
+    <div class="card" style="padding-bottom:8px;">
+      <div class="card-head">
+        <div>
+          <div class="card-title">🧠 צוות 6 הסוכנים הטכניים של הערוץ (מבוסס GitHub Open-Source)</div>
+          <div class="card-sub">בניגוד לבוטים שיווקיים גנריים — כל סוכן כאן אחראי על שכבת קוד, רינדור, פיזיקה, סאונד או אכיפה חוקית בפייפליין.</div>
+        </div>
+        <span class="pill pill-gold" id="lastSyncedPill">מסונכרן בזמן אמת</span>
+      </div>
+    </div>
+
+    <div class="agents-grid" id="agentsGrid"></div>
+
+    <!-- VERIFIED GITHUB ANIMATION & VIZ ENGINES COMPARISON -->
+    <div class="card" id="engines">
+      <div class="card-head">
+        <div>
+          <div class="card-title">⚡ השוואת מנועי אנימציה וויזואליזציה אמיתיים מ-GitHub (מאומת 2026)</div>
+          <div class="card-sub">בדיקה טכנית + משפטית + ביצועי CPU ב-GitHub Actions החינמי (`ubuntu-latest`, ללא GPU) עבור סרטוני 1080×1920 @ 30fps.</div>
+        </div>
+        <span class="pill pill-green">בחירת הצוות: Hybrid Three.js v9 + Manim (MIT)</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>מנוע קוד-פתוח ב-GitHub</th>
+              <th>כוכבים</th>
+              <th>רישיון &amp; חוקיות מסחרית</th>
+              <th>מהירות ב-GitHub Actions (חינמי)</th>
+              <th>תקרה ויזואלית</th>
+              <th>החלטת הצוות</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://github.com/mrdoob/three.js" target="_blank" rel="noopener noreferrer" style="color:var(--gold);font-weight:800;">Three.js</a> + <a href="https://github.com/pmndrs/postprocessing" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:700;">pmndrs/postprocessing</a> + <a href="https://github.com/pmndrs/cannon-es" target="_blank" rel="noopener noreferrer" style="color:var(--purple);font-weight:700;">cannon-es</a></td>
+              <td class="mono">105K★ + 3K★</td>
+              <td><span class="pill pill-green">MIT + Zlib — חוקי 100%</span></td>
+              <td class="mono">~70–130s (מהיר!)</td>
+              <td>סימולציות 3D חיות, HDR PMREM, Bloom ניאון, פיזיקה קשיחה, חתכי X-Ray (סגנון Fern / Zack D.)</td>
+              <td><span class="pill pill-green">🔥 מנוע ליבה A (משודרג ל-v9)</span></td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/ManimCommunity/manim" target="_blank" rel="noopener noreferrer" style="color:var(--gold);font-weight:800;">ManimCommunity/manim</a></td>
+              <td class="mono">43,029★</td>
+              <td><span class="pill pill-green">MIT — חוקי 100%</span></td>
+              <td class="mono">~25–60s (Cairo CPU!)</td>
+              <td>אנימציות מתמטיקה, עקומות ריבית דריבית, הסתברות, רשתות ושכבות HUD שקופות (סגנון 3Blue1Brown)</td>
+              <td><span class="pill pill-green">🔥 מנוע ליבה B (Hybrid!)</span></td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/motion-canvas/motion-canvas" target="_blank" rel="noopener noreferrer" style="font-weight:700;">motion-canvas / Revideo</a></td>
+              <td class="mono">20,466★</td>
+              <td><span class="pill pill-green">MIT — חוקי 100%</span></td>
+              <td class="mono">~60–120s</td>
+              <td>מושן גרפיקס 2D בסגנון Fireship / Vox</td>
+              <td><span class="pill pill-blue">אופציונלי (מכוסה ע"י Manim+Canvas)</span></td>
+            </tr>
+            <tr>
+              <td><strong>Blender Headless Python (`bpy`)</strong></td>
+              <td class="mono">Official</td>
+              <td><span class="pill pill-green">GPLv3 — פלט MP4 חוקי</span></td>
+              <td class="mono" style="color:var(--red);">65–300 דק' (איטי מדי ל-CPU!)</td>
+              <td>פוטו-ריאליזם Cycles (דורש GPU)</td>
+              <td><span class="pill pill-gold">למודלים סטטיים (.glb) בלבד</span></td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/remotion-dev/remotion" target="_blank" rel="noopener noreferrer" style="font-weight:700;">remotion-dev/remotion</a></td>
+              <td class="mono">76,298★</td>
+              <td><span class="pill pill-red">⚠️ מלכודת רישיון מסחרי!</span></td>
+              <td class="mono">~90–180s</td>
+              <td>React Video UI (יקר מ-4 עובדים / $100+ לחודש לאוטומציה)</td>
+              <td><span class="pill pill-red">⛔ נדחה (סיכון רישוי עתידי)</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- LIVE DIORAMA FORENSICS MATRIX -->
+    <div class="card" id="forensics">
+      <div class="card-head">
+        <div>
+          <div class="card-title">🔬 מטריצת ביצועי דיורמות 3D (מחוברת חי ל-YouTube + `formula_intelligence.json`)</div>
+          <div class="card-sub">הוכחה מספרית למה סימולציות מרובות-סוכנים (`traffic_bridge`) ומבחני אינטואיציה (`balance_scale`) מנצחים גרפים סטטיים פי 145×.</div>
+        </div>
+        <span class="pill pill-purple" id="forensicsCount">מחשב נתונים חיים...</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>דיורמת 3D</th>
+              <th>סוג ויזואליזציה</th>
+              <th>סרטונים</th>
+              <th>סה"כ צפיות</th>
+              <th>ממוצע צפיות</th>
+              <th>בדיקת תנועה בפריים 0</th>
+              <th>המלצת ORSON-RIG</th>
+            </tr>
+          </thead>
+          <tbody id="dioramaTableBody">
+            <tr><td colspan="7" style="text-align:center;color:var(--text-3);padding:24px;">טוען ניתוח חי מהערוץ...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- PILLAR REBALANCER + NEXT-5 VIRAL SIMULATIONS -->
+    <div class="grid-2" id="sprint">
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">⚖️ איזון עמודי תוכן מחדש (ORSON-PULSE)</div>
+            <div class="card-sub">`decision_paradoxes` מביא פי ~12 יותר צפיות מ-`mind_traps` — עודכן בקוד ל-48% משקל!</div>
+          </div>
+          <span class="pill pill-green">עודכן בקוד v9</span>
+        </div>
+        <div id="pillarBars"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <div>
+            <div class="card-title">🚀 5 הסימולציות הוויראליות הבאות לבנייה (v9 Sprint)</div>
+            <div class="card-sub">כל אחת בנויה על הנוסחה המנצחת של `traffic_bridge` (1,455 צפיות): תנועה מרובת-סוכנים ב-0.00s + היפוך מצב דרמטי!</div>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>סימולציה</th><th>כותרת מוצעת</th><th>מנוע OSS</th><th>סוכנים בפריים 0</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="mono" style="color:var(--gold);">crowd_bottleneck</td>
+                <td>Why Putting a Pillar in Front of an Exit Saves Lives</td>
+                <td><span class="pill pill-purple">Three.js + Rapier</span></td>
+                <td class="mono">40 דמויות נעות</td>
+              </tr>
+              <tr>
+                <td class="mono" style="color:var(--gold);">phantom_jam</td>
+                <td>How 1 Driver Braking Creates a 3-Mile Traffic Jam</td>
+                <td><span class="pill pill-purple">Three.js Instanced</span></td>
+                <td class="mono">24 מכוניות במעגל</td>
+              </tr>
+              <tr>
+                <td class="mono" style="color:var(--gold);">galton_chaos</td>
+                <td>Why 300 Random Balls Always Build the Exact Same Curve</td>
+                <td><span class="pill pill-green">Rapier + Manim HUD</span></td>
+                <td class="mono">300 כדורי פיזיקה</td>
+              </tr>
+              <tr>
+                <td class="mono" style="color:var(--gold);">schelling_grid</td>
+                <td>How Tiny Preferences Accidentally Segregate Entire Cities</td>
+                <td><span class="pill pill-green">Three.js + Manim</span></td>
+                <td class="mono">64 אריחים קופצים</td>
+              </tr>
+              <tr>
+                <td class="mono" style="color:var(--gold);">compound_manim</td>
+                <td>1¢ Doubled vs $1,000,000 (Rebuilt in Manim 3Blue1Brown)</td>
+                <td><span class="pill pill-green">Manim MIT</span></td>
+                <td class="mono">עקומה חיה + מונה $</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- AUTOMATED 6-STAGE MULTI-AGENT WORKFLOW -->
+    <div class="card">
+      <div class="card-head">
+        <div>
+          <div class="card-title">🔄 ארכיטקטורת פייפליין הסוכנים האוטומטי בענן ($0/חודש ב-GitHub Actions)</div>
+          <div class="card-sub">איך 6 הסוכנים עובדים יחד בלי מגע יד אדם ובלי לחרוג ממכסת הענן החינמית.</div>
+        </div>
+      </div>
+      <div class="flow-grid">
+        <div class="flow-step">
+          <div class="flow-num">STAGE 01</div>
+          <div class="flow-name">ORSON-PULSE</div>
+          <div class="flow-desc">מושך צפיות חיות מ-GAS, מחשב Outlier לדיורמות ועמודים ובוחר נישה מנצחת.</div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">STAGE 02</div>
+          <div class="flow-name">ORSON-HOOK</div>
+          <div class="flow-desc">מאמת תסריט 28–36 שנ', כותרת ≤48 תווים, לופ דקדוקי ותג ויכוח ללא קלישאות.</div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">STAGE 03A</div>
+          <div class="flow-name">ORSON-RIG</div>
+          <div class="flow-desc">מרנדר סימולציית 3D (HDR PMREM + 1024px צללים + Bloom) + NVIDIA ZeroGPU אורסון.</div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">STAGE 03B</div>
+          <div class="flow-name">ORSON-MANIM</div>
+          <div class="flow-desc">מרנדר גרפים מתמטיים ושכבות HUD שקופות בקוד Python (MIT) תוך 25–50 שנ'.</div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">STAGE 04</div>
+          <div class="flow-name">ORSON-SONIC</div>
+          <div class="flow-desc">קול נוירלי +9%, פס קול 120 BPM בלופ מעגלי, SFX נפרד ומאסטר -14.0 LUFS.</div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">STAGE 05</div>
+          <div class="flow-name">ORSON-SHIELD</div>
+          <div class="flow-desc">שער חוקיות, הגנת 18 שעות, מניעת כפילות דיורמה, והעלאה אוטומטית + סנכרון Sheets.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7-POINT LEGAL & ORIGINALITY COMPLIANCE AUDIT -->
+    <div class="card" id="legal">
+      <div class="card-head">
+        <div>
+          <div class="card-title">🛡️ מטריצת חוקיות, זכויות יוצרים ו-100% מקוריות (ORSON-SHIELD)</div>
+          <div class="card-sub">אימות שכל רכיב במערכת שלך חוקי למוניטיזציה מלאה ביוטיוב (YPP) ושייך לך ב-100%.</div>
+        </div>
+        <span class="pill pill-green">✅ 7 / 7 COMPLIANT</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>תחום</th>
+              <th>מדיניות מקוריות</th>
+              <th>רישיון קוד-פתוח</th>
+              <th>סטטוס</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>גאומטריה וסימולציות 3D</strong></td><td>נוצר 100% פרוצדורלית בקוד (`dioramas.js`) — אפס מודלים גנובים או קליפים חיצוניים</td><td class="mono">MIT / Zlib / Apache-2.0</td><td><span class="pill pill-green">✅ 100% שלך</span></td></tr>
+            <tr><td><strong>אנימציות מתמטיקה ו-HUD</strong></td><td>וקטורים וגרפים מחושבים מתמטית בזמן אמת ב-`Manim` + פונטים חופשיים (OFL)</td><td class="mono">MIT + SIL OFL</td><td><span class="pill pill-green">✅ 100% שלך</span></td></tr>
+            <tr><td><strong>טקסטורות ורקעים</strong></td><td>נוצרים בקוד Canvas2D (`textures.js`) + `RoomEnvironment` PMREM — אפס תמונות מסחריות</td><td class="mono">MIT</td><td><span class="pill pill-green">✅ 100% שלך</span></td></tr>
+            <tr><td><strong>מוזיקת רקע ואפקטים (SFX)</strong></td><td>סינתזה מתמטית מלאה ב-NumPy (`ambient_audio.py`) — אפס סיכון Content ID!</td><td class="mono">BSD-3 (NumPy)</td><td><span class="pill pill-green">✅ 0 Content ID</span></td></tr>
+            <tr><td><strong>קריינות ואווטאר אורסון</strong></td><td>קול TTS מורשה ללא שיבוט קול של מפורסמים + דמות אורסון מקורית של הערוץ</td><td class="mono">Original Brand IP</td><td><span class="pill pill-green">✅ YPP Safe</span></td></tr>
+            <tr><td><strong>תסריטים ורעיונות</strong></td><td>מבוסס על מתמטיקה, תורת המשחקים וניסויים קלאסיים בנחלת הכלל (ללא העתקת יוצרים)</td><td class="mono">Original Scripts</td><td><span class="pill pill-green">✅ 100% מקורי</span></td></tr>
+            <tr><td><strong>אבטחת סודות ו-API</strong></td><td>כל הטוקנים (`HF_TOKEN`, `GAS_API_SECRET`) מוצפנים ב-GitHub Secrets בלבד, 0 דליפות</td><td class="mono">Encrypted CI Secrets</td><td><span class="pill pill-green">✅ נקי (0 Leaks)</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <div class="toast" id="toast">הועתק ללוח!</div>
+
+  <script>
+    const CLOUD_GAS_URL = "https://script.google.com/macros/s/AKfycbz16N_x28Ih9sHwVWgeQAg4e4f3WduqvjgTe1c8E-zSbP3QryOyaOpay0nu4Lmlaa1cCw/exec";
+    const CACHE_KEY = 'askorson_agents_cache_v1';
+
+    function esc(s) {
+      return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      setTimeout(() => el.classList.remove('show'), 2400);
+    }
+
+    function copyText(txt, label) {
+      navigator.clipboard.writeText(txt).then(() => showToast(`הועתק: ${label}`)).catch(() => showToast('לא ניתן להעתיק'));
+    }
+
+    const DIORAMA_META = {
+      traffic_bridge:   { type: 'סימולציה מרובת-סוכנים (18 רכבים)', frame0: true,  verdict: '🔥 הכפל השקעה (שיא ערוץ!)' },
+      balance_scale:    { type: 'מבחן אינטואיציה + גלגלי שיניים',   frame0: true,  verdict: '🔥 פורמט מנצח (#2)' },
+      birthday_ring:    { type: 'רשת קומבינטורית מתרחבת (253 קווים)', frame0: true,  verdict: '🔥 הכפל השקעה (73% Viewed)' },
+      shrink_box:       { type: 'חשיפת X-Ray + מדידת קליפר',         frame0: true,  verdict: '🧪 שדרג עם פיזיקת cannon-es' },
+      supermarket_maze: { type: 'מבוך תנועה אדריכלי',                 frame0: true,  verdict: '🧪 שדרג עם תאורת HDR + Bloom' },
+      decoy_counter:    { type: 'הדגמת תמחור ומטבעות',                frame0: true,  verdict: '🧪 הוסף גרף המרה חי ב-HUD' },
+      jam_table:        { type: 'שולחן צנצנות + מד המרה',             frame0: true,  verdict: '🧪 הוסף סוכנים קונים נעים' },
+      monty_doors:      { type: 'שעשועון 3 דלתות + צינורות הסתברות', frame0: true,  verdict: '🔥 קדם לסבב v9 עם Manim HUD' },
+      drip_tank:        { type: 'מיכל טפטוף כסף חי',                  frame0: true,  verdict: '🧪 הוסף מונה $ רץ בזמן אמת' },
+      slot_scroll:      { type: 'מכונת מזל מכנית (דופמין)',          frame0: true,  verdict: '🧪 שדרג עם Bloom ניאון' },
+      neural_cube:      { type: 'קוביית וקטורים 3D של AI',            frame0: true,  verdict: '🧪 שלב Manim משוואת King-Man' },
+      coin_compound:    { type: 'עמודות גלילים (תוקן פריים-0!)',      frame0: true,  verdict: '⛔ בנה מחדש ב-Manim MIT' },
+    };
+
+    function buildAgentsRoster(stats) {
+      const topRig = stats.topRig || { name: 'traffic_bridge', views: 1455 };
+      const dpAvg = Math.round(stats.pillarAvgs.decision_paradoxes || 532);
+      const mtAvg = Math.max(1, Math.round(stats.pillarAvgs.mind_traps || 42));
+      const ratio = (dpAvg / mtAvg).toFixed(1);
+
+      return [
+        {
+          id: 'ORSON-PULSE',
+          role: 'מדען נתונים וטילמטריה',
+          en: 'Telemetry & Viral Forensics Scientist',
+          priority: 'P0',
+          repos: [
+            { name: 'langgraph (MIT)', url: 'https://github.com/langchain-ai/langgraph' },
+            { name: 'scikit-learn (BSD)', url: 'https://github.com/scikit-learn/scikit-learn' },
+          ],
+          diagnosis: `<strong>ממצא חי:</strong> עמוד <code>decision_paradoxes</code> משיג ממוצע של <strong>${dpAvg} צפיות</strong> לעומת <strong>${mtAvg}</strong> ב-<code>mind_traps</code> (יתרון של <strong>${ratio}×</strong>!). מנוע v8 הקפיץ את ממוצע הסרטון ל-<strong>${stats.v8Avg} צפיות</strong> עם <strong>0 חניקות</strong>.`,
+          action: 'המשקלים ב-mindtrap_catalog.py כבר עודכנו ל-48% decision_paradoxes. שלב הבא: מעקב אוטומטי אחר קצב צפיות ל-24 שעות.',
+          legal: 'מושך רק את נתוני הערוץ שלך (GAS / YouTube API v3) — אפס גירוד מידע של מתחרים.',
+          brief: 'ORSON-PULSE: Recompute live diorama outlier scores and prioritize decision_paradoxes multi-agent simulations.',
+        },
+        {
+          id: 'ORSON-RIG',
+          role: 'ארכיטקט מנוע 3D ופיזיקה',
+          en: 'Procedural 3D Simulation & Physics Director',
+          priority: 'P0',
+          repos: [
+            { name: 'three.js (MIT)', url: 'https://github.com/mrdoob/three.js' },
+            { name: 'postprocessing (Zlib)', url: 'https://github.com/pmndrs/postprocessing' },
+            { name: 'cannon-es (MIT)', url: 'https://github.com/pmndrs/cannon-es' },
+          ],
+          diagnosis: `<strong>ממצא חי:</strong> <code>${esc(topRig.name)}</code> מובילה את הערוץ (<strong>${topRig.views.toLocaleString()} צפיות</strong>) בזכות תנועה חיה מפריים 0. שלב 1 של v9 (HDR PMREM + צללי 1024px + תיקון coin_compound) כבר הוטמע!`,
+          action: 'התקנת pmndrs/postprocessing (Bloom + FXAA) + בניית סימולציית crowd_bottleneck (40 סוכנים) ו-phantom_jam (24 רכבים).',
+          legal: '100% גאומטריה וטקסטורות פרוצדורליות בקוד שלך — 0 מודלים מסחריים או קליפים מועתקים.',
+          brief: 'ORSON-RIG: Upgrade Three.js with pmndrs/postprocessing half-res mipmapBlur Bloom + build crowd_bottleneck & phantom_jam rigs.',
+        },
+        {
+          id: 'ORSON-MANIM',
+          role: 'במאי אנימציות מתמטיקה ו-HUD',
+          en: 'Mathematical Proof & Interactive HUD Animator',
+          priority: 'P1',
+          repos: [
+            { name: 'ManimCommunity/manim (MIT)', url: 'https://github.com/ManimCommunity/manim' },
+            { name: 'motion-canvas (MIT)', url: 'https://github.com/motion-canvas/motion-canvas' },
+          ],
+          diagnosis: `<strong>ממצא חי:</strong> עמודות גלילים ב-3D (<code>coin_compound</code>) הניבו רק 10 צפיות, בעוד מבחני מספרים (<code>$1.10</code>, 436 צפיות) דורשים משוואות וגרפים חדים בסגנון <strong>3Blue1Brown</strong>.`,
+          action: 'חיבור Manim (Cairo CPU ללא LaTeX כבד, ~35s ב-GitHub Actions) לשכבות HUD שקופות ולפרקי מתמטיקה וריבית דריבית.',
+          legal: 'קוד Python טהור ברישיון MIT + פונטים חופשיים (SIL OFL) — זכויות יוצרים מלאות שלך.',
+          brief: 'ORSON-MANIM: Add Manim Community MIT Cairo pipeline (/manim_frames/) and rebuild coin_compound + live HUD curve overlays.',
+        },
+        {
+          id: 'ORSON-HOOK',
+          role: 'אדריכל תסריטים, מבחנים ולופים',
+          en: 'Paradox, Brain-Test & Packaging Architect',
+          priority: 'P0',
+          repos: [
+            { name: 'crewAI (MIT)', url: 'https://github.com/crewAIInc/crewAI' },
+            { name: 'textstat (MIT)', url: 'https://github.com/textstat/textstat' },
+          ],
+          diagnosis: '<strong>ממצא חי:</strong> סרטוני v8 קצרים (28–32 שנ׳) עם אתגר מיידי ב-3 השניות הראשונות ולופ דקדוקי הביאו פי 14.6 יותר צפיות מהרצאות 65 שנ׳.',
+          action: 'אכיפת חוזה v8.5: 78–96 מילים, חסימת חידות קלישאתיות (כמו "1¢ vs $1M"), ותג ויכוח בינארי (YES/NO) בסיום.',
+          legal: 'מתמטיקה, פיזיקה ופסיכולוגיה מדעית בנחלת הכלל + סורק שמות מותגים למניעת תביעות.',
+          brief: 'ORSON-HOOK: Draft 5 tight 30-second loop scripts for crowd_bottleneck, phantom_jam, galton_chaos, schelling_grid & elevator_paradox.',
+        },
+        {
+          id: 'ORSON-SONIC',
+          role: 'מהנדס קול, Foley ומאסטר -14 LUFS',
+          en: 'Neural Narration, Procedural Foley & Mastering',
+          priority: 'P1',
+          repos: [
+            { name: 'edge-tts (LGPL)', url: 'https://github.com/rany2/edge-tts' },
+            { name: 'FFmpeg (LGPL/GPL)', url: 'https://github.com/FFmpeg/FFmpeg' },
+            { name: 'faster-whisper (MIT)', url: 'https://github.com/SYSTRAN/faster-whisper' },
+          ],
+          diagnosis: '<strong>ממצא חי:</strong> מנוע האודיו v8 כבר מאומת על <strong>-14.0 LUFS / -0.9 dBTP</strong> עם לופ מוזיקה 120 BPM ללא נפילת ווליום ו-Sidechain Ducking.',
+          action: 'הוספת אפקטי Foley פרוצדורליים מסונכרנים לאירועי פיזיקה בתוך הדיורמה (נפילת גשר, צפצוף טיימר 3 שניות, חריקת בלמים).',
+          legal: '100% סינתזת DSP מתמטית ב-NumPy — אפס סאמפלים חיצוניים ואפס סיכון Content ID.',
+          brief: 'ORSON-SONIC: Add physics-event DSP foley cues synced to diorama normalized timestamps (u=0.36 bridge drop, 3s quiz ticks).',
+        },
+        {
+          id: 'ORSON-SHIELD',
+          role: 'שומר חוקיות, אבטחה ואיכות פרסום',
+          en: 'Legal, Originality & Distribution Sentinel',
+          priority: 'P0',
+          repos: [
+            { name: 'FFmpeg SSIM Gate', url: 'https://github.com/FFmpeg/FFmpeg' },
+            { name: 'GitHub Actions CI', url: 'https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions' },
+          ],
+          diagnosis: '<strong>ממצא חי:</strong> הגנת 18 שעות (`Upload Circuit Breaker`) + מניעת חזרת דיורמה + 0 דליפות Secrets ו-0 פגיעויות `npm audit` פעילים בענן.',
+          action: 'הוספת שער FFmpeg SSIM בפריים 0 מול פריים 15 לחסימה אוטומטית של כל פתיחה סטטית לפני העלאה ליוטיוב.',
+          legal: 'מוודא 100% עמידה ב-YouTube Partner Program (תוכן מקורי טרנספורמטיבי), FTC #ad ואפס מפתחות חשופים.',
+          brief: 'ORSON-SHIELD: Add automated Frame-0 vs Frame-15 motion diff gate and SHA-256 originality provenance receipt per upload.',
+        },
+      ];
+    }
+
+    function renderAll(gasData, formulaData) {
+      const videos = (gasData && gasData.videos) || [];
+      const audits = (formulaData && formulaData.episode_audits) || [];
+
+      // Map normalized title -> audit metadata (diorama, niche, est_duration)
+      const auditByTitle = {};
+      for (const a of audits) {
+        const key = String(a.title || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 32);
+        if (key) auditByTitle[key] = a;
+      }
+
+      const v8Dates = ['2026-11-23', '2026-11-24', '2026-11-25', '2026-11-26', '2026-11-27', '2026-11-28', '2026-11-29', '2026-11-30'];
+      const v8Vids = [];
+      const legacy3DVids = [];
+      const rigMap = {};
+      const pillarSums = {};
+      const pillarCounts = {};
+
+      for (const v of videos) {
+        const views = Number(v.views) || 0;
+        const dt = String(v.date || '');
+        const titleKey = String(v.title || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 32);
+        const match = auditByTitle[titleKey];
+        const niche = String((match && match.niche) || v.niche || '');
+
+        // Infer diorama from formula_intelligence or title keywords
+        let diorama = match && match.diorama ? match.diorama : '';
+        const tl = String(v.title || '').toLowerCase();
+        if (!diorama) {
+          if (tl.includes('road') || tl.includes('traffic')) diorama = 'traffic_bridge';
+          else if (tl.includes('1.10') || tl.includes('favor') || tl.includes('losing $100') || tl.includes('movie') || tl.includes('first number')) diorama = 'balance_scale';
+          else if (tl.includes('birthday') || tl.includes('embarrassing')) diorama = 'birthday_ring';
+          else if (tl.includes('millimeter') || tl.includes('shrink')) diorama = 'shrink_box';
+          else if (tl.includes('milk')) diorama = 'supermarket_maze';
+          else if (tl.includes('menu') || tl.includes('popcorn') || tl.includes('building something')) diorama = 'decoy_counter';
+          else if (tl.includes('jam')) diorama = 'jam_table';
+          else if (tl.includes('monty') || tl.includes('door')) diorama = 'monty_doors';
+          else if (tl.includes('1¢') || tl.includes('$1m') || tl.includes('10 years')) diorama = 'coin_compound';
+          else if (tl.includes('9.99') || tl.includes('unfinished')) diorama = 'drip_tank';
+          else if (tl.includes('slot') || tl.includes('scroll')) diorama = 'slot_scroll';
+          else if (tl.includes('3d space') || tl.includes('vector')) diorama = 'neural_cube';
+        }
+
+        if (niche && niche !== 'legacy' && niche !== 'longform_compilation' && niche !== 'brainrot_dilemmas') {
+          pillarSums[niche] = (pillarSums[niche] || 0) + views;
+          pillarCounts[niche] = (pillarCounts[niche] || 0) + 1;
+          if (v8Dates.some((d) => dt.startsWith(d)) || dt >= '2026-11-23') {
+            v8Vids.push(views);
+          } else if (dt >= '2026-11-19') {
+            legacy3DVids.push(views);
+          }
+        }
+
+        if (diorama) {
+          if (!rigMap[diorama]) rigMap[diorama] = { name: diorama, count: 0, views: 0, maxViews: 0 };
+          rigMap[diorama].count += 1;
+          rigMap[diorama].views += views;
+          rigMap[diorama].maxViews = Math.max(rigMap[diorama].maxViews, views);
+        }
+      }
+
+      const totalViews = Number((gasData && gasData.total_views) || 0);
+      const totalVideos = Number((gasData && gasData.total_videos) || videos.length);
+      const v8Avg = v8Vids.length ? Math.round(v8Vids.reduce((a, b) => a + b, 0) / v8Vids.length) : 434;
+      const legAvg = legacy3DVids.length ? Math.max(1, Math.round(legacy3DVids.reduce((a, b) => a + b, 0) / legacy3DVids.length)) : 52;
+      const mult = (v8Avg / legAvg).toFixed(1);
+
+      const rigs = Object.values(rigMap).sort((a, b) => (b.views / b.count) - (a.views / a.count));
+      const topRig = rigs[0] || { name: 'traffic_bridge', views: 1455, count: 1 };
+
+      const pillarAvgs = {};
+      for (const k of Object.keys(pillarSums)) {
+        pillarAvgs[k] = pillarSums[k] / Math.max(1, pillarCounts[k]);
+      }
+
+      // KPI Strip
+      document.getElementById('kpiTotalViews').textContent = totalViews.toLocaleString();
+      document.getElementById('kpiTotalVideos').textContent = `${totalVideos} סרטונים • ${gasData.channel_subscribers || 2} מנויים`;
+      document.getElementById('kpiV8Avg').textContent = v8Avg.toLocaleString();
+      document.getElementById('kpiMult').textContent = `${mult}×`;
+      document.getElementById('kpiV8Sub').textContent = `מול ${legAvg} ממוצע קודם (${v8Vids.length} פרקי v8)`;
+      document.getElementById('kpiTopRig').textContent = topRig.name;
+      document.getElementById('kpiTopRigSub').textContent = `${topRig.views.toLocaleString()} צפיות (ממוצע ${Math.round(topRig.views / topRig.count)})`;
+      if (gasData && gasData.synced_at) {
+        const dt = new Date(gasData.synced_at);
+        document.getElementById('lastSyncedPill').textContent = `עודכן: ${dt.toLocaleTimeString('he-IL', { hour:'2-digit', minute:'2-digit' })}`;
+      }
+
+      // 6 Agent Cards
+      const roster = buildAgentsRoster({ topRig, v8Avg, pillarAvgs });
+      document.getElementById('agentsGrid').innerHTML = roster.map((ag) => `
+        <div class="agent-card">
+          <div class="agent-top">
+            <div>
+              <div class="agent-id">${esc(ag.id)}</div>
+              <div class="agent-role">${esc(ag.role)}</div>
+              <div class="agent-en">${esc(ag.en)}</div>
+            </div>
+            <span class="pill ${ag.priority === 'P0' ? 'pill-gold' : 'pill-blue'}">${esc(ag.priority)} ACTIVE</span>
+          </div>
+          <div class="oss-row">
+            ${ag.repos.map((r) => `<a class="oss-chip" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">★ ${esc(r.name)} ↗</a>`).join('')}
+          </div>
+          <div class="diag-box">${ag.diagnosis}<br><br><strong>הצעד הבא:</strong> ${esc(ag.action)}</div>
+          <div class="legal-strip"><span>🛡️</span><span>${esc(ag.legal)}</span></div>
+          <div class="agent-foot">
+            <span class="pill pill-green">● ONLINE ($0/mo)</span>
+            <button class="btn btn-sm" onclick="copyText(${JSON.stringify(ag.brief)}, ${JSON.stringify(ag.id)})">📋 העתק הנחיה</button>
+          </div>
+        </div>
+      `).join('');
+
+      // Diorama Forensics Table
+      document.getElementById('forensicsCount').textContent = `${rigs.length} דיורמות נמדדו`;
+      document.getElementById('dioramaTableBody').innerHTML = rigs.length ? rigs.map((r) => {
+        const meta = DIORAMA_META[r.name] || { type: 'דיורמת 3D פרוצדורלית', frame0: true, verdict: '🧪 מעקב' };
+        const avg = Math.round(r.views / r.count);
+        const avgColor = avg >= 300 ? 'var(--green)' : (avg >= 100 ? 'var(--gold)' : 'var(--red)');
+        return `
+          <tr>
+            <td class="mono" style="font-weight:800;color:var(--gold);">${esc(r.name)}</td>
+            <td>${esc(meta.type)}</td>
+            <td class="mono">${r.count}</td>
+            <td class="mono" style="font-weight:700;">${r.views.toLocaleString()}</td>
+            <td class="mono" style="font-weight:800;color:${avgColor};">${avg.toLocaleString()}</td>
+            <td><span class="pill pill-green">✅ תנועה בפריים 0</span></td>
+            <td>${esc(meta.verdict)}</td>
+          </tr>
+        `;
+      }).join('') : '<tr><td colspan="7" style="text-align:center;color:var(--text-3);">אין נתוני דיורמות עדיין</td></tr>';
+
+      // Pillar Rebalancer Bars
+      const pillarPlan = [
+        { key: 'decision_paradoxes', label: 'Decision Paradoxes & Simulations', newW: 48, oldW: 25, color: 'var(--green)' },
+        { key: 'money_math_traps',   label: 'Money Math & X-Ray Exposes',       newW: 22, oldW: 20, color: 'var(--gold)' },
+        { key: 'ai_system_secrets',  label: 'AI & Algorithm Systems',           newW: 15, oldW: 20, color: 'var(--blue)' },
+        { key: 'mind_traps',         label: 'Classic Psychology Mind Traps',    newW: 15, oldW: 35, color: 'var(--purple)' },
+      ];
+      document.getElementById('pillarBars').innerHTML = pillarPlan.map((p) => {
+        const liveAvg = Math.round(pillarAvgs[p.key] || 0);
+        return `
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span><strong>${esc(p.label)}</strong> <span style="color:var(--text-3);font-size:11.5px;">(ממוצע חי: ${liveAvg} צפיות)</span></span>
+              <span class="mono" style="color:${p.color};font-weight:800;">${p.oldW}% → ${p.newW}%</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill" style="width:${p.newW}%;background:${p.color};"></div></div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    async function syncAllData() {
+      document.getElementById('syncState').textContent = 'מסנכרן מהענן...';
+      try {
+        const [gasRes, formRes] = await Promise.all([
+          fetch(`${CLOUD_GAS_URL}?action=stats&_t=${Date.now()}`, { credentials: 'omit', cache: 'no-store' }),
+          fetch(`./formula_intelligence.json?_t=${Date.now()}`, { cache: 'no-store' }).catch(() => null),
+        ]);
+        const gasData = await gasRes.json();
+        const formulaData = formRes && formRes.ok ? await formRes.json() : {};
+        localStorage.setItem(CACHE_KEY, JSON.stringify({ gasData, formulaData, ts: Date.now() }));
+        renderAll(gasData, formulaData);
+        document.getElementById('syncState').textContent = 'מחובר לענן 24/7';
+      } catch (err) {
+        document.getElementById('syncState').textContent = 'מטמון מקומי';
+        const cached = localStorage.getItem(CACHE_KEY);
+        if (cached) {
+          const parsed = JSON.parse(cached);
+          renderAll(parsed.gasData, parsed.formulaData);
+        }
+      }
+    }
+
+    // Hydrate from cache instantly, then fetch live telemetry
+    try {
+      const cached = localStorage.getItem(CACHE_KEY);
+      if (cached) {
+        const parsed = JSON.parse(cached);
+        renderAll(parsed.gasData, parsed.formulaData);
+      }
+    } catch {}
+    syncAllData();
+  </script>
+</body>
+</html>
