@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta name="referrer" content="no-referrer">
   <title>AskOrson 3D Studio // Official Free AI &amp; Math Tools Vault</title>
   <link rel="icon" type="image/png" href="askorson_avatar.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -226,8 +227,10 @@
   <script>
     const CLOUD_GAS_URL = "https://script.google.com/macros/s/AKfycbz16N_x28Ih9sHwVWgeQAg4e4f3WduqvjgTe1c8E-zSbP3QryOyaOpay0nu4Lmlaa1cCw/exec";
     const params = new URLSearchParams(window.location.search);
-    const vid = params.get('vid') || '';
-    const offerParam = params.get('offer') || 'vault';
+    const rawVid = params.get('vid') || '';
+    const vid = /^[a-zA-Z0-9_-]{11}$/.test(rawVid) ? rawVid : '';
+    const rawOffer = params.get('offer') || 'vault';
+    const offerParam = /^[a-z0-9-]+$/i.test(rawOffer) ? rawOffer : 'vault';
 
     function trackOfferClick(slug) {
       try {
@@ -239,10 +242,10 @@
     }
 
     function runCalc() {
-      const start = Number(document.getElementById('cStart').value) || 0;
-      const month = Number(document.getElementById('cMonth').value) || 0;
-      const rate = (Number(document.getElementById('cRate').value) || 0) / 100;
-      const years = Math.max(1, Number(document.getElementById('cYears').value) || 1);
+      const start = Math.max(0, Math.min(1e9, Number(document.getElementById('cStart').value) || 0));
+      const month = Math.max(0, Math.min(1e7, Number(document.getElementById('cMonth').value) || 0));
+      const rate = Math.max(-50, Math.min(100, Number(document.getElementById('cRate').value) || 0)) / 100;
+      const years = Math.max(1, Math.min(100, Number(document.getElementById('cYears').value) || 1));
       const rMonth = rate / 12;
       const months = years * 12;
       let total = start * Math.pow(1 + rMonth, months);

@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /status.html
+Disallow: /status.json
+
+Sitemap: https://studytoolsreviews-a11y.github.io/sitemap.xml

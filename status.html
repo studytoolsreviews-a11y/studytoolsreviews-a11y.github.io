@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AskOrson | מצב הערוץ</title>
+<link rel="icon" href="askorson_avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@600;800&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sign: #0b6b3a;        /* highway guide-sign green */
+    --sign-deep: #08532d;
+    --white: #ffffff;
+    --concrete: #e3e5e1;    /* page ground */
+    --ink: #26282b;         /* asphalt */
+    --ink-soft: #5d6166;
+    --amber: #f0a202;
+    --red: #c62828;
+    --go: #2ecc71;
+    --rule: #c9ccc7;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--concrete); }
+  body {
+    margin: 0;
+    color: var(--ink);
+    font: 400 17px/1.55 "Rubik", system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+  main { max-width: 940px; margin: 0 auto; padding: 32px 20px 56px; }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; border-radius: 4px; }
+  .num, .time { font-family: "Overpass", "Rubik", sans-serif; }
+  bdi { unicode-bidi: isolate; }
+
+  /* ---------- The guide sign ---------- */
+  .sign {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 28px;
+    align-items: center;
+    background: var(--sign);
+    color: var(--white);
+    border-radius: 22px;
+    padding: 34px 38px;
+    box-shadow: 0 0 0 4px var(--sign), inset 0 0 0 4px var(--white);
+    margin: 4px;
+  }
+  .sign .lead { margin: 0; font-size: 20px; font-weight: 500; opacity: .92; }
+  .sign .time {
+    display: block;
+    font-weight: 800;
+    font-size: clamp(64px, 11vw, 112px);
+    line-height: .95;
+    letter-spacing: -0.01em;
+    margin: 6px 0 14px;
+  }
+  .sign .episode {
+    margin: 0;
+    font-size: 19px;
+    max-width: 34ch;
+    border-top: 2px solid rgba(255,255,255,.35);
+    padding-top: 12px;
+  }
+  .sign .episode bdi { font-weight: 500; }
+
+  /* ---------- Traffic signal = system health ---------- */
+  .signal {
+    display: grid;
+    gap: 12px;
+    background: #1d1f21;
+    padding: 14px 12px;
+    border-radius: 18px;
+    border: 3px solid #101112;
+  }
+  .lamp {
+    width: 46px; height: 46px; border-radius: 50%;
+    background: #343638;
+    box-shadow: inset 0 3px 6px rgba(0,0,0,.6);
+    transition: background .5s ease, box-shadow .5s ease;
+  }
+  .signal[data-state="red"] .lamp.r { background: #ff4b3e; box-shadow: 0 0 22px #ff4b3e; }
+  .signal[data-state="amber"] .lamp.a { background: #ffc233; box-shadow: 0 0 22px #ffc233; }
+  .signal[data-state="green"] .lamp.g { background: var(--go); box-shadow: 0 0 22px var(--go); }
+  .health { margin: 18px 4px 0; font-size: 18px; }
+  .health strong { font-weight: 700; }
+  .health[data-state="red"] strong { color: var(--red); }
+  .health[data-state="amber"] strong { color: #9a6700; }
+  .health[data-state="green"] strong { color: var(--sign); }
+  .health .why { color: var(--ink-soft); }
+
+  /* ---------- Distance markers ---------- */
+  .markers {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin: 34px 0 8px;
+    border-block: 2px solid var(--ink);
+  }
+  .marker { padding: 16px 18px 14px; }
+  .marker + .marker { border-inline-start: 1px solid var(--rule); }
+  .marker .num { display: block; font-size: 40px; font-weight: 800; line-height: 1.05; }
+  .marker span:last-child { color: var(--ink-soft); font-size: 15px; }
+
+  /* ---------- Recent videos ---------- */
+  h2 { font-size: 22px; font-weight: 700; margin: 38px 0 10px; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: start; font-weight: 500; color: var(--ink-soft); font-size: 14px; padding: 6px 8px; border-bottom: 2px solid var(--ink); }
+  td { padding: 10px 8px; border-bottom: 1px solid var(--rule); vertical-align: middle; }
+  td.title { direction: ltr; text-align: right; }
+  td.title a { text-decoration: none; font-weight: 500; }
+  td.title a:hover { text-decoration: underline; }
+  td.date { white-space: nowrap; color: var(--ink-soft); font-size: 15px; }
+  td.views { width: 34%; }
+  .bar { display: flex; align-items: center; gap: 10px; }
+  .bar i { display: block; height: 10px; background: var(--sign); border-radius: 2px; min-width: 2px; }
+  .bar .num { font-weight: 600; min-width: 4.5ch; }
+  tr.best td.title a::after { content: "  הכי נצפה"; direction: rtl; font-size: 13px; color: #9a6700; font-weight: 500; }
+
+  .footnote { margin-top: 30px; color: var(--ink-soft); font-size: 15px; }
+  .footnote p { margin: 4px 0; }
+
+  .empty { background: var(--white); border-radius: 14px; padding: 28px; }
+
+  @media (max-width: 640px) {
+    .sign { grid-template-columns: 1fr; padding: 26px 24px; }
+    .signal { grid-auto-flow: column; justify-content: start; width: max-content; }
+    .lamp { width: 34px; height: 34px; }
+    .markers { grid-template-columns: 1fr; }
+    .marker + .marker { border-inline-start: 0; border-top: 1px solid var(--rule); }
+    td.date { display: none; }
+    td.views { width: 40%; }
+  }
+  @media (prefers-reduced-motion: reduce) { .lamp { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <section class="sign" aria-labelledby="next-lead">
+    <div>
+      <p class="lead" id="next-lead">הסרטון הבא עולה</p>
+      <span class="time" id="next-time">--:--</span>
+      <p class="episode" id="next-episode">טוען נתונים...</p>
+    </div>
+    <div class="signal" id="signal" data-state="off" role="img" aria-label="מצב המערכת">
+      <span class="lamp r"></span><span class="lamp a"></span><span class="lamp g"></span>
+    </div>
+  </section>
+
+  <p class="health" id="health" data-state="off"><strong>בודק...</strong></p>
+
+  <section class="markers" aria-label="סיכום">
+    <div class="marker"><span class="num" id="m-views">0</span><span>צפיות בסך הכול</span></div>
+    <div class="marker"><span class="num" id="m-week">0</span><span>צפיות בשבוע האחרון</span></div>
+    <div class="marker"><span class="num" id="m-queue">0</span><span id="m-queue-label">פרקים מוכנים בתור</span></div>
+  </section>
+
+  <h2>הסרטונים האחרונים</h2>
+  <div id="videos"></div>
+
+  <div class="footnote" id="footnote"></div>
+</main>
+
+<script>
+(() => {
+  const TZ = 'Asia/Jerusalem';
+  const $ = (id) => document.getElementById(id);
+  const fmt = new Intl.NumberFormat('he-IL');
+  const hm = new Intl.DateTimeFormat('he-IL', { timeZone: TZ, hour: '2-digit', minute: '2-digit', hour12: false });
+  const dm = new Intl.DateTimeFormat('he-IL', { timeZone: TZ, day: 'numeric', month: 'short' });
+  const dayKey = (d) => new Intl.DateTimeFormat('en-CA', { timeZone: TZ }).format(d);
+
+  function ago(ms) {
+    const h = ms / 36e5;
+    if (h < 1) return 'לפני פחות משעה';
+    if (h < 24) return `לפני ${Math.round(h)} שעות`;
+    const d = Math.round(h / 24);
+    return d === 1 ? 'לפני יום' : `לפני ${d} ימים`;
+  }
+
+  function dayWord(d, now) {
+    const k = dayKey(d);
+    if (k === dayKey(now)) return 'היום';
+    if (k === dayKey(new Date(now.getTime() + 864e5))) return 'מחר';
+    return dm.format(d);
+  }
+
+  function health(s, now) {
+    const age = now - new Date(s.generated_at);
+    const reasons = [];
+    let state = 'green';
+    if (s.run && s.run.outcome === 'failure') { state = 'red'; reasons.push('ההרצה האחרונה נכשלה'); }
+    if (s.qa && s.qa.passed === false) { state = 'red'; reasons.push('בדיקת האיכות האחרונה נכשלה'); }
+    if (age > 50 * 36e5) { state = 'red'; reasons.push(`אין דיווח מהמערכת ${ago(age).replace('לפני ', '')}`); }
+    else if (age > 26 * 36e5) { if (state === 'green') state = 'amber'; reasons.push('לא היה דיווח ביממה האחרונה'); }
+    if (s.queue && s.queue.remaining < 5) { if (state === 'green') state = 'amber'; reasons.push(`נשארו רק ${s.queue.remaining} פרקים בתור`); }
+    const label = { green: 'הכול עובד.', amber: 'שווה להציץ.', red: 'משהו נתקע.' }[state];
+    return { state, label, reasons, age };
+  }
+
+  function render(s) {
+    const now = new Date();
+    const slot = new Date(s.next_slot_utc);
+    $('next-time').textContent = `${dayWord(slot, now)} ${hm.format(slot)}`;
+    const ep = $('next-episode');
+    ep.textContent = '';
+    if (s.scheduled_waiting) {
+      ep.textContent = 'הסרטון כבר רונדר, עבר בדיקת איכות ומחכה מתוזמן ביוטיוב.';
+    } else if (s.queue && s.queue.next_title) {
+      const b = document.createElement('bdi');
+      b.textContent = s.queue.next_title;
+      ep.append(b);
+    } else {
+      ep.textContent = 'אין פרק מוכן בתור. המערכת תכתוב פרק חדש לבד.';
+    }
+
+    const h = health(s, now);
+    $('signal').dataset.state = h.state;
+    $('signal').setAttribute('aria-label', `מצב המערכת: ${h.label}`);
+    const hp = $('health');
+    hp.dataset.state = h.state;
+    hp.innerHTML = '';
+    const strong = document.createElement('strong');
+    strong.textContent = h.label + ' ';
+    const why = document.createElement('span');
+    why.className = 'why';
+    why.textContent = (h.reasons.length ? h.reasons.join('. ') + '. ' : '') + `המערכת עדכנה ${ago(h.age)}.`;
+    hp.append(strong, why);
+
+    const t = s.totals || {};
+    $('m-views').textContent = fmt.format(t.views || 0);
+    $('m-week').textContent = fmt.format(t.views_7d || 0);
+    $('m-queue').textContent = fmt.format((s.queue && s.queue.remaining) || 0);
+    $('m-queue-label').textContent = "פרקים מוכנים בתור, סרטון אחד ליום";
+
+    const vids = s.videos || [];
+    const box = $('videos');
+    box.textContent = '';
+    if (!vids.length) {
+      box.innerHTML = '<p class="empty">עוד אין סרטונים שפורסמו. הסרטון הראשון יופיע כאן אחרי ההעלאה.</p>';
+    } else {
+      const max = Math.max(1, ...vids.map(v => v.views));
+      const bestUrl = s.best && s.best.url;
+      const table = document.createElement('table');
+      table.innerHTML = '<thead><tr><th>סרטון</th><th>פורסם</th><th>צפיות</th></tr></thead>';
+      const tb = document.createElement('tbody');
+      for (const v of vids) {
+        const tr = document.createElement('tr');
+        if (v.url === bestUrl) tr.className = 'best';
+        const a = document.createElement('a');
+        a.href = v.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = v.title;
+        const tdT = document.createElement('td'); tdT.className = 'title'; tdT.append(a);
+        const tdD = document.createElement('td'); tdD.className = 'date'; tdD.textContent = dm.format(new Date(v.published_at));
+        const tdV = document.createElement('td'); tdV.className = 'views';
+        tdV.innerHTML = `<div class="bar"><span class="num">${fmt.format(v.views)}</span><i style="width:${Math.round(v.views / max * 100)}%"></i></div>`;
+        tr.append(tdT, tdD, tdV);
+        tb.append(tr);
+      }
+      table.append(tb);
+      box.append(table);
+    }
+
+    const foot = $('footnote');
+    foot.textContent = '';
+    const lines = [];
+    if (s.best) lines.push(['הסרטון הכי נצפה: ', s.best.title, ` (${fmt.format(s.best.views)} צפיות)`]);
+    if (s.qa && s.qa.at) lines.push([`בדיקת איכות אחרונה ${ago(now - new Date(s.qa.at))}: `, s.qa.passed ? 'עברה' : 'נכשלה', '']);
+    for (const [a, b, c] of lines) {
+      const p = document.createElement('p');
+      const bi = document.createElement('bdi'); bi.textContent = b;
+      p.append(a, bi, c);
+      foot.append(p);
+    }
+    if (s.run && s.run.url) {
+      const p = document.createElement('p');
+      const a = document.createElement('a'); a.href = s.run.url; a.target = '_blank'; a.rel = 'noopener';
+      a.textContent = 'פתח את ההרצה האחרונה בגיטהאב';
+      p.append(a); foot.append(p);
+    }
+  }
+
+  fetch(`status.json?_=${Date.now()}`, { cache: 'no-store' })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(render)
+    .catch(() => {
+      $('signal').dataset.state = 'red';
+      const hp = $('health'); hp.dataset.state = 'red';
+      hp.innerHTML = '<strong>אין נתונים.</strong> <span class="why">הקובץ status.json לא נטען. הוא נוצר אחרי ההרצה הבאה של המערכת.</span>';
+      $('next-episode').textContent = 'אין נתונים';
+    });
+})();
+</script>
+</body>
+</html>

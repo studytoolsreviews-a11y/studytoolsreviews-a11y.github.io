@@ -1,136 +1,199 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>AskOrson // 3D Studio Stories</title>
+    <title>AskOrson // Story-3D Episodes</title>
     <link>https://studytoolsreviews-a11y.github.io/stories.html</link>
-    <description>3D miniature workbench breakdowns of psychology traps, game theory paradoxes, money math, and modern AI systems.</description>
+    <description>Full-screen Story-3D breakdowns of everyday decision paradoxes, queues, traffic math, and mind traps.</description>
     <language>en-us</language>
-    <lastBuildDate>2026-11-27T17:27:14Z</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:28:11 GMT</lastBuildDate>
+    <item>
+      <title>Why Putting Mirrors by Elevators Cuts Waits in Half</title>
+      <link>https://www.youtube.com/shorts/DdGf6UXULIA</link>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/DdGf6UXULIA</guid>
+      <pubDate>Tue, 08 Dec 2026 17:15:00 GMT</pubDate>
+      <description>Skyscrapers didn&#x27;t fix slow elevators by installing faster motors—they fixed them by hanging cheap mirrors beside the doors, cutting complaints in half overnight. Watch these angry guests stare at a blank brass lobby wall.</description>
+    </item>
+    <item>
+      <title>Why 1 Single Checkout Line Moves 3× Faster</title>
+      <link>https://www.youtube.com/shorts/HaKCgA1kTmU</link>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/HaKCgA1kTmU</guid>
+      <pubDate>Mon, 07 Dec 2026 17:15:00 GMT</pubDate>
+      <description>One long winding checkout line actually moves up to three times faster than three separate short lines side by side. Watch these shoppers pick separate cash registers across the market hall.</description>
+    </item>
+    <item>
+      <title>Why You Walk for $5 Off a Pen—Not a Jacket</title>
+      <link>https://www.youtube.com/shorts/uDsdaA05Ccs</link>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/uDsdaA05Ccs</guid>
+      <pubDate>Sun, 06 Dec 2026 23:05:08 GMT</pubDate>
+      <description>You will walk ten minutes to save five dollars on a pen, yet refuse the exact same walk for a jacket. Watch your brain split right down the middle of this room.</description>
+    </item>
+    <item>
+      <title>Why Deleting Traffic Lights Cuts Crashes 70%</title>
+      <link>https://www.youtube.com/shorts/VagXW_Kv8bY</link>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/VagXW_Kv8bY</guid>
+      <pubDate>Sat, 05 Dec 2026 15:53:04 GMT</pubDate>
+      <description>Deleting every traffic light at a busy intersection can cut serious crashes by seventy percent while clearing jams twice as fast. Watch cars choke around a normal signalized town square.</description>
+    </item>
+    <item>
+      <title>Why Buses Always Arrive in Pairs</title>
+      <link>https://www.youtube.com/shorts/y0QApgjbOJE</link>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/y0QApgjbOJE</guid>
+      <pubDate>Fri, 04 Dec 2026 16:13:29 GMT</pubDate>
+      <description>Waiting twenty minutes for a bus only to watch three arrive bumper to bumper is not bad luck—it is an unstoppable math trap called Bus Bunching. Watch these four city buses leave the depot spaced perfectly apart down this avenue.</description>
+    </item>
+    <item>
+      <title>Why Merging Late Fixes Traffic 40% Faster</title>
+      <link>https://www.youtube.com/shorts/75vqR-TuAp8</link>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/75vqR-TuAp8</guid>
+      <pubDate>Thu, 03 Dec 2026 17:08:36 GMT</pubDate>
+      <description>Polite drivers who merge early actually make highway traffic jams forty percent longer—while the drivers zooming straight to the orange cones are mathematically right. Watch traffic approach a closed lane.</description>
+    </item>
+    <item>
+      <title>Why $9.99 Quietly Costs You $4,200</title>
+      <link>https://www.youtube.com/shorts/46z7sCusbis</link>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/46z7sCusbis</guid>
+      <pubDate>Wed, 02 Dec 2026 18:07:45 GMT</pubDate>
+      <description>How does nine ninety-nine quietly cost four thousand? If a company demanded four thousand dollars upfront, your brain would slam the brakes. So they split it into tiny monthly drips instead. Watch this glass tank fill drop by drop.</description>
+    </item>
+    <item>
+      <title>How 1 Brake Tap Causes a 3-Mile Phantom Jam</title>
+      <link>https://www.youtube.com/shorts/sIPJKvM0u90</link>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/sIPJKvM0u90</guid>
+      <pubDate>Tue, 01 Dec 2026 07:40:31 GMT</pubDate>
+      <description>One brake tap freezes a highway three miles back. Watch twenty-four cars cruise smoothly around this empty ring road with zero crashes. Now here is the crazy part.</description>
+    </item>
+    <item>
+      <title>Why Blocking an Exit Evacuates 2× Faster</title>
+      <link>https://www.youtube.com/shorts/sgxkVebzSLo</link>
+      <guid isPermaLink="true">https://www.youtube.com/shorts/sgxkVebzSLo</guid>
+      <pubDate>Sat, 28 Nov 2026 17:34:44 GMT</pubDate>
+      <description>Why Blocking an Exit Evacuates 2× Faster — An original Story-3D visual explanation exploring everyday paradoxes and mind traps.</description>
+    </item>
     <item>
       <title>How 3 Millimeters Steals 20% of Food</title>
       <link>https://www.youtube.com/shorts/kCb1CLBtRyI</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/kCb1CLBtRyI</guid>
-      <pubDate>2026-11-27</pubDate>
-      <description>Shaving just three millimeters off a cereal box steals twenty percent of your food—and your eyes literally cannot spot it. Same bright logo. Same tall front. Same exact price tag. Yet the box runs empty days faster. Why? Human vision judges packages by their f</description>
+      <pubDate>Fri, 27 Nov 2026 17:27:42 GMT</pubDate>
+      <description>Shaving just three millimeters off a cereal box steals twenty percent of your food—and your eyes literally cannot spot it. Same bright logo. Same tall front. Same exact price tag. Yet the box runs empty days faster. Why?</description>
     </item>
     <item>
       <title>Why Deleting a Road Fixes Traffic</title>
       <link>https://www.youtube.com/shorts/apoaZ8_aHFw</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/apoaZ8_aHFw</guid>
-      <pubDate>2026-11-26</pubDate>
-      <description>Building a brand-new shortcut bridge can make traffic slower for every single driver—and demolishing highways has actually sped cities up. Watch this miniature road network. Cars split evenly across two routes—each mixing one fast highway and one narrow bottle</description>
+      <pubDate>Thu, 26 Nov 2026 17:19:53 GMT</pubDate>
+      <description>Building a brand-new shortcut bridge can make traffic slower for every single driver—and demolishing highways has actually sped cities up. Watch this miniature road network.</description>
     </item>
     <item>
       <title>Never Order the 2nd Cheapest Menu Item</title>
       <link>https://www.youtube.com/shorts/pY0gE_TOYek</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/pY0gE_TOYek</guid>
-      <pubDate>2026-11-25</pubDate>
-      <description>Never order the second cheapest item on a restaurant menu—because it almost always carries the highest markup in the entire building. Watch how menu engineers set the trap. Nobody wants to look cheap on a date or dinner by pointing at the absolute bottom price</description>
+      <pubDate>Wed, 25 Nov 2026 17:33:46 GMT</pubDate>
+      <description>Never order the second cheapest item on a restaurant menu—because it almost always carries the highest markup in the entire building. Watch how menu engineers set the trap.</description>
     </item>
     <item>
       <title>Would You Take $1M or 1¢ Doubled?</title>
       <link>https://www.youtube.com/shorts/kRiNeBbgYfU</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/kRiNeBbgYfU</guid>
-      <pubDate>2026-11-24</pubDate>
-      <description>Would you take one million dollars cash today—or a single penny that doubles every day for thirty days? Almost everyone grabs the million on instinct. Huge mistake. Watch these two gold stacks race across the timeline. By day ten, your penny is only five dolla</description>
+      <pubDate>Tue, 24 Nov 2026 17:17:00 GMT</pubDate>
+      <description>Would you take one million dollars cash today—or a single penny that doubles every day for thirty days? Almost everyone grabs the million on instinct. Huge mistake. Watch these two gold stacks race across the timeline.</description>
     </item>
     <item>
       <title>90% Fail This $1.10 Math Test</title>
       <link>https://www.youtube.com/shorts/gmyURFDWFgo</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/gmyURFDWFgo</guid>
-      <pubDate>2026-11-23</pubDate>
-      <description>A bat and a ball cost one dollar and ten cents total—and the bat costs one dollar more than the ball. How much does the ball cost? Your gut just screamed ten cents. Wrong—and ninety percent of college students fail this exact test. Watch the brass scale prove</description>
+      <pubDate>Mon, 23 Nov 2026 17:18:27 GMT</pubDate>
+      <description>A bat and a ball cost one dollar and ten cents total—and the bat costs one dollar more than the ball. How much does the ball cost? Your gut just screamed ten cents. Wrong—and ninety percent of college students fail this exact test.</description>
     </item>
     <item>
       <title>Why Building Something Yourself Inflates Its Value</title>
       <link>https://www.youtube.com/shorts/CTvFrRnHpIA</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/CTvFrRnHpIA</guid>
-      <pubDate>2026-11-22</pubDate>
-      <description>Why would you pay far more for a slightly crooked bookshelf you assembled yourself than for an identical one built cleanly by a pro? Harvard researchers tested this by asking people to fold simple paper origami frogs and cranes, then bid real cash to buy them</description>
+      <pubDate>Sun, 22 Nov 2026 21:53:52 GMT</pubDate>
+      <description>Why would you pay far more for a slightly crooked bookshelf you assembled yourself than for an identical one built cleanly by a pro?</description>
+    </item>
+    <item>
+      <title>8 Hidden Mind Traps &amp; Paradoxes Explained in 3D</title>
+      <link>https://www.youtube.com/watch?v=qTTfqvWoI5M</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=qTTfqvWoI5M</guid>
+      <pubDate>Sun, 22 Nov 2026 18:47:37 GMT</pubDate>
+      <description>Full 3D miniature workbench documentary covering: Why Nobody Notices Your Embarrassing Mistake | How One Random First Number Hijacks Every Price | Why You Keep Watching a Bad Movie You Paid For | Why Unfinished Tasks Drain Your Brain All...</description>
     </item>
     <item>
       <title>Why Nobody Notices Your Embarrassing Mistake</title>
       <link>https://www.youtube.com/shorts/UjNjqt6TjkE</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/UjNjqt6TjkE</guid>
-      <pubDate>2026-11-22</pubDate>
-      <description>Walk into a crowded room with a tiny coffee stain on your shirt, and it feels like every single pair of eyes locks straight onto you—yet science proves almost nobody noticed. Psychologist Thomas Gilovich tested this by having students walk into a full classroo</description>
+      <pubDate>Sun, 22 Nov 2026 16:04:32 GMT</pubDate>
+      <description>Walk into a crowded room with a tiny coffee stain on your shirt, and it feels like every single pair of eyes locks straight onto you—yet science proves almost nobody noticed.</description>
     </item>
     <item>
       <title>How One Random First Number Hijacks Every Price</title>
       <link>https://www.youtube.com/shorts/JHYRZeMwvQY</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/JHYRZeMwvQY</guid>
-      <pubDate>2026-11-22</pubDate>
-      <description>A completely random number you glance at for two seconds can silently hijack what you think a jacket, a house, or a salary is worth. In a famous experiment by Daniel Kahneman and Amos Tversky, people spun a rigged wheel of fortune that landed on either ten or</description>
+      <pubDate>Sun, 22 Nov 2026 10:09:27 GMT</pubDate>
+      <description>A completely random number you glance at for two seconds can silently hijack what you think a jacket, a house, or a salary is worth.</description>
     </item>
     <item>
       <title>Why You Keep Watching a Bad Movie You Paid For</title>
       <link>https://www.youtube.com/shorts/gZFd1JYDnYY</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/gZFd1JYDnYY</guid>
-      <pubDate>2026-11-21</pubDate>
-      <description>Why do you sit through two painful hours of a terrible movie simply because you paid fifteen dollars for the ticket? Logically, that fifteen dollars vanished the moment you stepped past the door. Staying in your seat will never put it back in your pocket—it on</description>
+      <pubDate>Sat, 21 Nov 2026 22:05:10 GMT</pubDate>
+      <description>Why do you sit through two painful hours of a terrible movie simply because you paid fifteen dollars for the ticket? Logically, that fifteen dollars vanished the moment you stepped past the door.</description>
     </item>
     <item>
       <title>Why Unfinished Tasks Drain Your Brain All Day</title>
       <link>https://www.youtube.com/shorts/Ed5slUYGEkA</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/Ed5slUYGEkA</guid>
-      <pubDate>2026-11-21</pubDate>
-      <description>Why do three tiny unfinished tasks drain your energy all day far more than a giant project you actually completed? Psychologist Bluma Zeigarnik first spotted the clue in a crowded Vienna cafe. Waiters effortlessly memorized complex multi-course orders without</description>
+      <pubDate>Sat, 21 Nov 2026 16:06:55 GMT</pubDate>
+      <description>Why do three tiny unfinished tasks drain your energy all day far more than a giant project you actually completed? Psychologist Bluma Zeigarnik first spotted the clue in a crowded Vienna cafe.</description>
     </item>
     <item>
       <title>Why Asking a Small Favor Wins Over Any Rival</title>
       <link>https://www.youtube.com/shorts/OAa3LxxtdJw</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/OAa3LxxtdJw</guid>
-      <pubDate>2026-11-21</pubDate>
-      <description>Doing someone a big favor rarely makes a rival like you—asking them for a tiny favor rewires their brain in seconds. That counterintuitive lever is how Benjamin Franklin turned a bitter political enemy into a lifelong ally. Instead of flattering the man or off</description>
+      <pubDate>Sat, 21 Nov 2026 10:03:37 GMT</pubDate>
+      <description>Doing someone a big favor rarely makes a rival like you—asking them for a tiny favor rewires their brain in seconds. That counterintuitive lever is how Benjamin Franklin turned a bitter political enemy into a lifelong ally.</description>
     </item>
     <item>
       <title>Why 6 Jars of Jam Outsold 24 by 10 to 1</title>
       <link>https://www.youtube.com/shorts/OlPVNsfdd3E</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/OlPVNsfdd3E</guid>
-      <pubDate>2026-11-20</pubDate>
-      <description>Offering twenty-four flavors of jam made sales crash by ninety percent—and the exact same trap freezes your brain every time you open a streaming app. When psychologists Sheena Iyengar and Mark Lepper displayed twenty-four exotic jams inside a California marke</description>
+      <pubDate>Fri, 20 Nov 2026 22:05:43 GMT</pubDate>
+      <description>Offering twenty-four flavors of jam made sales crash by ninety percent—and the exact same trap freezes your brain every time you open a streaming app.</description>
     </item>
     <item>
       <title>Why Milk Is Always Hidden at the Back of the Store</title>
       <link>https://www.youtube.com/shorts/P6RNEZqOckQ</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/P6RNEZqOckQ</guid>
-      <pubDate>2026-11-20</pubDate>
-      <description>Notice why you can never grab milk near a grocery store entrance—it is almost always buried against the farthest back wall of the building. That placement has nothing to do with refrigeration and everything to do with steering your cart. Map a supermarket from</description>
+      <pubDate>Fri, 20 Nov 2026 09:55:34 GMT</pubDate>
+      <description>Notice why you can never grab milk near a grocery store entrance—it is almost always buried against the farthest back wall of the building. That placement has nothing to do with refrigeration and everything to do with steering your cart.</description>
     </item>
     <item>
       <title>Why Just 23 People Guarantee a 50% Birthday Match</title>
       <link>https://www.youtube.com/shorts/7Q-Ctf2409k</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/7Q-Ctf2409k</guid>
-      <pubDate>2026-11-19</pubDate>
-      <description>It takes only twenty-three strangers in a room to hit a better than fifty-fifty chance that two share the exact same birthday—even though a year has three hundred sixty-five days. Most people guess around one hundred eighty. Why is human intuition off by nearl</description>
+      <pubDate>Thu, 19 Nov 2026 17:06:51 GMT</pubDate>
+      <description>It takes only twenty-three strangers in a room to hit a better than fifty-fifty chance that two share the exact same birthday—even though a year has three hundred sixty-five days. Most people guess around one hundred eighty.</description>
     </item>
     <item>
       <title>Why Losing $100 Hurts Twice As Much As Winning $100</title>
       <link>https://www.youtube.com/shorts/9Y6mdItITW4</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/9Y6mdItITW4</guid>
-      <pubDate>2026-11-19</pubDate>
-      <description>Imagine finding a crisp hundred-dollar bill on the sidewalk. It feels great—a warm spike of luck that brightens your afternoon. Now imagine reaching into your coat pocket ten minutes later and realizing a hundred-dollar bill has slipped out and vanished. Mathe</description>
+      <pubDate>Thu, 19 Nov 2026 09:32:23 GMT</pubDate>
+      <description>Imagine finding a crisp hundred-dollar bill on the sidewalk. It feels great—a warm spike of luck that brightens your afternoon.</description>
     </item>
     <item>
       <title>Why Switching Doors Doubles Your Odds (The Monty Hall Trap)</title>
       <link>https://www.youtube.com/shorts/HM8EnphUE7M</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/HM8EnphUE7M</guid>
-      <pubDate>2026-11-19</pubDate>
-      <description>In front of you stand three closed doors. Behind one sits a golden prize. Behind the other two, nothing at all. You pick Door Number One. Right now, your chance of winning is cleanly one in three. Now the host—who already knows where the prize hides—walks over</description>
+      <pubDate>Thu, 19 Nov 2026 07:48:35 GMT</pubDate>
+      <description>In front of you stand three closed doors. Behind one sits a golden prize. Behind the other two, nothing at all. You pick Door Number One. Right now, your chance of winning is cleanly one in three.</description>
     </item>
     <item>
       <title>Why the Medium Popcorn Exists (And It Is Not For You)</title>
       <link>https://www.youtube.com/shorts/BMyafgyHPd0</link>
       <guid isPermaLink="true">https://www.youtube.com/shorts/BMyafgyHPd0</guid>
-      <pubDate>2026-11-19</pubDate>
+      <pubDate>Thu, 19 Nov 2026 07:19:38 GMT</pubDate>
       <description>Walk up to a movie counter with two popcorn sizes, and most people calmly pick the small. Three dollars feels reasonable. Seven dollars feels excessive. Behavioral economists call this the Decoy Effect.</description>
-    </item>
-    <item>
-      <title>The Ben Franklin Effect Explained (Social Psychology)</title>
-      <link>https://www.youtube.com/shorts/rPDNCdQeUl8</link>
-      <guid isPermaLink="true">https://www.youtube.com/shorts/rPDNCdQeUl8</guid>
-      <pubDate>2026-11-17</pubDate>
-      <description>The Ben Franklin Effect Explained (Social Psychology) — An original 3D miniature workbench visual explanation exploring psychology traps, decision paradoxes, money math, and modern AI systems.</description>
     </item>
   </channel>
 </rss>

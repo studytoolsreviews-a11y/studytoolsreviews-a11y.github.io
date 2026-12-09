@@ -1,0 +1,56 @@
+{
+  "timestamp_utc": "2026-12-09T11:20:54Z",
+  "file": "askorson3d_v12_escalator_stand_both_1796814665.mp4",
+  "sha256": "855bfaf4d9199dc7416492a2ddc56b7fba0b0e593b26086d11b0f9c993aedc03",
+  "episode_id": "v12_escalator_stand_both",
+  "diorama": "crowd_bottleneck",
+  "story_set": "escalator_station_set",
+  "title": "Why Walking on Escalators Slows Everyone Down",
+  "passed": true,
+  "stage": "qa_verify",
+  "failures": [],
+  "warnings": [],
+  "metrics": {
+    "size_mb": 17.63,
+    "duration_sec": 30.67,
+    "video_codec": "h264",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30.0,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "color_range": "tv",
+    "audio_codec": "aac",
+    "audio_channels": 2,
+    "audio_sample_rate": 48000,
+    "lufs": -14.11,
+    "true_peak_dbtp": -1.47,
+    "lra_lu": 2.4,
+    "long_silence_count": 0,
+    "black_segment_count": 0,
+    "opening_ssim": 0.8001,
+    "frame_samples": [
+      {
+        "t_sec": 0.15,
+        "mean_luma": 102.11,
+        "std_luma": 67.36,
+        "dark_pct": 13.57,
+        "laplacian_var": 1689.93
+      },
+      {
+        "t_sec": 13.8,
+        "mean_luma": 105.85,
+        "std_luma": 65.35,
+        "dark_pct": 9.59,
+        "laplacian_var": 1409.35
+      },
+      {
+        "t_sec": 23.92,
+        "mean_luma": 108.17,
+        "std_luma": 65.11,
+        "dark_pct": 9.33,
+        "laplacian_var": 1518.98
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-09T11:30:39Z",
+  "run": {},
+  "next_slot_utc": "2026-12-09T20:00:00Z",
+  "scheduled_waiting": false,
+  "last_published_at": "2026-12-08T17:15:00Z",
+  "totals": {
+    "videos": 36,
+    "views": 11019,
+    "views_7d": 5559
+  },
+  "best": {
+    "title": "Why Deleting a Road Fixes Traffic",
+    "url": "https://www.youtube.com/shorts/apoaZ8_aHFw",
+    "published_at": "2026-11-26T17:19:53Z",
+    "views": 1516,
+    "story_set": ""
+  },
+  "queue": {
+    "remaining": 12,
+    "next_title": "Why Walking on Escalators Slows Everyone Down"
+  },
+  "qa": {
+    "passed": true,
+    "at": "2026-12-09T11:20:54Z",
+    "title": "Why Walking on Escalators Slows Everyone Down",
+    "failures": 0
+  },
+  "videos": [
+    {
+      "title": "Why Putting Mirrors by Elevators Cuts Waits in Half",
+      "url": "https://www.youtube.com/shorts/DdGf6UXULIA",
+      "published_at": "2026-12-08T17:15:00Z",
+      "views": 152,
+      "story_set": "elevator_lobby_set"
+    },
+    {
+      "title": "Why 1 Single Checkout Line Moves 3× Faster",
+      "url": "https://www.youtube.com/shorts/HaKCgA1kTmU",
+      "published_at": "2026-12-07T17:15:00Z",
+      "views": 625,
+      "story_set": "checkout_queue_set"
+    },
+    {
+      "title": "Why You Walk for $5 Off a Pen—Not a Jacket",
+      "url": "https://www.youtube.com/shorts/uDsdaA05Ccs",
+      "published_at": "2026-12-06T23:05:08Z",
+      "views": 1373,
+      "story_set": "split_room_lab_set"
+    },
+    {
+      "title": "Why Deleting Traffic Lights Cuts Crashes 70%",
+      "url": "https://www.youtube.com/shorts/VagXW_Kv8bY",
+      "published_at": "2026-12-05T15:53:04Z",
+      "views": 1180,
+      "story_set": "shared_plaza_set"
+    },
+    {
+      "title": "Why Buses Always Arrive in Pairs",
+      "url": "https://www.youtube.com/shorts/y0QApgjbOJE",
+      "published_at": "2026-12-04T16:13:29Z",
+      "views": 1260,
+      "story_set": "bus_avenue_set"
+    },
+    {
+      "title": "Why Merging Late Fixes Traffic 40% Faster",
+      "url": "https://www.youtube.com/shorts/75vqR-TuAp8",
+      "published_at": "2026-12-03T17:08:36Z",
+      "views": 966,
+      "story_set": "zipper_highway_set"
+    },
+    {
+      "title": "Why $9.99 Quietly Costs You $4,200",
+      "url": "https://www.youtube.com/shorts/46z7sCusbis",
+      "published_at": "2026-12-02T18:07:45Z",
+      "views": 3,
+      "story_set": ""
+    },
+    {
+      "title": "How 1 Brake Tap Causes a 3-Mile Phantom Jam",
+      "url": "https://www.youtube.com/shorts/sIPJKvM0u90",
+      "published_at": "2026-12-01T07:40:31Z",
+      "views": 161,
+      "story_set": ""
+    },
+    {
+      "title": "Why Blocking an Exit Evacuates 2× Faster",
+      "url": "https://www.youtube.com/shorts/sgxkVebzSLo",
+      "published_at": "2026-11-28T17:34:44Z",
+      "views": 1363,
+      "story_set": ""
+    },
+    {
+      "title": "How 3 Millimeters Steals 20% of Food",
+      "url": "https://www.youtube.com/shorts/kCb1CLBtRyI",
+      "published_at": "2026-11-27T17:27:42Z",
+      "views": 312,
+      "story_set": ""
+    },
+    {
+      "title": "Why Deleting a Road Fixes Traffic",
+      "url": "https://www.youtube.com/shorts/apoaZ8_aHFw",
+      "published_at": "2026-11-26T17:19:53Z",
+      "views": 1516,
+      "story_set": ""
+    },
+    {
+      "title": "Never Order the 2nd Cheapest Menu Item",
+      "url": "https://www.youtube.com/shorts/pY0gE_TOYek",
+      "published_at": "2026-11-25T17:33:46Z",
+      "views": 106,
+      "story_set": ""
+    }
+  ]
+}
