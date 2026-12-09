@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T13:08:12Z",
+  "generated_at": "2026-12-09T13:41:20Z",
   "run": {
     "event": "workflow_dispatch",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/48307284558"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/48314110511"
   },
   "next_slot_utc": "2026-12-09T20:00:00Z",
   "scheduled_waiting": false,
   "last_published_at": "2026-12-08T17:15:00Z",
   "totals": {
     "videos": 36,
-    "views": 11023,
-    "views_7d": 5563
+    "views": 11019,
+    "views_7d": 5559
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -27,8 +27,8 @@
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-09T13:08:09Z",
-    "title": "Why Walking on Escalators Slows Everyone Down",
+    "at": "2026-12-09T13:41:18Z",
+    "title": "Why the Other Checkout Line Always Moves Faster",
     "failures": 0
   },
   "videos": [
@@ -50,7 +50,7 @@
       "title": "Why You Walk for $5 Off a Pen—Not a Jacket",
       "url": "https://www.youtube.com/shorts/uDsdaA05Ccs",
       "published_at": "2026-12-06T23:05:08Z",
-      "views": 1377,
+      "views": 1373,
       "story_set": "split_room_lab_set"
     },
     {
