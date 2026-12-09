@@ -1,18 +1,18 @@
 {
-  "timestamp_utc": "2026-12-09T13:41:18Z",
-  "file": "askorson3d_v12_bank_queue_switch_1796823460.mp4",
-  "sha256": "8ab5c5a4d65240392024f0ef17db31ad61706baaa2d36edb0ade863ccb9d15d4",
-  "episode_id": "v12_bank_queue_switch",
+  "timestamp_utc": "2026-12-09T15:09:31Z",
+  "file": "askorson3d_v12_escalator_stand_both_1796828593.mp4",
+  "sha256": "f560b17e4f3ec0725e5e0bea135483eea86fe68de603e9746ffc10f4989d697a",
+  "episode_id": "v12_escalator_stand_both",
   "diorama": "crowd_bottleneck",
-  "story_set": "checkout_queue_set",
-  "title": "Why the Other Checkout Line Always Moves Faster",
+  "story_set": "escalator_station_set",
+  "title": "Why Walking on Escalators Slows Everyone Down",
   "passed": true,
   "stage": "qa_verify",
   "failures": [],
   "warnings": [],
   "metrics": {
-    "size_mb": 7.91,
-    "duration_sec": 20.4,
+    "size_mb": 12.05,
+    "duration_sec": 20.47,
     "video_codec": "h264",
     "width": 1080,
     "height": 1920,
@@ -23,33 +23,33 @@
     "audio_codec": "aac",
     "audio_channels": 2,
     "audio_sample_rate": 48000,
-    "lufs": -14.13,
-    "true_peak_dbtp": -1.38,
-    "lra_lu": 2.3,
+    "lufs": -14.11,
+    "true_peak_dbtp": -1.24,
+    "lra_lu": 1.9,
     "long_silence_count": 0,
     "black_segment_count": 0,
-    "opening_ssim": 0.71,
+    "opening_ssim": 0.6236,
     "frame_samples": [
       {
         "t_sec": 0.15,
-        "mean_luma": 75.64,
-        "std_luma": 75.93,
-        "dark_pct": 25.66,
-        "laplacian_var": 2035.81
+        "mean_luma": 100.09,
+        "std_luma": 66.22,
+        "dark_pct": 9.21,
+        "laplacian_var": 1988.62
       },
       {
-        "t_sec": 9.18,
-        "mean_luma": 153.11,
-        "std_luma": 59.75,
-        "dark_pct": 1.16,
-        "laplacian_var": 1002.77
+        "t_sec": 9.21,
+        "mean_luma": 106.17,
+        "std_luma": 65.49,
+        "dark_pct": 9.6,
+        "laplacian_var": 1395.55
       },
       {
-        "t_sec": 15.91,
-        "mean_luma": 132.85,
-        "std_luma": 74.59,
-        "dark_pct": 1.42,
-        "laplacian_var": 1404.11
+        "t_sec": 15.96,
+        "mean_luma": 107.34,
+        "std_luma": 64.5,
+        "dark_pct": 8.91,
+        "laplacian_var": 1384.87
       }
     ]
   }

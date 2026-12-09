@@ -2,15 +2,15 @@
   "framework": "AskOrson Story-3D v12 Single-Format Engine (3.15 wps, 7 Full-Screen 3D Worlds, Loop Calibrated)",
   "locked_format": "AskOrson Story-3D v12",
   "story3d_sets_count": 7,
-  "story3d_runway_remaining": 17,
-  "avg_catalog_formula_score": 100.0,
+  "story3d_runway_remaining": 16,
+  "avg_catalog_formula_score": 96.0,
   "adaptive_buckets": {
-    "updated_at": "2026-12-08T15:28:11Z",
-    "channel_median_views": 92.5,
+    "updated_at": "2026-12-09T15:10:00Z",
+    "channel_median_views": 106.0,
     "recommended_focus_bucket": "decision_paradoxes",
     "weights": {
-      "decision_paradoxes": 0.8134,
-      "mind_traps": 0.1866,
+      "decision_paradoxes": 1.0,
+      "mind_traps": 0.0,
       "ai_system_secrets": 0.0,
       "money_math_traps": 0.0
     },
@@ -19,23 +19,23 @@
         "label": "Everyday Paradoxes & 3D Simulations",
         "playlist": "AskOrson 3D: Decision Paradoxes & Game Theory",
         "active": true,
-        "videos_count": 11,
-        "total_views": 9149,
-        "avg_views": 831.7,
-        "outlier_x": 8.99,
-        "base_weight": 0.7,
-        "adaptive_weight": 0.8134
+        "videos_count": 12,
+        "total_views": 9180,
+        "avg_views": 765.0,
+        "outlier_x": 7.22,
+        "base_weight": 1.0,
+        "adaptive_weight": 1.0
       },
       "mind_traps": {
         "label": "Everyday Psychology & Mind Traps",
         "playlist": "AskOrson 3D: Psychology & Mind Traps",
-        "active": true,
+        "active": false,
         "videos_count": 12,
-        "total_views": 420,
-        "avg_views": 35.0,
-        "outlier_x": 0.38,
-        "base_weight": 0.3,
-        "adaptive_weight": 0.1866
+        "total_views": 573,
+        "avg_views": 47.8,
+        "outlier_x": 0.45,
+        "base_weight": 0.0,
+        "adaptive_weight": 0.0
       },
       "ai_system_secrets": {
         "label": "Legacy: How AI & Algorithms Work (Retired)",
@@ -55,7 +55,7 @@
         "videos_count": 3,
         "total_views": 325,
         "avg_views": 108.3,
-        "outlier_x": 1.17,
+        "outlier_x": 1.02,
         "base_weight": 0.0,
         "adaptive_weight": 0.0
       }
@@ -70,10 +70,10 @@
       "story_set": "",
       "hook_badge": "NEVER ORDER #2!",
       "published": true,
-      "score": 88,
-      "grade": "A",
+      "score": 80,
+      "grade": "B",
       "title_chars": 38,
-      "est_duration_sec": 31.1
+      "est_duration_sec": 37.3
     },
     {
       "id": "decoy_popcorn",
@@ -86,7 +86,7 @@
       "score": 59,
       "grade": "C",
       "title_chars": 49,
-      "est_duration_sec": 55.2
+      "est_duration_sec": 66.2
     },
     {
       "id": "loss_aversion_scale",
@@ -96,10 +96,10 @@
       "story_set": "",
       "hook_badge": "-$100 HURTS 2X MORE",
       "published": true,
-      "score": 71,
-      "grade": "B",
+      "score": 67,
+      "grade": "C",
       "title_chars": 51,
-      "est_duration_sec": 48.6
+      "est_duration_sec": 58.2
     },
     {
       "id": "supermarket_maze_trap",
@@ -109,10 +109,10 @@
       "story_set": "",
       "hook_badge": "THE BACK-WALL MILK TRAP",
       "published": true,
-      "score": 65,
+      "score": 61,
       "grade": "C",
       "title_chars": 50,
-      "est_duration_sec": 51.4
+      "est_duration_sec": 61.6
     },
     {
       "id": "jam_choice_overload",
@@ -122,10 +122,10 @@
       "story_set": "",
       "hook_badge": "6 JARS BEAT 24 (10X)",
       "published": true,
-      "score": 68,
+      "score": 64,
       "grade": "C",
       "title_chars": 39,
-      "est_duration_sec": 48.9
+      "est_duration_sec": 58.6
     },
     {
       "id": "ben_franklin_favor",
@@ -135,10 +135,10 @@
       "story_set": "",
       "hook_badge": "FAVOR WINS ANY RIVAL",
       "published": true,
-      "score": 62,
+      "score": 58,
       "grade": "C",
       "title_chars": 44,
-      "est_duration_sec": 54.9
+      "est_duration_sec": 65.8
     },
     {
       "id": "zeigarnik_open_loop",
@@ -148,10 +148,10 @@
       "story_set": "",
       "hook_badge": "THE OPEN-LOOP BRAIN DRAIN",
       "published": true,
-      "score": 55,
+      "score": 51,
       "grade": "C",
       "title_chars": 45,
-      "est_duration_sec": 49.2
+      "est_duration_sec": 58.9
     },
     {
       "id": "sunk_cost_trap",
@@ -161,10 +161,10 @@
       "story_set": "",
       "hook_badge": "PAID = TRAPPED BRAIN",
       "published": true,
-      "score": 57,
+      "score": 47,
       "grade": "C",
       "title_chars": 46,
-      "est_duration_sec": 52.7
+      "est_duration_sec": 63.1
     },
     {
       "id": "anchoring_first_number",
@@ -174,10 +174,10 @@
       "story_set": "",
       "hook_badge": "1ST NUMBER HIJACKS YOU",
       "published": true,
-      "score": 62,
+      "score": 58,
       "grade": "C",
       "title_chars": 47,
-      "est_duration_sec": 51.4
+      "est_duration_sec": 61.6
     },
     {
       "id": "spotlight_effect_ring",
@@ -190,7 +190,7 @@
       "score": 57,
       "grade": "C",
       "title_chars": 44,
-      "est_duration_sec": 49.2
+      "est_duration_sec": 58.9
     },
     {
       "id": "ikea_effort_bias",
@@ -200,10 +200,10 @@
       "story_set": "",
       "hook_badge": "EFFORT = FAKE VALUE",
       "published": true,
-      "score": 55,
+      "score": 51,
       "grade": "C",
       "title_chars": 50,
-      "est_duration_sec": 48.3
+      "est_duration_sec": 57.8
     },
     {
       "id": "v12_elevator_mirror",
@@ -213,10 +213,10 @@
       "story_set": "elevator_lobby_set",
       "hook_badge": "MIRRORS CUT WAITS IN HALF",
       "published": true,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 51,
-      "est_duration_sec": 29.5
+      "est_duration_sec": 37.6
     },
     {
       "id": "v12_free_zero_price",
@@ -226,10 +226,10 @@
       "story_set": "split_room_lab_set",
       "hook_badge": "$0 SHIPPING BEATS $10 OFF",
       "published": false,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 44,
-      "est_duration_sec": 29.5
+      "est_duration_sec": 37.6
     },
     {
       "id": "v12_close_door_button",
@@ -239,10 +239,10 @@
       "story_set": "elevator_lobby_set",
       "hook_badge": "THE FAKE CLOSE BUTTON",
       "published": false,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 40,
-      "est_duration_sec": 31.4
+      "est_duration_sec": 39.5
     },
     {
       "id": "v12_decoy_menu_anchor",
@@ -252,10 +252,10 @@
       "story_set": "split_room_lab_set",
       "hook_badge": "THE $120 FAKE MENU TRAP",
       "published": false,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 39,
-      "est_duration_sec": 29.8
+      "est_duration_sec": 38.4
     },
     {
       "id": "v12_paradox_of_effort",
@@ -265,10 +265,10 @@
       "story_set": "split_room_lab_set",
       "hook_badge": "INSTANT = LESS TRUSTED?!",
       "published": false,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 46,
-      "est_duration_sec": 30.2
+      "est_duration_sec": 38.8
     },
     {
       "id": "v12_framed_90_percent",
@@ -278,10 +278,10 @@
       "story_set": "split_room_lab_set",
       "hook_badge": "90% FREE BEATS 10% FAT",
       "published": false,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 43,
-      "est_duration_sec": 31.1
+      "est_duration_sec": 39.2
     },
     {
       "id": "v10_zipper_merge",
@@ -291,10 +291,10 @@
       "story_set": "zipper_highway_set",
       "hook_badge": "EARLY MERGE = WORSE JAM",
       "published": true,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 41,
-      "est_duration_sec": 33.7
+      "est_duration_sec": 42.6
     },
     {
       "id": "v10_bus_bunching",
@@ -304,10 +304,10 @@
       "story_set": "bus_avenue_set",
       "hook_badge": "WHY 3 BUSES ARRIVE AT ONCE",
       "published": true,
-      "score": 94,
+      "score": 96,
       "grade": "A+",
       "title_chars": 32,
-      "est_duration_sec": 32.1
+      "est_duration_sec": 40.7
     },
     {
       "id": "v10_shared_space",
@@ -317,10 +317,10 @@
       "story_set": "shared_plaza_set",
       "hook_badge": "NO LIGHTS = 70% FEWER CRASHES",
       "published": true,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 44,
-      "est_duration_sec": 31.7
+      "est_duration_sec": 39.9
     },
     {
       "id": "v11_invisible_border_price",
@@ -330,10 +330,10 @@
       "story_set": "split_room_lab_set",
       "hook_badge": "SAME $5, TWO DIFFERENT BRAINS",
       "published": true,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 42,
-      "est_duration_sec": 31.7
+      "est_duration_sec": 40.3
     },
     {
       "id": "v12_serpentine_queue",
@@ -343,10 +343,10 @@
       "story_set": "checkout_queue_set",
       "hook_badge": "1 LINE BEATS 3 LINES (3×)",
       "published": true,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 42,
-      "est_duration_sec": 29.2
+      "est_duration_sec": 37.6
     },
     {
       "id": "v12_escalator_stand_both",
@@ -354,12 +354,12 @@
       "niche": "decision_paradoxes",
       "diorama": "crowd_bottleneck",
       "story_set": "escalator_station_set",
-      "hook_badge": "STAND BOTH = +30% FASTER",
-      "published": false,
-      "score": 100,
+      "hook_badge": "STAND BOTH = +30% PEOPLE",
+      "published": true,
+      "score": 96,
       "grade": "A+",
       "title_chars": 45,
-      "est_duration_sec": 29.8
+      "est_duration_sec": 24.3
     },
     {
       "id": "v12_induced_demand_lanes",
@@ -369,10 +369,10 @@
       "story_set": "zipper_highway_set",
       "hook_badge": "MORE LANES = WORSE TRAFFIC",
       "published": false,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 44,
-      "est_duration_sec": 29.8
+      "est_duration_sec": 24.0
     },
     {
       "id": "v12_express_lane_trap",
@@ -382,10 +382,10 @@
       "story_set": "checkout_queue_set",
       "hook_badge": "FULL CART BEATS 4 SMALL",
       "published": false,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 49,
-      "est_duration_sec": 30.2
+      "est_duration_sec": 24.0
     },
     {
       "id": "v12_inspection_paradox",
@@ -393,12 +393,12 @@
       "niche": "decision_paradoxes",
       "diorama": "bus_bunching",
       "story_set": "bus_avenue_set",
-      "hook_badge": "10-MIN BUS = 18-MIN WAIT?!",
+      "hook_badge": "10-MIN BUS, LONGER WAIT",
       "published": false,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 39,
-      "est_duration_sec": 30.8
+      "est_duration_sec": 25.5
     },
     {
       "id": "v12_roundabout_speed",
@@ -408,10 +408,10 @@
       "story_set": "shared_plaza_set",
       "hook_badge": "SLOWER ENTRY = -80% CRASHES",
       "published": false,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 41,
-      "est_duration_sec": 29.8
+      "est_duration_sec": 24.0
     },
     {
       "id": "v12_subway_platform_jam",
@@ -419,12 +419,12 @@
       "niche": "decision_paradoxes",
       "diorama": "crowd_bottleneck",
       "story_set": "escalator_station_set",
-      "hook_badge": "RUSHING IN = 2× SLOWER TRAIN",
+      "hook_badge": "SHOVING IN = SLOWER TRAIN",
       "published": false,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 48,
-      "est_duration_sec": 30.2
+      "est_duration_sec": 24.3
     },
     {
       "id": "v12_speed_limit_flow",
@@ -434,10 +434,10 @@
       "story_set": "zipper_highway_set",
       "hook_badge": "SLOWER LIMIT = FASTER TRIP",
       "published": false,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 47,
-      "est_duration_sec": 31.1
+      "est_duration_sec": 24.3
     },
     {
       "id": "v12_bank_queue_switch",
@@ -447,10 +447,10 @@
       "story_set": "checkout_queue_set",
       "hook_badge": "67% CHANCE YOUR LINE LOSES",
       "published": false,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 47,
-      "est_duration_sec": 31.1
+      "est_duration_sec": 25.1
     },
     {
       "id": "v12_floor_skip_elevator",
@@ -458,12 +458,12 @@
       "niche": "decision_paradoxes",
       "diorama": "balance_scale",
       "story_set": "elevator_lobby_set",
-      "hook_badge": "NO BUTTONS INSIDE = 40% FASTER",
+      "hook_badge": "NO BUTTONS = FEWER STOPS",
       "published": false,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 53,
-      "est_duration_sec": 30.8
+      "est_duration_sec": 24.0
     },
     {
       "id": "v12_bus_skip_stop",
@@ -473,10 +473,10 @@
       "story_set": "bus_avenue_set",
       "hook_badge": "HALF THE STOPS = FASTER TRIP",
       "published": false,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 50,
-      "est_duration_sec": 30.5
+      "est_duration_sec": 24.7
     },
     {
       "id": "v12_crosswalk_zigzag",
@@ -486,10 +486,10 @@
       "story_set": "shared_plaza_set",
       "hook_badge": "PAINTED LINES = HIGHER RISK?!",
       "published": false,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 47,
-      "est_duration_sec": 29.5
+      "est_duration_sec": 25.5
     },
     {
       "id": "v12_metro_exit_left",
@@ -497,12 +497,12 @@
       "niche": "decision_paradoxes",
       "diorama": "crowd_bottleneck",
       "story_set": "escalator_station_set",
-      "hook_badge": "DIVIDE A TUNNEL = +40% FLOW",
+      "hook_badge": "SPLIT THE TUNNEL = FASTER",
       "published": false,
-      "score": 100,
+      "score": 96,
       "grade": "A+",
       "title_chars": 51,
-      "est_duration_sec": 30.2
+      "est_duration_sec": 22.8
     },
     {
       "id": "v9_crowd_pillar",
@@ -512,10 +512,10 @@
       "story_set": "",
       "hook_badge": "BLOCK THE EXIT = FASTER?!",
       "published": true,
-      "score": 96,
-      "grade": "A+",
+      "score": 88,
+      "grade": "A",
       "title_chars": 40,
-      "est_duration_sec": 31.1
+      "est_duration_sec": 37.3
     },
     {
       "id": "v9_phantom_jam",
@@ -525,10 +525,10 @@
       "story_set": "",
       "hook_badge": "1 BRAKE TAP = 3-MILE JAM",
       "published": true,
-      "score": 87,
+      "score": 83,
       "grade": "A",
       "title_chars": 43,
-      "est_duration_sec": 31.4
+      "est_duration_sec": 37.6
     },
     {
       "id": "v8_bat_ball_110",
@@ -538,10 +538,10 @@
       "story_set": "",
       "hook_badge": "$1.10 = NOT 10¢?!",
       "published": true,
-      "score": 79,
+      "score": 71,
       "grade": "B",
       "title_chars": 29,
-      "est_duration_sec": 35.2
+      "est_duration_sec": 42.2
     },
     {
       "id": "v8_braess_road",
@@ -551,10 +551,10 @@
       "story_set": "",
       "hook_badge": "NEW ROAD = WORSE JAM",
       "published": true,
-      "score": 96,
-      "grade": "A+",
+      "score": 88,
+      "grade": "A",
       "title_chars": 33,
-      "est_duration_sec": 29.8
+      "est_duration_sec": 35.7
     },
     {
       "id": "monty_hall_trap",
@@ -564,10 +564,10 @@
       "story_set": "",
       "hook_badge": "SWITCHING DOUBLES ODDS",
       "published": true,
-      "score": 71,
-      "grade": "B",
+      "score": 67,
+      "grade": "C",
       "title_chars": 50,
-      "est_duration_sec": 49.8
+      "est_duration_sec": 59.7
     },
     {
       "id": "birthday_paradox_ring",
@@ -580,7 +580,7 @@
       "score": 70,
       "grade": "B",
       "title_chars": 49,
-      "est_duration_sec": 45.4
+      "est_duration_sec": 54.4
     },
     {
       "id": "v8_penny_million",
@@ -590,10 +590,10 @@
       "story_set": "",
       "hook_badge": "1¢ BEATS $1,000,000?!",
       "published": true,
-      "score": 85,
-      "grade": "A",
+      "score": 77,
+      "grade": "B",
       "title_chars": 33,
-      "est_duration_sec": 30.2
+      "est_duration_sec": 36.1
     },
     {
       "id": "v8_shrink_3mm",
@@ -603,10 +603,10 @@
       "story_set": "",
       "hook_badge": "3MM = 20% GONE",
       "published": true,
-      "score": 96,
-      "grade": "A+",
+      "score": 88,
+      "grade": "A",
       "title_chars": 36,
-      "est_duration_sec": 29.8
+      "est_duration_sec": 35.7
     },
     {
       "id": "v8_drip_999",
@@ -616,10 +616,10 @@
       "story_set": "",
       "hook_badge": "$9.99 → $4,200 GONE",
       "published": true,
-      "score": 51,
+      "score": 63,
       "grade": "C",
       "title_chars": 34,
-      "est_duration_sec": 25.4
+      "est_duration_sec": 30.4
     }
   ],
   "retention_targets": {
