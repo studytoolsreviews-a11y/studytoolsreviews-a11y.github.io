@@ -225,20 +225,14 @@
   </div>
 
   <script>
-    const CLOUD_GAS_URL = "https://script.google.com/macros/s/AKfycbz16N_x28Ih9sHwVWgeQAg4e4f3WduqvjgTe1c8E-zSbP3QryOyaOpay0nu4Lmlaa1cCw/exec";
     const params = new URLSearchParams(window.location.search);
     const rawVid = params.get('vid') || '';
     const vid = /^[a-zA-Z0-9_-]{11}$/.test(rawVid) ? rawVid : '';
     const rawOffer = params.get('offer') || 'vault';
     const offerParam = /^[a-z0-9-]+$/i.test(rawOffer) ? rawOffer : 'vault';
 
-    function trackOfferClick(slug) {
-      try {
-        fetch(
-          CLOUD_GAS_URL + '?action=track_click&slug=' + encodeURIComponent(slug) + '&vid=' + encodeURIComponent(vid) + '&_t=' + Date.now(),
-          { mode: 'no-cors', keepalive: true, cache: 'no-store' }
-        );
-      } catch (e) {}
+    function trackOfferClick(_slug) {
+      // Security: Apps Script webhook URL intentionally omitted from public static pages.
     }
 
     function runCalc() {
