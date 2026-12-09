@@ -1,7 +1,7 @@
 {
-  "timestamp_utc": "2026-12-09T12:13:36Z",
-  "file": "askorson3d_v12_escalator_stand_both_1796817784.mp4",
-  "sha256": "210d7708c419532b997d72464f73f9ff5772647a53e29eae2c9658c99f52fa32",
+  "timestamp_utc": "2026-12-09T13:08:09Z",
+  "file": "askorson3d_v12_escalator_stand_both_1796821223.mp4",
+  "sha256": "fb80cfb67e2a481c60dfe3b4d905e1592b63d362a72d317d66cb7541dfd136e6",
   "episode_id": "v12_escalator_stand_both",
   "diorama": "crowd_bottleneck",
   "story_set": "escalator_station_set",
@@ -11,8 +11,8 @@
   "failures": [],
   "warnings": [],
   "metrics": {
-    "size_mb": 19.11,
-    "duration_sec": 33.37,
+    "size_mb": 21.71,
+    "duration_sec": 38.07,
     "video_codec": "h264",
     "width": 1080,
     "height": 1920,
@@ -23,33 +23,33 @@
     "audio_codec": "aac",
     "audio_channels": 2,
     "audio_sample_rate": 48000,
-    "lufs": -14.05,
-    "true_peak_dbtp": -1.5,
-    "lra_lu": 2.8,
+    "lufs": -14.32,
+    "true_peak_dbtp": -1.34,
+    "lra_lu": 2.3,
     "long_silence_count": 0,
     "black_segment_count": 0,
-    "opening_ssim": 0.6236,
+    "opening_ssim": 0.6238,
     "frame_samples": [
       {
         "t_sec": 0.15,
         "mean_luma": 100.09,
-        "std_luma": 66.2,
-        "dark_pct": 9.21,
-        "laplacian_var": 1996.32
+        "std_luma": 66.22,
+        "dark_pct": 9.22,
+        "laplacian_var": 1988.41
       },
       {
-        "t_sec": 15.02,
-        "mean_luma": 106.2,
-        "std_luma": 64.98,
-        "dark_pct": 9.6,
-        "laplacian_var": 1333.24
+        "t_sec": 17.13,
+        "mean_luma": 105.55,
+        "std_luma": 65.93,
+        "dark_pct": 9.93,
+        "laplacian_var": 1527.68
       },
       {
-        "t_sec": 26.03,
-        "mean_luma": 108.14,
-        "std_luma": 64.86,
-        "dark_pct": 9.16,
-        "laplacian_var": 1496.38
+        "t_sec": 29.69,
+        "mean_luma": 107.54,
+        "std_luma": 64.41,
+        "dark_pct": 8.86,
+        "laplacian_var": 1375.5
       }
     ]
   }
