@@ -1,7 +1,11 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T11:30:39Z",
-  "run": {},
+  "generated_at": "2026-12-09T12:13:39Z",
+  "run": {
+    "event": "workflow_dispatch",
+    "outcome": "",
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/48297379216"
+  },
   "next_slot_utc": "2026-12-09T20:00:00Z",
   "scheduled_waiting": false,
   "last_published_at": "2026-12-08T17:15:00Z",
@@ -23,7 +27,7 @@
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-09T11:20:54Z",
+    "at": "2026-12-09T12:13:36Z",
     "title": "Why Walking on Escalators Slows Everyone Down",
     "failures": 0
   },
