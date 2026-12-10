@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-09T15:10:00Z",
+  "updated_at": "2026-12-10T15:09:40Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "v12_escalator_stand_both",
+      "title": "Why Walking on Escalators Slows Everyone Down",
+      "niche": "decision_paradoxes",
+      "story_set": "escalator_station_set",
+      "diorama": "crowd_bottleneck",
+      "duration_sec": 20.4,
+      "renderedAt": "2026-12-09T15:10:00Z",
+      "youtube_url": "https://www.youtube.com/shorts/OSXYt4Xdv5g",
+      "tiktok_caption": "Why Walking on Escalators Slows Everyone Down\n\nWould you actually obey a stand-on-both-sides escalator rule during rush hour?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Why Walking on Escalators Slows Everyone Down — explained in AskOrson Story-3D.\n\nWould you actually obey a stand-on-both-sides escalator rule during rush hour?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "v12_elevator_mirror",
       "title": "Why Putting Mirrors by Elevators Cuts Waits in Half",

@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-09T15:10:03Z",
+  "generated_at": "2026-12-10T15:09:44Z",
   "run": {
     "event": "schedule",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/48330842719"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/48574294219"
   },
-  "next_slot_utc": "2026-12-09T20:00:00Z",
+  "next_slot_utc": "2026-12-10T20:00:00Z",
   "scheduled_waiting": true,
-  "last_published_at": "2026-12-08T17:15:00Z",
+  "last_published_at": "2026-12-09T20:00:00Z",
   "totals": {
-    "videos": 36,
-    "views": 11024,
-    "views_7d": 5564
+    "videos": 37,
+    "views": 12025,
+    "views_7d": 6561
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -22,21 +22,28 @@
     "story_set": ""
   },
   "queue": {
-    "remaining": 11,
-    "next_title": "Why Adding Highway Lanes Makes Traffic Worse"
+    "remaining": 10,
+    "next_title": "Why 1 Full Cart Beats 4 Small Baskets at Checkout"
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-09T15:09:31Z",
-    "title": "Why Walking on Escalators Slows Everyone Down",
+    "at": "2026-12-10T15:09:04Z",
+    "title": "Why Adding Highway Lanes Makes Traffic Worse",
     "failures": 0
   },
   "videos": [
     {
+      "title": "Why Walking on Escalators Slows Everyone Down",
+      "url": "https://www.youtube.com/shorts/OSXYt4Xdv5g",
+      "published_at": "2026-12-09T20:00:00Z",
+      "views": 994,
+      "story_set": "escalator_station_set"
+    },
+    {
       "title": "Why Putting Mirrors by Elevators Cuts Waits in Half",
       "url": "https://www.youtube.com/shorts/DdGf6UXULIA",
       "published_at": "2026-12-08T17:15:00Z",
-      "views": 153,
+      "views": 158,
       "story_set": "elevator_lobby_set"
     },
     {
@@ -50,7 +57,7 @@
       "title": "Why You Walk for $5 Off a Pen—Not a Jacket",
       "url": "https://www.youtube.com/shorts/uDsdaA05Ccs",
       "published_at": "2026-12-06T23:05:08Z",
-      "views": 1377,
+      "views": 1378,
       "story_set": "split_room_lab_set"
     },
     {
@@ -92,7 +99,7 @@
       "title": "Why Blocking an Exit Evacuates 2× Faster",
       "url": "https://www.youtube.com/shorts/sgxkVebzSLo",
       "published_at": "2026-11-28T17:34:44Z",
-      "views": 1363,
+      "views": 1364,
       "story_set": ""
     },
     {
@@ -107,13 +114,6 @@
       "url": "https://www.youtube.com/shorts/apoaZ8_aHFw",
       "published_at": "2026-11-26T17:19:53Z",
       "views": 1516,
-      "story_set": ""
-    },
-    {
-      "title": "Never Order the 2nd Cheapest Menu Item",
-      "url": "https://www.youtube.com/shorts/pY0gE_TOYek",
-      "published_at": "2026-11-25T17:33:46Z",
-      "views": 106,
       "story_set": ""
     }
   ]

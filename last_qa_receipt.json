@@ -1,18 +1,18 @@
 {
-  "timestamp_utc": "2026-12-09T15:09:31Z",
-  "file": "askorson3d_v12_escalator_stand_both_1796828593.mp4",
-  "sha256": "f560b17e4f3ec0725e5e0bea135483eea86fe68de603e9746ffc10f4989d697a",
-  "episode_id": "v12_escalator_stand_both",
-  "diorama": "crowd_bottleneck",
-  "story_set": "escalator_station_set",
-  "title": "Why Walking on Escalators Slows Everyone Down",
+  "timestamp_utc": "2026-12-10T15:09:04Z",
+  "file": "askorson3d_v12_induced_demand_lanes_1796914921.mp4",
+  "sha256": "ea39960aa437990630e2b308dc370d2a8f4c9e7233d61c24f3a98897b6d3ab58",
+  "episode_id": "v12_induced_demand_lanes",
+  "diorama": "zipper_merge",
+  "story_set": "zipper_highway_set",
+  "title": "Why Adding Highway Lanes Makes Traffic Worse",
   "passed": true,
   "stage": "qa_verify",
   "failures": [],
   "warnings": [],
   "metrics": {
-    "size_mb": 12.05,
-    "duration_sec": 20.47,
+    "size_mb": 11.58,
+    "duration_sec": 19.9,
     "video_codec": "h264",
     "width": 1080,
     "height": 1920,
@@ -23,33 +23,33 @@
     "audio_codec": "aac",
     "audio_channels": 2,
     "audio_sample_rate": 48000,
-    "lufs": -14.11,
-    "true_peak_dbtp": -1.24,
-    "lra_lu": 1.9,
+    "lufs": -14.03,
+    "true_peak_dbtp": -1.33,
+    "lra_lu": 3.0,
     "long_silence_count": 0,
     "black_segment_count": 0,
-    "opening_ssim": 0.6236,
+    "opening_ssim": 0.6977,
     "frame_samples": [
       {
         "t_sec": 0.15,
-        "mean_luma": 100.09,
-        "std_luma": 66.22,
-        "dark_pct": 9.21,
-        "laplacian_var": 1988.62
+        "mean_luma": 104.07,
+        "std_luma": 70.12,
+        "dark_pct": 20.42,
+        "laplacian_var": 1872.03
       },
       {
-        "t_sec": 9.21,
-        "mean_luma": 106.17,
-        "std_luma": 65.49,
-        "dark_pct": 9.6,
-        "laplacian_var": 1395.55
+        "t_sec": 8.96,
+        "mean_luma": 109.84,
+        "std_luma": 60.7,
+        "dark_pct": 13.76,
+        "laplacian_var": 1364.72
       },
       {
-        "t_sec": 15.96,
-        "mean_luma": 107.34,
-        "std_luma": 64.5,
-        "dark_pct": 8.91,
-        "laplacian_var": 1384.87
+        "t_sec": 15.52,
+        "mean_luma": 108.58,
+        "std_luma": 61.3,
+        "dark_pct": 15.33,
+        "laplacian_var": 1236.48
       }
     ]
   }

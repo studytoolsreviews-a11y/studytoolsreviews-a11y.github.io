@@ -2,11 +2,11 @@
   "framework": "AskOrson Story-3D v12 Single-Format Engine (3.15 wps, 7 Full-Screen 3D Worlds, Loop Calibrated)",
   "locked_format": "AskOrson Story-3D v12",
   "story3d_sets_count": 7,
-  "story3d_runway_remaining": 16,
+  "story3d_runway_remaining": 15,
   "avg_catalog_formula_score": 96.0,
   "adaptive_buckets": {
-    "updated_at": "2026-12-09T15:10:00Z",
-    "channel_median_views": 106.0,
+    "updated_at": "2026-12-10T15:09:40Z",
+    "channel_median_views": 115.5,
     "recommended_focus_bucket": "decision_paradoxes",
     "weights": {
       "decision_paradoxes": 1.0,
@@ -19,10 +19,10 @@
         "label": "Everyday Paradoxes & 3D Simulations",
         "playlist": "AskOrson 3D: Decision Paradoxes & Game Theory",
         "active": true,
-        "videos_count": 12,
-        "total_views": 9180,
-        "avg_views": 765.0,
-        "outlier_x": 7.22,
+        "videos_count": 13,
+        "total_views": 10176,
+        "avg_views": 782.8,
+        "outlier_x": 6.78,
         "base_weight": 1.0,
         "adaptive_weight": 1.0
       },
@@ -31,9 +31,9 @@
         "playlist": "AskOrson 3D: Psychology & Mind Traps",
         "active": false,
         "videos_count": 12,
-        "total_views": 573,
-        "avg_views": 47.8,
-        "outlier_x": 0.45,
+        "total_views": 578,
+        "avg_views": 48.2,
+        "outlier_x": 0.42,
         "base_weight": 0.0,
         "adaptive_weight": 0.0
       },
@@ -55,7 +55,7 @@
         "videos_count": 3,
         "total_views": 325,
         "avg_views": 108.3,
-        "outlier_x": 1.02,
+        "outlier_x": 0.94,
         "base_weight": 0.0,
         "adaptive_weight": 0.0
       }
@@ -368,7 +368,7 @@
       "diorama": "zipper_merge",
       "story_set": "zipper_highway_set",
       "hook_badge": "MORE LANES = WORSE TRAFFIC",
-      "published": false,
+      "published": true,
       "score": 96,
       "grade": "A+",
       "title_chars": 44,
@@ -389,7 +389,7 @@
     },
     {
       "id": "v12_inspection_paradox",
-      "title": "Why Your Bus Always Takes Twice as Long",
+      "title": "Why Your Bus Wait Is Worse Than the Schedule Says",
       "niche": "decision_paradoxes",
       "diorama": "bus_bunching",
       "story_set": "bus_avenue_set",
@@ -397,25 +397,25 @@
       "published": false,
       "score": 96,
       "grade": "A+",
-      "title_chars": 39,
-      "est_duration_sec": 25.5
+      "title_chars": 49,
+      "est_duration_sec": 25.9
     },
     {
       "id": "v12_roundabout_speed",
-      "title": "Why Roundabouts Cut Deadly Crashes by 80%",
+      "title": "Why Roundabouts Cut Deadly Crashes",
       "niche": "decision_paradoxes",
       "diorama": "shared_space",
       "story_set": "shared_plaza_set",
-      "hook_badge": "SLOWER ENTRY = -80% CRASHES",
+      "hook_badge": "SLOWER ENTRY = FEWER CRASHES",
       "published": false,
       "score": 96,
       "grade": "A+",
-      "title_chars": 41,
-      "est_duration_sec": 24.0
+      "title_chars": 34,
+      "est_duration_sec": 22.4
     },
     {
       "id": "v12_subway_platform_jam",
-      "title": "Why Boarding Trains First Slows Every Commute 2×",
+      "title": "Why Shoving Onto Trains Makes Every Commute Slower",
       "niche": "decision_paradoxes",
       "diorama": "crowd_bottleneck",
       "story_set": "escalator_station_set",
@@ -423,7 +423,7 @@
       "published": false,
       "score": 96,
       "grade": "A+",
-      "title_chars": 48,
+      "title_chars": 50,
       "est_duration_sec": 24.3
     },
     {
@@ -454,7 +454,7 @@
     },
     {
       "id": "v12_floor_skip_elevator",
-      "title": "Why Removing Elevator Buttons Moves Crowds 40% Faster",
+      "title": "Why Removing Elevator Buttons Can Make Rides Faster",
       "niche": "decision_paradoxes",
       "diorama": "balance_scale",
       "story_set": "elevator_lobby_set",
@@ -462,7 +462,7 @@
       "published": false,
       "score": 96,
       "grade": "A+",
-      "title_chars": 53,
+      "title_chars": 51,
       "est_duration_sec": 24.0
     },
     {
@@ -480,7 +480,7 @@
     },
     {
       "id": "v12_crosswalk_zigzag",
-      "title": "Why Painted Crosswalks Can Double Street Danger",
+      "title": "Why Painted Crosswalks Can Make Streets Riskier",
       "niche": "decision_paradoxes",
       "diorama": "shared_space",
       "story_set": "shared_plaza_set",
@@ -493,7 +493,7 @@
     },
     {
       "id": "v12_metro_exit_left",
-      "title": "Why Blocking a Subway Hall Clears Crowds 40% Faster",
+      "title": "Why Blocking a Subway Hall Clears Crowds Faster",
       "niche": "decision_paradoxes",
       "diorama": "crowd_bottleneck",
       "story_set": "escalator_station_set",
@@ -501,7 +501,7 @@
       "published": false,
       "score": 96,
       "grade": "A+",
-      "title_chars": 51,
+      "title_chars": 47,
       "est_duration_sec": 22.8
     },
     {
