@@ -1,18 +1,20 @@
 {
-  "timestamp_utc": "2026-12-10T15:09:04Z",
-  "file": "askorson3d_v12_induced_demand_lanes_1796914921.mp4",
-  "sha256": "ea39960aa437990630e2b308dc370d2a8f4c9e7233d61c24f3a98897b6d3ab58",
-  "episode_id": "v12_induced_demand_lanes",
-  "diorama": "zipper_merge",
-  "story_set": "zipper_highway_set",
-  "title": "Why Adding Highway Lanes Makes Traffic Worse",
-  "passed": true,
+  "timestamp_utc": "2026-12-11T15:05:44Z",
+  "file": "askorson3d_v12_inspection_paradox_1797001012.mp4",
+  "sha256": "b68122c02327cf1d417b1e02d63082da32b75943d7ec926e0588aeef4c4d8dab",
+  "episode_id": "v12_inspection_paradox",
+  "diorama": "bus_bunching",
+  "story_set": "bus_avenue_set",
+  "title": "Why Your Bus Wait Is Worse Than the Schedule Says",
+  "passed": false,
   "stage": "qa_verify",
-  "failures": [],
+  "failures": [
+    "Audio True Peak too hot / clipping risk: 0.22 dBTP (must be <= -0.8)"
+  ],
   "warnings": [],
   "metrics": {
-    "size_mb": 11.58,
-    "duration_sec": 19.9,
+    "size_mb": 10.37,
+    "duration_sec": 19.23,
     "video_codec": "h264",
     "width": 1080,
     "height": 1920,
@@ -23,33 +25,33 @@
     "audio_codec": "aac",
     "audio_channels": 2,
     "audio_sample_rate": 48000,
-    "lufs": -14.03,
-    "true_peak_dbtp": -1.33,
-    "lra_lu": 3.0,
+    "lufs": -13.91,
+    "true_peak_dbtp": 0.22,
+    "lra_lu": 2.6,
     "long_silence_count": 0,
     "black_segment_count": 0,
-    "opening_ssim": 0.6977,
+    "opening_ssim": 0.7315,
     "frame_samples": [
       {
         "t_sec": 0.15,
-        "mean_luma": 104.07,
-        "std_luma": 70.12,
-        "dark_pct": 20.42,
-        "laplacian_var": 1872.03
+        "mean_luma": 47.17,
+        "std_luma": 54.12,
+        "dark_pct": 26.04,
+        "laplacian_var": 1594.03
       },
       {
-        "t_sec": 8.96,
-        "mean_luma": 109.84,
-        "std_luma": 60.7,
-        "dark_pct": 13.76,
-        "laplacian_var": 1364.72
+        "t_sec": 8.65,
+        "mean_luma": 53.81,
+        "std_luma": 50.26,
+        "dark_pct": 20.19,
+        "laplacian_var": 891.15
       },
       {
-        "t_sec": 15.52,
-        "mean_luma": 108.58,
-        "std_luma": 61.3,
-        "dark_pct": 15.33,
-        "laplacian_var": 1236.48
+        "t_sec": 15.0,
+        "mean_luma": 56.06,
+        "std_luma": 51.23,
+        "dark_pct": 18.16,
+        "laplacian_var": 981.87
       }
     ]
   }
