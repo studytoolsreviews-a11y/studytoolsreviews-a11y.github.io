@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-10T15:09:40Z",
+  "updated_at": "2026-12-11T17:45:26Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "v12_induced_demand_lanes",
+      "title": "Why Adding Highway Lanes Makes Traffic Worse",
+      "niche": "decision_paradoxes",
+      "story_set": "zipper_highway_set",
+      "diorama": "zipper_merge",
+      "duration_sec": 19.9,
+      "renderedAt": "2026-12-10T15:09:40Z",
+      "youtube_url": "https://www.youtube.com/shorts/f_qOI9Z5-Ns",
+      "tiktok_caption": "Why Adding Highway Lanes Makes Traffic Worse\n\nHave you ever watched a newly widened highway get jammed all over again?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Why Adding Highway Lanes Makes Traffic Worse — explained in AskOrson Story-3D.\n\nHave you ever watched a newly widened highway get jammed all over again?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "v12_escalator_stand_both",
       "title": "Why Walking on Escalators Slows Everyone Down",

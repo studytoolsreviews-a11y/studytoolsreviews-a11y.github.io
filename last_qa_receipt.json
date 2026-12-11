@@ -1,16 +1,14 @@
 {
-  "timestamp_utc": "2026-12-11T15:05:44Z",
-  "file": "askorson3d_v12_inspection_paradox_1797001012.mp4",
-  "sha256": "b68122c02327cf1d417b1e02d63082da32b75943d7ec926e0588aeef4c4d8dab",
+  "timestamp_utc": "2026-12-11T17:44:42Z",
+  "file": "askorson3d_v12_inspection_paradox_1797010648.mp4",
+  "sha256": "0ad38f5faa13fc5d2d18641800b32faa353c2d8080c0bfaa02ee97cbc56ac6d2",
   "episode_id": "v12_inspection_paradox",
   "diorama": "bus_bunching",
   "story_set": "bus_avenue_set",
   "title": "Why Your Bus Wait Is Worse Than the Schedule Says",
-  "passed": false,
+  "passed": true,
   "stage": "qa_verify",
-  "failures": [
-    "Audio True Peak too hot / clipping risk: 0.22 dBTP (must be <= -0.8)"
-  ],
+  "failures": [],
   "warnings": [],
   "metrics": {
     "size_mb": 10.37,
@@ -25,33 +23,33 @@
     "audio_codec": "aac",
     "audio_channels": 2,
     "audio_sample_rate": 48000,
-    "lufs": -13.91,
-    "true_peak_dbtp": 0.22,
+    "lufs": -13.92,
+    "true_peak_dbtp": -1.11,
     "lra_lu": 2.6,
     "long_silence_count": 0,
     "black_segment_count": 0,
-    "opening_ssim": 0.7315,
+    "opening_ssim": 0.7316,
     "frame_samples": [
       {
         "t_sec": 0.15,
-        "mean_luma": 47.17,
-        "std_luma": 54.12,
-        "dark_pct": 26.04,
-        "laplacian_var": 1594.03
+        "mean_luma": 47.16,
+        "std_luma": 54.11,
+        "dark_pct": 25.99,
+        "laplacian_var": 1592.71
       },
       {
         "t_sec": 8.65,
         "mean_luma": 53.81,
         "std_luma": 50.26,
-        "dark_pct": 20.19,
-        "laplacian_var": 891.15
+        "dark_pct": 20.22,
+        "laplacian_var": 891.3
       },
       {
         "t_sec": 15.0,
         "mean_luma": 56.06,
         "std_luma": 51.23,
         "dark_pct": 18.16,
-        "laplacian_var": 981.87
+        "laplacian_var": 982.08
       }
     ]
   }

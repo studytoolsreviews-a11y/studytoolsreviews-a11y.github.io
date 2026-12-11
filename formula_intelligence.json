@@ -2,11 +2,11 @@
   "framework": "AskOrson Story-3D v12 Single-Format Engine (3.15 wps, 7 Full-Screen 3D Worlds, Loop Calibrated)",
   "locked_format": "AskOrson Story-3D v12",
   "story3d_sets_count": 7,
-  "story3d_runway_remaining": 15,
+  "story3d_runway_remaining": 14,
   "avg_catalog_formula_score": 96.0,
   "adaptive_buckets": {
-    "updated_at": "2026-12-10T15:09:40Z",
-    "channel_median_views": 115.5,
+    "updated_at": "2026-12-11T17:45:26Z",
+    "channel_median_views": 125.0,
     "recommended_focus_bucket": "decision_paradoxes",
     "weights": {
       "decision_paradoxes": 1.0,
@@ -19,10 +19,10 @@
         "label": "Everyday Paradoxes & 3D Simulations",
         "playlist": "AskOrson 3D: Decision Paradoxes & Game Theory",
         "active": true,
-        "videos_count": 13,
-        "total_views": 10176,
-        "avg_views": 782.8,
-        "outlier_x": 6.78,
+        "videos_count": 14,
+        "total_views": 10574,
+        "avg_views": 755.3,
+        "outlier_x": 6.04,
         "base_weight": 1.0,
         "adaptive_weight": 1.0
       },
@@ -33,7 +33,7 @@
         "videos_count": 12,
         "total_views": 578,
         "avg_views": 48.2,
-        "outlier_x": 0.42,
+        "outlier_x": 0.39,
         "base_weight": 0.0,
         "adaptive_weight": 0.0
       },
@@ -55,7 +55,7 @@
         "videos_count": 3,
         "total_views": 325,
         "avg_views": 108.3,
-        "outlier_x": 0.94,
+        "outlier_x": 0.87,
         "base_weight": 0.0,
         "adaptive_weight": 0.0
       }
@@ -394,7 +394,7 @@
       "diorama": "bus_bunching",
       "story_set": "bus_avenue_set",
       "hook_badge": "10-MIN BUS, LONGER WAIT",
-      "published": false,
+      "published": true,
       "score": 96,
       "grade": "A+",
       "title_chars": 49,
