@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-11T17:45:26Z",
+  "updated_at": "2026-12-12T14:39:21Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "v12_inspection_paradox",
+      "title": "Why Your Bus Wait Is Worse Than the Schedule Says",
+      "niche": "decision_paradoxes",
+      "story_set": "bus_avenue_set",
+      "diorama": "bus_bunching",
+      "duration_sec": 19.2,
+      "renderedAt": "2026-12-11T17:45:26Z",
+      "youtube_url": "https://www.youtube.com/shorts/1TWH0i88eJs",
+      "tiktok_caption": "Why Your Bus Wait Is Worse Than the Schedule Says\n\nHave you noticed you almost always arrive right after a bus leaves?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Why Your Bus Wait Is Worse Than the Schedule Says — explained in AskOrson Story-3D.\n\nHave you noticed you almost always arrive right after a bus leaves?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "v12_induced_demand_lanes",
       "title": "Why Adding Highway Lanes Makes Traffic Worse",

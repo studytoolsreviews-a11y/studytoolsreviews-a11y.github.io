@@ -1,18 +1,18 @@
 {
-  "timestamp_utc": "2026-12-11T17:44:42Z",
-  "file": "askorson3d_v12_inspection_paradox_1797010648.mp4",
-  "sha256": "0ad38f5faa13fc5d2d18641800b32faa353c2d8080c0bfaa02ee97cbc56ac6d2",
-  "episode_id": "v12_inspection_paradox",
-  "diorama": "bus_bunching",
-  "story_set": "bus_avenue_set",
-  "title": "Why Your Bus Wait Is Worse Than the Schedule Says",
+  "timestamp_utc": "2026-12-12T14:38:52Z",
+  "file": "askorson3d_v12_express_lane_trap_1797086103.mp4",
+  "sha256": "b7f23dc9528d849990e0d12ac0ce19eb1438d0c388c15a68392f0ccce121b2b4",
+  "episode_id": "v12_express_lane_trap",
+  "diorama": "crowd_bottleneck",
+  "story_set": "checkout_queue_set",
+  "title": "Why 1 Full Cart Beats 4 Small Baskets at Checkout",
   "passed": true,
   "stage": "qa_verify",
   "failures": [],
   "warnings": [],
   "metrics": {
-    "size_mb": 10.37,
-    "duration_sec": 19.23,
+    "size_mb": 9.84,
+    "duration_sec": 19.27,
     "video_codec": "h264",
     "width": 1080,
     "height": 1920,
@@ -23,33 +23,33 @@
     "audio_codec": "aac",
     "audio_channels": 2,
     "audio_sample_rate": 48000,
-    "lufs": -13.92,
-    "true_peak_dbtp": -1.11,
-    "lra_lu": 2.6,
+    "lufs": -14.06,
+    "true_peak_dbtp": -1.23,
+    "lra_lu": 2.4,
     "long_silence_count": 0,
     "black_segment_count": 0,
-    "opening_ssim": 0.7316,
+    "opening_ssim": 0.7134,
     "frame_samples": [
       {
         "t_sec": 0.15,
-        "mean_luma": 47.16,
-        "std_luma": 54.11,
-        "dark_pct": 25.99,
-        "laplacian_var": 1592.71
+        "mean_luma": 75.93,
+        "std_luma": 74.5,
+        "dark_pct": 20.49,
+        "laplacian_var": 2045.51
       },
       {
-        "t_sec": 8.65,
-        "mean_luma": 53.81,
-        "std_luma": 50.26,
-        "dark_pct": 20.22,
-        "laplacian_var": 891.3
+        "t_sec": 8.67,
+        "mean_luma": 73.07,
+        "std_luma": 62.13,
+        "dark_pct": 10.04,
+        "laplacian_var": 1161.83
       },
       {
-        "t_sec": 15.0,
-        "mean_luma": 56.06,
-        "std_luma": 51.23,
-        "dark_pct": 18.16,
-        "laplacian_var": 982.08
+        "t_sec": 15.03,
+        "mean_luma": 74.42,
+        "std_luma": 62.5,
+        "dark_pct": 10.06,
+        "laplacian_var": 1215.61
       }
     ]
   }

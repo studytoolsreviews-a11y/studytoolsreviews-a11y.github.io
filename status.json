@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T17:45:30Z",
+  "generated_at": "2026-12-12T14:39:23Z",
   "run": {
     "event": "schedule",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/48837606125"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/48985955766"
   },
-  "next_slot_utc": "2026-12-11T20:00:00Z",
+  "next_slot_utc": "2026-12-12T20:00:00Z",
   "scheduled_waiting": true,
-  "last_published_at": "2026-12-10T20:00:00Z",
+  "last_published_at": "2026-12-11T20:00:00Z",
   "totals": {
-    "videos": 38,
-    "views": 12423,
-    "views_7d": 4732
+    "videos": 39,
+    "views": 13529,
+    "views_7d": 5836
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -22,28 +22,35 @@
     "story_set": ""
   },
   "queue": {
-    "remaining": 9,
-    "next_title": "Why 1 Full Cart Beats 4 Small Baskets at Checkout"
+    "remaining": 8,
+    "next_title": "Why Roundabouts Cut Deadly Crashes"
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-11T17:44:42Z",
-    "title": "Why Your Bus Wait Is Worse Than the Schedule Says",
+    "at": "2026-12-12T14:38:52Z",
+    "title": "Why 1 Full Cart Beats 4 Small Baskets at Checkout",
     "failures": 0
   },
   "videos": [
     {
+      "title": "Why Your Bus Wait Is Worse Than the Schedule Says",
+      "url": "https://www.youtube.com/shorts/1TWH0i88eJs",
+      "published_at": "2026-12-11T20:00:00Z",
+      "views": 1004,
+      "story_set": "bus_avenue_set"
+    },
+    {
       "title": "Why Adding Highway Lanes Makes Traffic Worse",
       "url": "https://www.youtube.com/shorts/f_qOI9Z5-Ns",
       "published_at": "2026-12-10T20:00:00Z",
-      "views": 389,
+      "views": 487,
       "story_set": "zipper_highway_set"
     },
     {
       "title": "Why Walking on Escalators Slows Everyone Down",
       "url": "https://www.youtube.com/shorts/OSXYt4Xdv5g",
       "published_at": "2026-12-09T20:00:00Z",
-      "views": 1000,
+      "views": 1001,
       "story_set": "escalator_station_set"
     },
     {
@@ -71,7 +78,7 @@
       "title": "Why Deleting Traffic Lights Cuts Crashes 70%",
       "url": "https://www.youtube.com/shorts/VagXW_Kv8bY",
       "published_at": "2026-12-05T15:53:04Z",
-      "views": 1181,
+      "views": 1182,
       "story_set": "shared_plaza_set"
     },
     {
@@ -106,14 +113,7 @@
       "title": "Why Blocking an Exit Evacuates 2× Faster",
       "url": "https://www.youtube.com/shorts/sgxkVebzSLo",
       "published_at": "2026-11-28T17:34:44Z",
-      "views": 1364,
-      "story_set": ""
-    },
-    {
-      "title": "How 3 Millimeters Steals 20% of Food",
-      "url": "https://www.youtube.com/shorts/kCb1CLBtRyI",
-      "published_at": "2026-11-27T17:27:42Z",
-      "views": 312,
+      "views": 1365,
       "story_set": ""
     }
   ]
