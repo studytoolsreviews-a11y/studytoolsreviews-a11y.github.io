@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-12T14:39:21Z",
+  "updated_at": "2026-12-13T14:40:22Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "v12_express_lane_trap",
+      "title": "Why 1 Full Cart Beats 4 Small Baskets at Checkout",
+      "niche": "decision_paradoxes",
+      "story_set": "checkout_queue_set",
+      "diorama": "crowd_bottleneck",
+      "duration_sec": 19.2,
+      "renderedAt": "2026-12-12T14:39:21Z",
+      "youtube_url": "https://www.youtube.com/shorts/rYlUBvGt5ck",
+      "tiktok_caption": "Why 1 Full Cart Beats 4 Small Baskets at Checkout\n\nDo you count people in line or count how full their carts are?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Why 1 Full Cart Beats 4 Small Baskets at Checkout — explained in AskOrson Story-3D.\n\nDo you count people in line or count how full their carts are?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "v12_inspection_paradox",
       "title": "Why Your Bus Wait Is Worse Than the Schedule Says",
