@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-13T14:40:26Z",
+  "generated_at": "2026-12-14T15:10:44Z",
   "run": {
     "event": "schedule",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/49121953413"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/49315882037"
   },
-  "next_slot_utc": "2026-12-13T20:00:00Z",
+  "next_slot_utc": "2026-12-14T20:00:00Z",
   "scheduled_waiting": true,
-  "last_published_at": "2026-12-12T20:00:00Z",
+  "last_published_at": "2026-12-13T20:00:00Z",
   "totals": {
-    "videos": 40,
-    "views": 14482,
-    "views_7d": 5602
+    "videos": 41,
+    "views": 15465,
+    "views_7d": 5207
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -22,42 +22,49 @@
     "story_set": ""
   },
   "queue": {
-    "remaining": 7,
-    "next_title": "Why Shoving Onto Trains Makes Every Commute Slower"
+    "remaining": 6,
+    "next_title": "Why Lowering Speed Limits Makes Highways Faster"
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-13T14:39:56Z",
-    "title": "Why Roundabouts Cut Deadly Crashes",
+    "at": "2026-12-14T15:10:12Z",
+    "title": "Why Shoving Onto Trains Makes Every Commute Slower",
     "failures": 0
   },
   "videos": [
     {
+      "title": "Why Roundabouts Cut Deadly Crashes",
+      "url": "https://www.youtube.com/shorts/gM0xOTTua7M",
+      "published_at": "2026-12-13T20:00:00Z",
+      "views": 588,
+      "story_set": "shared_plaza_set"
+    },
+    {
       "title": "Why 1 Full Cart Beats 4 Small Baskets at Checkout",
       "url": "https://www.youtube.com/shorts/rYlUBvGt5ck",
       "published_at": "2026-12-12T20:00:00Z",
-      "views": 681,
+      "views": 1064,
       "story_set": "checkout_queue_set"
     },
     {
       "title": "Why Your Bus Wait Is Worse Than the Schedule Says",
       "url": "https://www.youtube.com/shorts/1TWH0i88eJs",
       "published_at": "2026-12-11T20:00:00Z",
-      "views": 1218,
+      "views": 1227,
       "story_set": "bus_avenue_set"
     },
     {
       "title": "Why Adding Highway Lanes Makes Traffic Worse",
       "url": "https://www.youtube.com/shorts/f_qOI9Z5-Ns",
       "published_at": "2026-12-10T20:00:00Z",
-      "views": 541,
+      "views": 543,
       "story_set": "zipper_highway_set"
     },
     {
       "title": "Why Walking on Escalators Slows Everyone Down",
       "url": "https://www.youtube.com/shorts/OSXYt4Xdv5g",
       "published_at": "2026-12-09T20:00:00Z",
-      "views": 1000,
+      "views": 1001,
       "story_set": "escalator_station_set"
     },
     {
@@ -107,13 +114,6 @@
       "url": "https://www.youtube.com/shorts/46z7sCusbis",
       "published_at": "2026-12-02T18:07:45Z",
       "views": 3,
-      "story_set": ""
-    },
-    {
-      "title": "How 1 Brake Tap Causes a 3-Mile Phantom Jam",
-      "url": "https://www.youtube.com/shorts/sIPJKvM0u90",
-      "published_at": "2026-12-01T07:40:31Z",
-      "views": 161,
       "story_set": ""
     }
   ]
