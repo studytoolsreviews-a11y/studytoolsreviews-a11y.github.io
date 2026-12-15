@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-14T15:10:42Z",
+  "updated_at": "2026-12-15T15:06:31Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "v12_subway_platform_jam",
+      "title": "Why Shoving Onto Trains Makes Every Commute Slower",
+      "niche": "decision_paradoxes",
+      "story_set": "escalator_station_set",
+      "diorama": "crowd_bottleneck",
+      "duration_sec": 20.1,
+      "renderedAt": "2026-12-14T15:10:42Z",
+      "youtube_url": "https://www.youtube.com/shorts/nDQDCdLoqKY",
+      "tiktok_caption": "Why Shoving Onto Trains Makes Every Commute Slower\n\nWhat is the worst door-blocking moment you have ever seen on a subway?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Why Shoving Onto Trains Makes Every Commute Slower — explained in AskOrson Story-3D.\n\nWhat is the worst door-blocking moment you have ever seen on a subway?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "v12_roundabout_speed",
       "title": "Why Roundabouts Cut Deadly Crashes",

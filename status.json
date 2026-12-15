@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-14T15:10:44Z",
+  "generated_at": "2026-12-15T15:06:33Z",
   "run": {
     "event": "schedule",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/49315882037"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/49569079079"
   },
-  "next_slot_utc": "2026-12-14T20:00:00Z",
+  "next_slot_utc": "2026-12-15T20:00:00Z",
   "scheduled_waiting": true,
-  "last_published_at": "2026-12-13T20:00:00Z",
+  "last_published_at": "2026-12-14T20:00:00Z",
   "totals": {
-    "videos": 41,
-    "views": 15465,
-    "views_7d": 5207
+    "videos": 42,
+    "views": 16170,
+    "views_7d": 5284
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -22,35 +22,42 @@
     "story_set": ""
   },
   "queue": {
-    "remaining": 6,
-    "next_title": "Why Lowering Speed Limits Makes Highways Faster"
+    "remaining": 5,
+    "next_title": "Why the Other Checkout Line Always Moves Faster"
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-14T15:10:12Z",
-    "title": "Why Shoving Onto Trains Makes Every Commute Slower",
+    "at": "2026-12-15T15:06:14Z",
+    "title": "Why Lowering Speed Limits Makes Highways Faster",
     "failures": 0
   },
   "videos": [
     {
+      "title": "Why Shoving Onto Trains Makes Every Commute Slower",
+      "url": "https://www.youtube.com/shorts/nDQDCdLoqKY",
+      "published_at": "2026-12-14T20:00:00Z",
+      "views": 518,
+      "story_set": "escalator_station_set"
+    },
+    {
       "title": "Why Roundabouts Cut Deadly Crashes",
       "url": "https://www.youtube.com/shorts/gM0xOTTua7M",
       "published_at": "2026-12-13T20:00:00Z",
-      "views": 588,
+      "views": 716,
       "story_set": "shared_plaza_set"
     },
     {
       "title": "Why 1 Full Cart Beats 4 Small Baskets at Checkout",
       "url": "https://www.youtube.com/shorts/rYlUBvGt5ck",
       "published_at": "2026-12-12T20:00:00Z",
-      "views": 1064,
+      "views": 1102,
       "story_set": "checkout_queue_set"
     },
     {
       "title": "Why Your Bus Wait Is Worse Than the Schedule Says",
       "url": "https://www.youtube.com/shorts/1TWH0i88eJs",
       "published_at": "2026-12-11T20:00:00Z",
-      "views": 1227,
+      "views": 1246,
       "story_set": "bus_avenue_set"
     },
     {
@@ -85,7 +92,7 @@
       "title": "Why You Walk for $5 Off a Pen—Not a Jacket",
       "url": "https://www.youtube.com/shorts/uDsdaA05Ccs",
       "published_at": "2026-12-06T23:05:08Z",
-      "views": 1378,
+      "views": 1379,
       "story_set": "split_room_lab_set"
     },
     {
@@ -108,13 +115,6 @@
       "published_at": "2026-12-03T17:08:36Z",
       "views": 969,
       "story_set": "zipper_highway_set"
-    },
-    {
-      "title": "Why $9.99 Quietly Costs You $4,200",
-      "url": "https://www.youtube.com/shorts/46z7sCusbis",
-      "published_at": "2026-12-02T18:07:45Z",
-      "views": 3,
-      "story_set": ""
     }
   ]
 }
