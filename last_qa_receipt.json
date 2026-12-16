@@ -1,18 +1,18 @@
 {
-  "timestamp_utc": "2026-12-15T15:06:14Z",
-  "file": "askorson3d_v12_speed_limit_flow_1797346747.mp4",
-  "sha256": "c4751f234252f590890e29c46511b5aeb7a1256d3cab26bbc66d451d2d276924",
-  "episode_id": "v12_speed_limit_flow",
-  "diorama": "zipper_merge",
-  "story_set": "zipper_highway_set",
-  "title": "Why Lowering Speed Limits Makes Highways Faster",
+  "timestamp_utc": "2026-12-16T14:09:16Z",
+  "file": "askorson3d_v12_floor_skip_elevator_1797429751.mp4",
+  "sha256": "fb10b5876bf5d8d45f30fb32532edda153aa6d8c6913a7b8b73bf3fc7391f9d0",
+  "episode_id": "v12_floor_skip_elevator",
+  "diorama": "balance_scale",
+  "story_set": "elevator_lobby_set",
+  "title": "Why Removing Elevator Buttons Can Make Rides Faster",
   "passed": true,
   "stage": "qa_verify",
   "failures": [],
   "warnings": [],
   "metrics": {
-    "size_mb": 11.69,
-    "duration_sec": 20.23,
+    "size_mb": 8.92,
+    "duration_sec": 20.53,
     "video_codec": "h264",
     "width": 1080,
     "height": 1920,
@@ -23,33 +23,33 @@
     "audio_codec": "aac",
     "audio_channels": 2,
     "audio_sample_rate": 48000,
-    "lufs": -14.08,
-    "true_peak_dbtp": -1.34,
-    "lra_lu": 2.3,
+    "lufs": -14.0,
+    "true_peak_dbtp": -1.36,
+    "lra_lu": 3.1,
     "long_silence_count": 0,
     "black_segment_count": 0,
-    "opening_ssim": 0.7108,
+    "opening_ssim": 0.8295,
     "frame_samples": [
       {
         "t_sec": 0.15,
-        "mean_luma": 104.11,
-        "std_luma": 73.55,
-        "dark_pct": 21.95,
-        "laplacian_var": 1869.62
+        "mean_luma": 78.78,
+        "std_luma": 78.21,
+        "dark_pct": 38.32,
+        "laplacian_var": 1620.43
       },
       {
-        "t_sec": 9.1,
-        "mean_luma": 110.24,
-        "std_luma": 60.83,
-        "dark_pct": 13.71,
-        "laplacian_var": 1355.0
+        "t_sec": 9.24,
+        "mean_luma": 75.18,
+        "std_luma": 71.59,
+        "dark_pct": 33.62,
+        "laplacian_var": 994.39
       },
       {
-        "t_sec": 15.78,
-        "mean_luma": 108.06,
-        "std_luma": 61.95,
-        "dark_pct": 15.7,
-        "laplacian_var": 1358.72
+        "t_sec": 16.02,
+        "mean_luma": 85.41,
+        "std_luma": 73.96,
+        "dark_pct": 29.2,
+        "laplacian_var": 1025.66
       }
     ]
   }
