@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-16T14:09:49Z",
+  "updated_at": "2026-12-17T14:10:03Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "v12_floor_skip_elevator",
+      "title": "Why Removing Elevator Buttons Can Make Rides Faster",
+      "niche": "decision_paradoxes",
+      "story_set": "elevator_lobby_set",
+      "diorama": "balance_scale",
+      "duration_sec": 20.5,
+      "renderedAt": "2026-12-16T14:09:49Z",
+      "youtube_url": "https://www.youtube.com/shorts/-x72x13L2e4",
+      "tiktok_caption": "Why Removing Elevator Buttons Can Make Rides Faster\n\nHave you ever ridden one of those smart elevators with zero buttons inside?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Why Removing Elevator Buttons Can Make Rides Faster — explained in AskOrson Story-3D.\n\nHave you ever ridden one of those smart elevators with zero buttons inside?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "v12_speed_limit_flow",
       "title": "Why Lowering Speed Limits Makes Highways Faster",

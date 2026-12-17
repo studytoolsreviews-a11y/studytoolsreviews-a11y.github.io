@@ -1,18 +1,18 @@
 {
-  "timestamp_utc": "2026-12-16T14:09:16Z",
-  "file": "askorson3d_v12_floor_skip_elevator_1797429751.mp4",
-  "sha256": "fb10b5876bf5d8d45f30fb32532edda153aa6d8c6913a7b8b73bf3fc7391f9d0",
-  "episode_id": "v12_floor_skip_elevator",
-  "diorama": "balance_scale",
-  "story_set": "elevator_lobby_set",
-  "title": "Why Removing Elevator Buttons Can Make Rides Faster",
+  "timestamp_utc": "2026-12-17T14:09:39Z",
+  "file": "askorson3d_v12_bank_queue_switch_1797516191.mp4",
+  "sha256": "a2fa41318c6bb98d8248bdad880ba823dd693400c1cb6edf7ef54b5219df247c",
+  "episode_id": "v12_bank_queue_switch",
+  "diorama": "crowd_bottleneck",
+  "story_set": "checkout_queue_set",
+  "title": "Why the Other Checkout Line Always Moves Faster",
   "passed": true,
   "stage": "qa_verify",
   "failures": [],
   "warnings": [],
   "metrics": {
-    "size_mb": 8.92,
-    "duration_sec": 20.53,
+    "size_mb": 7.93,
+    "duration_sec": 20.43,
     "video_codec": "h264",
     "width": 1080,
     "height": 1920,
@@ -23,33 +23,33 @@
     "audio_codec": "aac",
     "audio_channels": 2,
     "audio_sample_rate": 48000,
-    "lufs": -14.0,
-    "true_peak_dbtp": -1.36,
-    "lra_lu": 3.1,
+    "lufs": -14.16,
+    "true_peak_dbtp": -1.2,
+    "lra_lu": 2.3,
     "long_silence_count": 0,
     "black_segment_count": 0,
-    "opening_ssim": 0.8295,
+    "opening_ssim": 0.71,
     "frame_samples": [
       {
         "t_sec": 0.15,
-        "mean_luma": 78.78,
-        "std_luma": 78.21,
-        "dark_pct": 38.32,
-        "laplacian_var": 1620.43
+        "mean_luma": 75.65,
+        "std_luma": 75.92,
+        "dark_pct": 25.61,
+        "laplacian_var": 2036.95
       },
       {
-        "t_sec": 9.24,
-        "mean_luma": 75.18,
-        "std_luma": 71.59,
-        "dark_pct": 33.62,
-        "laplacian_var": 994.39
+        "t_sec": 9.19,
+        "mean_luma": 153.11,
+        "std_luma": 59.75,
+        "dark_pct": 1.16,
+        "laplacian_var": 1002.37
       },
       {
-        "t_sec": 16.02,
-        "mean_luma": 85.41,
-        "std_luma": 73.96,
-        "dark_pct": 29.2,
-        "laplacian_var": 1025.66
+        "t_sec": 15.94,
+        "mean_luma": 132.88,
+        "std_luma": 74.58,
+        "dark_pct": 1.42,
+        "laplacian_var": 1403.84
       }
     ]
   }

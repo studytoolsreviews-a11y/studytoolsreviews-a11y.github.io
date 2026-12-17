@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-16T14:09:52Z",
+  "generated_at": "2026-12-17T14:10:06Z",
   "run": {
     "event": "schedule",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/49813927035"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/50070128928"
   },
-  "next_slot_utc": "2026-12-16T20:00:00Z",
+  "next_slot_utc": "2026-12-17T20:00:00Z",
   "scheduled_waiting": true,
-  "last_published_at": "2026-12-15T20:00:00Z",
+  "last_published_at": "2026-12-16T20:00:00Z",
   "totals": {
-    "videos": 43,
-    "views": 16592,
-    "views_7d": 5548
+    "videos": 44,
+    "views": 17660,
+    "views_7d": 5613
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -22,35 +22,42 @@
     "story_set": ""
   },
   "queue": {
-    "remaining": 4,
-    "next_title": "Why the Other Checkout Line Always Moves Faster"
+    "remaining": 3,
+    "next_title": "Why Deleting Half the Bus Stops Speeds Up Commutes"
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-16T14:09:16Z",
-    "title": "Why Removing Elevator Buttons Can Make Rides Faster",
+    "at": "2026-12-17T14:09:39Z",
+    "title": "Why the Other Checkout Line Always Moves Faster",
     "failures": 0
   },
   "videos": [
     {
+      "title": "Why Removing Elevator Buttons Can Make Rides Faster",
+      "url": "https://www.youtube.com/shorts/-x72x13L2e4",
+      "published_at": "2026-12-16T20:00:00Z",
+      "views": 797,
+      "story_set": "elevator_lobby_set"
+    },
+    {
       "title": "Why Lowering Speed Limits Makes Highways Faster",
       "url": "https://www.youtube.com/shorts/1umOk8vqCCU",
       "published_at": "2026-12-15T20:00:00Z",
-      "views": 316,
+      "views": 534,
       "story_set": "zipper_highway_set"
     },
     {
       "title": "Why Shoving Onto Trains Makes Every Commute Slower",
       "url": "https://www.youtube.com/shorts/nDQDCdLoqKY",
       "published_at": "2026-12-14T20:00:00Z",
-      "views": 597,
+      "views": 647,
       "story_set": "escalator_station_set"
     },
     {
       "title": "Why Roundabouts Cut Deadly Crashes",
       "url": "https://www.youtube.com/shorts/gM0xOTTua7M",
       "published_at": "2026-12-13T20:00:00Z",
-      "views": 741,
+      "views": 742,
       "story_set": "shared_plaza_set"
     },
     {
@@ -108,13 +115,6 @@
       "published_at": "2026-12-05T15:53:04Z",
       "views": 1183,
       "story_set": "shared_plaza_set"
-    },
-    {
-      "title": "Why Buses Always Arrive in Pairs",
-      "url": "https://www.youtube.com/shorts/y0QApgjbOJE",
-      "published_at": "2026-12-04T16:13:29Z",
-      "views": 1262,
-      "story_set": "bus_avenue_set"
     }
   ]
 }
