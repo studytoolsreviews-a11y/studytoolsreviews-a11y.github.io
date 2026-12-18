@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-17T14:10:03Z",
+  "updated_at": "2026-12-18T18:16:03Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "v12_bank_queue_switch",
+      "title": "Why the Other Checkout Line Always Moves Faster",
+      "niche": "decision_paradoxes",
+      "story_set": "checkout_queue_set",
+      "diorama": "crowd_bottleneck",
+      "duration_sec": 20.4,
+      "renderedAt": "2026-12-17T14:10:03Z",
+      "youtube_url": "https://www.youtube.com/shorts/LTUWYdt824w",
+      "tiktok_caption": "Why the Other Checkout Line Always Moves Faster\n\nDo you stay loyal to your checkout lane or jump lines the second it stalls?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Why the Other Checkout Line Always Moves Faster — explained in AskOrson Story-3D.\n\nDo you stay loyal to your checkout lane or jump lines the second it stalls?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "v12_floor_skip_elevator",
       "title": "Why Removing Elevator Buttons Can Make Rides Faster",
