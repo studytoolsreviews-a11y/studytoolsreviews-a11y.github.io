@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-18T18:16:03Z",
+  "updated_at": "2026-12-19T17:46:07Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "v12_bus_skip_stop",
+      "title": "Why Deleting Half the Bus Stops Speeds Up Commutes",
+      "niche": "decision_paradoxes",
+      "story_set": "bus_avenue_set",
+      "diorama": "bus_bunching",
+      "duration_sec": 21.6,
+      "renderedAt": "2026-12-18T18:16:03Z",
+      "youtube_url": "https://www.youtube.com/shorts/XliGF1I8wDE",
+      "tiktok_caption": "Why Deleting Half the Bus Stops Speeds Up Commutes\n\nWould you gladly walk one extra block if your bus arrived 10 minutes faster?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Why Deleting Half the Bus Stops Speeds Up Commutes — explained in AskOrson Story-3D.\n\nWould you gladly walk one extra block if your bus arrived 10 minutes faster?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "v12_bank_queue_switch",
       "title": "Why the Other Checkout Line Always Moves Faster",

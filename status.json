@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-18T18:16:08Z",
+  "generated_at": "2026-12-19T17:46:10Z",
   "run": {
     "event": "schedule",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/50356314771"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/50518095219"
   },
-  "next_slot_utc": "2026-12-18T20:00:00Z",
+  "next_slot_utc": "2026-12-19T20:00:00Z",
   "scheduled_waiting": true,
-  "last_published_at": "2026-12-17T20:00:00Z",
+  "last_published_at": "2026-12-18T20:00:00Z",
   "totals": {
-    "videos": 45,
-    "views": 18904,
-    "views_7d": 6312
+    "videos": 46,
+    "views": 19883,
+    "views_7d": 6045
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -22,28 +22,35 @@
     "story_set": ""
   },
   "queue": {
-    "remaining": 2,
-    "next_title": "Why Painted Crosswalks Can Make Streets Riskier"
+    "remaining": 1,
+    "next_title": "Why Blocking a Subway Hall Clears Crowds Faster"
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-18T18:15:41Z",
-    "title": "Why Deleting Half the Bus Stops Speeds Up Commutes",
+    "at": "2026-12-19T17:45:39Z",
+    "title": "Why Painted Crosswalks Can Make Streets Riskier",
     "failures": 0
   },
   "videos": [
     {
+      "title": "Why Deleting Half the Bus Stops Speeds Up Commutes",
+      "url": "https://www.youtube.com/shorts/XliGF1I8wDE",
+      "published_at": "2026-12-18T20:00:00Z",
+      "views": 698,
+      "story_set": "bus_avenue_set"
+    },
+    {
       "title": "Why the Other Checkout Line Always Moves Faster",
       "url": "https://www.youtube.com/shorts/LTUWYdt824w",
       "published_at": "2026-12-17T20:00:00Z",
-      "views": 893,
+      "views": 1173,
       "story_set": "checkout_queue_set"
     },
     {
       "title": "Why Removing Elevator Buttons Can Make Rides Faster",
       "url": "https://www.youtube.com/shorts/-x72x13L2e4",
       "published_at": "2026-12-16T20:00:00Z",
-      "views": 1075,
+      "views": 1076,
       "story_set": "elevator_lobby_set"
     },
     {
@@ -108,13 +115,6 @@
       "published_at": "2026-12-07T17:15:00Z",
       "views": 626,
       "story_set": "checkout_queue_set"
-    },
-    {
-      "title": "Why You Walk for $5 Off a Pen—Not a Jacket",
-      "url": "https://www.youtube.com/shorts/uDsdaA05Ccs",
-      "published_at": "2026-12-06T23:05:08Z",
-      "views": 1379,
-      "story_set": "split_room_lab_set"
     }
   ]
 }
