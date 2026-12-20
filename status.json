@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T17:46:10Z",
+  "generated_at": "2026-12-20T17:53:45Z",
   "run": {
     "event": "schedule",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/50518095219"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/50658414424"
   },
-  "next_slot_utc": "2026-12-19T20:00:00Z",
+  "next_slot_utc": "2026-12-20T20:00:00Z",
   "scheduled_waiting": true,
-  "last_published_at": "2026-12-18T20:00:00Z",
+  "last_published_at": "2026-12-19T20:00:00Z",
   "totals": {
-    "videos": 46,
-    "views": 19883,
-    "views_7d": 6045
+    "videos": 47,
+    "views": 19938,
+    "views_7d": 4996
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -22,35 +22,42 @@
     "story_set": ""
   },
   "queue": {
-    "remaining": 1,
-    "next_title": "Why Blocking a Subway Hall Clears Crowds Faster"
+    "remaining": 0,
+    "next_title": null
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-19T17:45:39Z",
-    "title": "Why Painted Crosswalks Can Make Streets Riskier",
+    "at": "2026-12-20T17:53:08Z",
+    "title": "Why Blocking a Subway Hall Clears Crowds Faster",
     "failures": 0
   },
   "videos": [
     {
+      "title": "Why Painted Crosswalks Can Make Streets Riskier",
+      "url": "https://www.youtube.com/shorts/kZPQXiwi3rk",
+      "published_at": "2026-12-19T20:00:00Z",
+      "views": 0,
+      "story_set": "shared_plaza_set"
+    },
+    {
       "title": "Why Deleting Half the Bus Stops Speeds Up Commutes",
       "url": "https://www.youtube.com/shorts/XliGF1I8wDE",
       "published_at": "2026-12-18T20:00:00Z",
-      "views": 698,
+      "views": 742,
       "story_set": "bus_avenue_set"
     },
     {
       "title": "Why the Other Checkout Line Always Moves Faster",
       "url": "https://www.youtube.com/shorts/LTUWYdt824w",
       "published_at": "2026-12-17T20:00:00Z",
-      "views": 1173,
+      "views": 1185,
       "story_set": "checkout_queue_set"
     },
     {
       "title": "Why Removing Elevator Buttons Can Make Rides Faster",
       "url": "https://www.youtube.com/shorts/-x72x13L2e4",
       "published_at": "2026-12-16T20:00:00Z",
-      "views": 1076,
+      "views": 1075,
       "story_set": "elevator_lobby_set"
     },
     {
@@ -64,14 +71,14 @@
       "title": "Why Shoving Onto Trains Makes Every Commute Slower",
       "url": "https://www.youtube.com/shorts/nDQDCdLoqKY",
       "published_at": "2026-12-14T20:00:00Z",
-      "views": 648,
+      "views": 647,
       "story_set": "escalator_station_set"
     },
     {
       "title": "Why Roundabouts Cut Deadly Crashes",
       "url": "https://www.youtube.com/shorts/gM0xOTTua7M",
       "published_at": "2026-12-13T20:00:00Z",
-      "views": 742,
+      "views": 743,
       "story_set": "shared_plaza_set"
     },
     {
@@ -108,13 +115,6 @@
       "published_at": "2026-12-08T17:15:00Z",
       "views": 158,
       "story_set": "elevator_lobby_set"
-    },
-    {
-      "title": "Why 1 Single Checkout Line Moves 3× Faster",
-      "url": "https://www.youtube.com/shorts/HaKCgA1kTmU",
-      "published_at": "2026-12-07T17:15:00Z",
-      "views": 626,
-      "story_set": "checkout_queue_set"
     }
   ]
 }

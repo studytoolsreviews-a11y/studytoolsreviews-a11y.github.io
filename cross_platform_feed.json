@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-19T17:46:07Z",
+  "updated_at": "2026-12-20T17:53:42Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "v12_crosswalk_zigzag",
+      "title": "Why Painted Crosswalks Can Make Streets Riskier",
+      "niche": "decision_paradoxes",
+      "story_set": "shared_plaza_set",
+      "diorama": "shared_space",
+      "duration_sec": 22.3,
+      "renderedAt": "2026-12-19T17:46:07Z",
+      "youtube_url": "https://www.youtube.com/shorts/kZPQXiwi3rk",
+      "tiktok_caption": "Why Painted Crosswalks Can Make Streets Riskier\n\nDo you look both ways harder when there is no painted crosswalk?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Why Painted Crosswalks Can Make Streets Riskier — explained in AskOrson Story-3D.\n\nDo you look both ways harder when there is no painted crosswalk?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "v12_bus_skip_stop",
       "title": "Why Deleting Half the Bus Stops Speeds Up Commutes",
