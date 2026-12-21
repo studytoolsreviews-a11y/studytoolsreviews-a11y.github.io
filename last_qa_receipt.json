@@ -1,20 +1,18 @@
 {
-  "timestamp_utc": "2026-12-21T21:53:47Z",
-  "file": "askorson3d_wiki_rubbernecking_1797889780.mp4",
-  "sha256": "131447e4b5d145bf0b091ce766108b296c5d7fbde5f24b010f91b48438a2c1ff",
+  "timestamp_utc": "2026-12-21T23:28:26Z",
+  "file": "askorson3d_wiki_rubbernecking_1797895279.mp4",
+  "sha256": "20b21456c7b00d87a36ce2a455b8049a953b8597c0a08d75f1483b0bc4a43b31",
   "episode_id": "wiki_rubbernecking",
   "diorama": "zipper_merge",
   "story_set": "zipper_highway_set",
-  "title": "Why the Other Jam Hurts Your Lane",
-  "passed": false,
+  "title": "Crash on the Other Side Clogs Your Lane",
+  "passed": true,
   "stage": "qa_verify",
-  "failures": [
-    "Short duration out of safe 15-59s window (14.23s)"
-  ],
+  "failures": [],
   "warnings": [],
   "metrics": {
-    "size_mb": 8.65,
-    "duration_sec": 14.23,
+    "size_mb": 9.14,
+    "duration_sec": 15.2,
     "video_codec": "h264",
     "width": 1080,
     "height": 1920,
@@ -25,33 +23,33 @@
     "audio_codec": "aac",
     "audio_channels": 2,
     "audio_sample_rate": 48000,
-    "lufs": -13.84,
-    "true_peak_dbtp": -1.41,
-    "lra_lu": 2.8,
+    "lufs": -13.93,
+    "true_peak_dbtp": -1.23,
+    "lra_lu": 2.3,
     "long_silence_count": 0,
     "black_segment_count": 0,
-    "opening_ssim": 0.7032,
+    "opening_ssim": 0.7005,
     "frame_samples": [
       {
         "t_sec": 0.15,
-        "mean_luma": 103.66,
-        "std_luma": 73.92,
-        "dark_pct": 22.53,
-        "laplacian_var": 1911.53
+        "mean_luma": 104.45,
+        "std_luma": 74.92,
+        "dark_pct": 23.29,
+        "laplacian_var": 2100.6
       },
       {
-        "t_sec": 6.4,
-        "mean_luma": 109.05,
-        "std_luma": 60.8,
-        "dark_pct": 13.67,
-        "laplacian_var": 1392.59
+        "t_sec": 6.84,
+        "mean_luma": 108.17,
+        "std_luma": 60.56,
+        "dark_pct": 14.17,
+        "laplacian_var": 1248.83
       },
       {
-        "t_sec": 11.1,
-        "mean_luma": 106.75,
-        "std_luma": 61.43,
-        "dark_pct": 16.09,
-        "laplacian_var": 1279.67
+        "t_sec": 11.86,
+        "mean_luma": 107.55,
+        "std_luma": 61.56,
+        "dark_pct": 15.77,
+        "laplacian_var": 1225.1
       }
     ]
   }

@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-20T17:53:42Z",
+  "updated_at": "2026-12-21T23:28:54Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "wiki_rubbernecking",
+      "title": "Crash on the Other Side Clogs Your Lane",
+      "niche": "decision_paradoxes",
+      "story_set": "zipper_highway_set",
+      "diorama": "zipper_merge",
+      "duration_sec": 15.2,
+      "renderedAt": "2026-12-21T23:28:54Z",
+      "youtube_url": "https://www.youtube.com/shorts/03EDAR_puE0",
+      "tiktok_caption": "Crash on the Other Side Clogs Your Lane\n\nDid you ever choose the wrong lane?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Crash on the Other Side Clogs Your Lane — explained in AskOrson Story-3D.\n\nDid you ever choose the wrong lane?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
+    {
+      "episode_id": "v12_metro_exit_left",
+      "title": "Why Blocking a Subway Hall Clears Crowds Faster",
+      "niche": "decision_paradoxes",
+      "story_set": "escalator_station_set",
+      "diorama": "crowd_bottleneck",
+      "duration_sec": 19.8,
+      "renderedAt": "2026-12-20T17:53:42Z",
+      "youtube_url": "https://www.youtube.com/shorts/FwLPFLkieRk",
+      "tiktok_caption": "Why Blocking a Subway Hall Clears Crowds Faster\n\nHave you ever been trapped in a head-on crowd jam inside a busy station?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Why Blocking a Subway Hall Clears Crowds Faster — explained in AskOrson Story-3D.\n\nHave you ever been trapped in a head-on crowd jam inside a busy station?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "v12_crosswalk_zigzag",
       "title": "Why Painted Crosswalks Can Make Streets Riskier",

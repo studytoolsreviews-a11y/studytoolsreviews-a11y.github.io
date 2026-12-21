@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-20T17:53:45Z",
+  "generated_at": "2026-12-21T23:28:58Z",
   "run": {
     "event": "schedule",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/50658414424"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/50919901934"
   },
-  "next_slot_utc": "2026-12-20T20:00:00Z",
-  "scheduled_waiting": true,
-  "last_published_at": "2026-12-19T20:00:00Z",
+  "next_slot_utc": "2026-12-22T20:00:00Z",
+  "scheduled_waiting": false,
+  "last_published_at": "2026-12-21T23:28:54Z",
   "totals": {
-    "videos": 47,
-    "views": 19938,
-    "views_7d": 4996
+    "videos": 49,
+    "views": 19961,
+    "views_7d": 3628
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -27,30 +27,44 @@
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-20T17:53:08Z",
-    "title": "Why Blocking a Subway Hall Clears Crowds Faster",
+    "at": "2026-12-21T23:28:26Z",
+    "title": "Crash on the Other Side Clogs Your Lane",
     "failures": 0
   },
   "videos": [
     {
+      "title": "Crash on the Other Side Clogs Your Lane",
+      "url": "https://www.youtube.com/shorts/03EDAR_puE0",
+      "published_at": "2026-12-21T23:28:54Z",
+      "views": 0,
+      "story_set": "zipper_highway_set"
+    },
+    {
+      "title": "Why Blocking a Subway Hall Clears Crowds Faster",
+      "url": "https://www.youtube.com/shorts/FwLPFLkieRk",
+      "published_at": "2026-12-20T20:00:00Z",
+      "views": 2,
+      "story_set": "escalator_station_set"
+    },
+    {
       "title": "Why Painted Crosswalks Can Make Streets Riskier",
       "url": "https://www.youtube.com/shorts/kZPQXiwi3rk",
       "published_at": "2026-12-19T20:00:00Z",
-      "views": 0,
+      "views": 2,
       "story_set": "shared_plaza_set"
     },
     {
       "title": "Why Deleting Half the Bus Stops Speeds Up Commutes",
       "url": "https://www.youtube.com/shorts/XliGF1I8wDE",
       "published_at": "2026-12-18T20:00:00Z",
-      "views": 742,
+      "views": 750,
       "story_set": "bus_avenue_set"
     },
     {
       "title": "Why the Other Checkout Line Always Moves Faster",
       "url": "https://www.youtube.com/shorts/LTUWYdt824w",
       "published_at": "2026-12-17T20:00:00Z",
-      "views": 1185,
+      "views": 1194,
       "story_set": "checkout_queue_set"
     },
     {
@@ -64,7 +78,7 @@
       "title": "Why Lowering Speed Limits Makes Highways Faster",
       "url": "https://www.youtube.com/shorts/1umOk8vqCCU",
       "published_at": "2026-12-15T20:00:00Z",
-      "views": 604,
+      "views": 605,
       "story_set": "zipper_highway_set"
     },
     {
@@ -78,7 +92,7 @@
       "title": "Why Roundabouts Cut Deadly Crashes",
       "url": "https://www.youtube.com/shorts/gM0xOTTua7M",
       "published_at": "2026-12-13T20:00:00Z",
-      "views": 743,
+      "views": 744,
       "story_set": "shared_plaza_set"
     },
     {
@@ -101,20 +115,6 @@
       "published_at": "2026-12-10T20:00:00Z",
       "views": 544,
       "story_set": "zipper_highway_set"
-    },
-    {
-      "title": "Why Walking on Escalators Slows Everyone Down",
-      "url": "https://www.youtube.com/shorts/OSXYt4Xdv5g",
-      "published_at": "2026-12-09T20:00:00Z",
-      "views": 1001,
-      "story_set": "escalator_station_set"
-    },
-    {
-      "title": "Why Putting Mirrors by Elevators Cuts Waits in Half",
-      "url": "https://www.youtube.com/shorts/DdGf6UXULIA",
-      "published_at": "2026-12-08T17:15:00Z",
-      "views": 158,
-      "story_set": "elevator_lobby_set"
     }
   ]
 }
