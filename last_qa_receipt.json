@@ -1,18 +1,20 @@
 {
-  "timestamp_utc": "2026-12-20T17:53:08Z",
-  "file": "askorson3d_v12_metro_exit_left_1797788831.mp4",
-  "sha256": "496d59f1b9e2cbbaaedb88152c4dc7d1fa268b763bb16f38c3562f7e4a44a1e4",
-  "episode_id": "v12_metro_exit_left",
-  "diorama": "crowd_bottleneck",
-  "story_set": "escalator_station_set",
-  "title": "Why Blocking a Subway Hall Clears Crowds Faster",
-  "passed": true,
+  "timestamp_utc": "2026-12-21T21:53:47Z",
+  "file": "askorson3d_wiki_rubbernecking_1797889780.mp4",
+  "sha256": "131447e4b5d145bf0b091ce766108b296c5d7fbde5f24b010f91b48438a2c1ff",
+  "episode_id": "wiki_rubbernecking",
+  "diorama": "zipper_merge",
+  "story_set": "zipper_highway_set",
+  "title": "Why the Other Jam Hurts Your Lane",
+  "passed": false,
   "stage": "qa_verify",
-  "failures": [],
+  "failures": [
+    "Short duration out of safe 15-59s window (14.23s)"
+  ],
   "warnings": [],
   "metrics": {
-    "size_mb": 11.72,
-    "duration_sec": 19.83,
+    "size_mb": 8.65,
+    "duration_sec": 14.23,
     "video_codec": "h264",
     "width": 1080,
     "height": 1920,
@@ -23,33 +25,33 @@
     "audio_codec": "aac",
     "audio_channels": 2,
     "audio_sample_rate": 48000,
-    "lufs": -14.0,
-    "true_peak_dbtp": -1.27,
+    "lufs": -13.84,
+    "true_peak_dbtp": -1.41,
     "lra_lu": 2.8,
     "long_silence_count": 0,
     "black_segment_count": 0,
-    "opening_ssim": 0.6052,
+    "opening_ssim": 0.7032,
     "frame_samples": [
       {
         "t_sec": 0.15,
-        "mean_luma": 103.16,
-        "std_luma": 66.08,
-        "dark_pct": 9.26,
-        "laplacian_var": 2000.24
+        "mean_luma": 103.66,
+        "std_luma": 73.92,
+        "dark_pct": 22.53,
+        "laplacian_var": 1911.53
       },
       {
-        "t_sec": 8.92,
-        "mean_luma": 106.85,
-        "std_luma": 64.02,
-        "dark_pct": 9.26,
-        "laplacian_var": 1282.5
+        "t_sec": 6.4,
+        "mean_luma": 109.05,
+        "std_luma": 60.8,
+        "dark_pct": 13.67,
+        "laplacian_var": 1392.59
       },
       {
-        "t_sec": 15.47,
-        "mean_luma": 108.46,
-        "std_luma": 63.92,
-        "dark_pct": 8.77,
-        "laplacian_var": 1416.73
+        "t_sec": 11.1,
+        "mean_luma": 106.75,
+        "std_luma": 61.43,
+        "dark_pct": 16.09,
+        "laplacian_var": 1279.67
       }
     ]
   }
