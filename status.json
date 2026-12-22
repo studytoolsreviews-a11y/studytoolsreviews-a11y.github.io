@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-21T23:28:58Z",
+  "generated_at": "2026-12-22T20:12:22Z",
   "run": {
     "event": "schedule",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/50919901934"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/51154490725"
   },
-  "next_slot_utc": "2026-12-22T20:00:00Z",
+  "next_slot_utc": "2026-12-23T20:00:00Z",
   "scheduled_waiting": false,
-  "last_published_at": "2026-12-21T23:28:54Z",
+  "last_published_at": "2026-12-22T20:12:19Z",
   "totals": {
-    "videos": 49,
-    "views": 19961,
-    "views_7d": 3628
+    "videos": 50,
+    "views": 19962,
+    "views_7d": 3024
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -27,11 +27,18 @@
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-21T23:28:26Z",
-    "title": "Crash on the Other Side Clogs Your Lane",
+    "at": "2026-12-22T20:11:54Z",
+    "title": "Why Saving More Slows Pay",
     "failures": 0
   },
   "videos": [
+    {
+      "title": "Why Saving More Slows Pay",
+      "url": "https://www.youtube.com/shorts/NCfsnjkiolc",
+      "published_at": "2026-12-22T20:12:19Z",
+      "views": 0,
+      "story_set": "checkout_queue_set"
+    },
     {
       "title": "Crash on the Other Side Clogs Your Lane",
       "url": "https://www.youtube.com/shorts/03EDAR_puE0",
@@ -71,7 +78,7 @@
       "title": "Why Removing Elevator Buttons Can Make Rides Faster",
       "url": "https://www.youtube.com/shorts/-x72x13L2e4",
       "published_at": "2026-12-16T20:00:00Z",
-      "views": 1075,
+      "views": 1076,
       "story_set": "elevator_lobby_set"
     },
     {
@@ -108,13 +115,6 @@
       "published_at": "2026-12-11T20:00:00Z",
       "views": 1246,
       "story_set": "bus_avenue_set"
-    },
-    {
-      "title": "Why Adding Highway Lanes Makes Traffic Worse",
-      "url": "https://www.youtube.com/shorts/f_qOI9Z5-Ns",
-      "published_at": "2026-12-10T20:00:00Z",
-      "views": 544,
-      "story_set": "zipper_highway_set"
     }
   ]
 }

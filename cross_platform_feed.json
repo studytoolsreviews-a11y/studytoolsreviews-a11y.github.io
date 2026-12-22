@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-21T23:28:54Z",
+  "updated_at": "2026-12-22T20:12:19Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "wiki_paradox_of_thrift",
+      "title": "Why Saving More Slows Pay",
+      "niche": "decision_paradoxes",
+      "story_set": "checkout_queue_set",
+      "diorama": "crowd_bottleneck",
+      "duration_sec": 17.3,
+      "renderedAt": "2026-12-22T20:12:19Z",
+      "youtube_url": "https://www.youtube.com/shorts/NCfsnjkiolc",
+      "tiktok_caption": "Why Saving More Slows Pay\n\nDoes saving help or hurt the economy?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Why Saving More Slows Pay — explained in AskOrson Story-3D.\n\nDoes saving help or hurt the economy?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "wiki_rubbernecking",
       "title": "Crash on the Other Side Clogs Your Lane",
