@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-22T20:12:19Z",
+  "updated_at": "2026-12-23T19:53:09Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "wiki_headway",
+      "title": "Holding a Bus Back Speeds It Up",
+      "niche": "decision_paradoxes",
+      "story_set": "bus_avenue_set",
+      "diorama": "bus_bunching",
+      "duration_sec": 20.3,
+      "renderedAt": "2026-12-23T19:53:09Z",
+      "youtube_url": "https://www.youtube.com/shorts/5EcDnQ-Z1F8",
+      "tiktok_caption": "Holding a Bus Back Speeds It Up\n\nWould you hold a bus back?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Holding a Bus Back Speeds It Up — explained in AskOrson Story-3D.\n\nWould you hold a bus back?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "wiki_paradox_of_thrift",
       "title": "Why Saving More Slows Pay",

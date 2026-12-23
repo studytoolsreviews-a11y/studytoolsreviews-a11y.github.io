@@ -1,18 +1,18 @@
 {
-  "timestamp_utc": "2026-12-22T20:11:54Z",
-  "file": "askorson3d_wiki_paradox_of_thrift_1797970087.mp4",
-  "sha256": "6a7ad3cb22e070598f5c3b3559d18a13d6417a2750c97a79af5f1745a8de452e",
-  "episode_id": "wiki_paradox_of_thrift",
-  "diorama": "crowd_bottleneck",
-  "story_set": "checkout_queue_set",
-  "title": "Why Saving More Slows Pay",
+  "timestamp_utc": "2026-12-23T19:52:55Z",
+  "file": "askorson3d_wiki_headway_1798055109.mp4",
+  "sha256": "13f7525fea1d073acb9745952eeccfbbf9374528c7f25faeade2d903b3fcd8c9",
+  "episode_id": "wiki_headway",
+  "diorama": "bus_bunching",
+  "story_set": "bus_avenue_set",
+  "title": "Holding a Bus Back Speeds It Up",
   "passed": true,
   "stage": "qa_verify",
   "failures": [],
   "warnings": [],
   "metrics": {
-    "size_mb": 9.38,
-    "duration_sec": 17.3,
+    "size_mb": 10.63,
+    "duration_sec": 20.3,
     "video_codec": "h264",
     "width": 1080,
     "height": 1920,
@@ -23,33 +23,33 @@
     "audio_codec": "aac",
     "audio_channels": 2,
     "audio_sample_rate": 48000,
-    "lufs": -14.14,
-    "true_peak_dbtp": -1.4,
-    "lra_lu": 1.7,
+    "lufs": -14.01,
+    "true_peak_dbtp": -1.33,
+    "lra_lu": 3.2,
     "long_silence_count": 0,
     "black_segment_count": 0,
-    "opening_ssim": 0.7041,
+    "opening_ssim": 0.7399,
     "frame_samples": [
       {
         "t_sec": 0.15,
-        "mean_luma": 89.03,
-        "std_luma": 74.27,
-        "dark_pct": 17.34,
-        "laplacian_var": 2083.96
+        "mean_luma": 48.58,
+        "std_luma": 58.78,
+        "dark_pct": 26.44,
+        "laplacian_var": 1527.6
       },
       {
-        "t_sec": 7.79,
-        "mean_luma": 92.08,
-        "std_luma": 63.27,
-        "dark_pct": 9.29,
-        "laplacian_var": 1102.86
+        "t_sec": 9.13,
+        "mean_luma": 53.01,
+        "std_luma": 50.84,
+        "dark_pct": 21.48,
+        "laplacian_var": 892.03
       },
       {
-        "t_sec": 13.49,
-        "mean_luma": 96.65,
-        "std_luma": 63.26,
-        "dark_pct": 9.85,
-        "laplacian_var": 1157.14
+        "t_sec": 15.83,
+        "mean_luma": 55.01,
+        "std_luma": 50.16,
+        "dark_pct": 18.22,
+        "laplacian_var": 922.45
       }
     ]
   }

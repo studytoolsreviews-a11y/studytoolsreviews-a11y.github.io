@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-22T20:12:22Z",
+  "generated_at": "2026-12-23T19:53:12Z",
   "run": {
     "event": "schedule",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/51154490725"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/51420104443"
   },
   "next_slot_utc": "2026-12-23T20:00:00Z",
   "scheduled_waiting": false,
-  "last_published_at": "2026-12-22T20:12:19Z",
+  "last_published_at": "2026-12-23T19:53:09Z",
   "totals": {
-    "videos": 50,
-    "views": 19962,
-    "views_7d": 3024
+    "videos": 51,
+    "views": 20137,
+    "views_7d": 3198
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -27,23 +27,30 @@
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-22T20:11:54Z",
-    "title": "Why Saving More Slows Pay",
+    "at": "2026-12-23T19:52:55Z",
+    "title": "Holding a Bus Back Speeds It Up",
     "failures": 0
   },
   "videos": [
     {
+      "title": "Holding a Bus Back Speeds It Up",
+      "url": "https://www.youtube.com/shorts/5EcDnQ-Z1F8",
+      "published_at": "2026-12-23T19:53:09Z",
+      "views": 0,
+      "story_set": "bus_avenue_set"
+    },
+    {
       "title": "Why Saving More Slows Pay",
       "url": "https://www.youtube.com/shorts/NCfsnjkiolc",
       "published_at": "2026-12-22T20:12:19Z",
-      "views": 0,
+      "views": 168,
       "story_set": "checkout_queue_set"
     },
     {
       "title": "Crash on the Other Side Clogs Your Lane",
       "url": "https://www.youtube.com/shorts/03EDAR_puE0",
       "published_at": "2026-12-21T23:28:54Z",
-      "views": 0,
+      "views": 1,
       "story_set": "zipper_highway_set"
     },
     {
@@ -64,28 +71,28 @@
       "title": "Why Deleting Half the Bus Stops Speeds Up Commutes",
       "url": "https://www.youtube.com/shorts/XliGF1I8wDE",
       "published_at": "2026-12-18T20:00:00Z",
-      "views": 750,
+      "views": 752,
       "story_set": "bus_avenue_set"
     },
     {
       "title": "Why the Other Checkout Line Always Moves Faster",
       "url": "https://www.youtube.com/shorts/LTUWYdt824w",
       "published_at": "2026-12-17T20:00:00Z",
-      "views": 1194,
+      "views": 1196,
       "story_set": "checkout_queue_set"
     },
     {
       "title": "Why Removing Elevator Buttons Can Make Rides Faster",
       "url": "https://www.youtube.com/shorts/-x72x13L2e4",
       "published_at": "2026-12-16T20:00:00Z",
-      "views": 1076,
+      "views": 1077,
       "story_set": "elevator_lobby_set"
     },
     {
       "title": "Why Lowering Speed Limits Makes Highways Faster",
       "url": "https://www.youtube.com/shorts/1umOk8vqCCU",
       "published_at": "2026-12-15T20:00:00Z",
-      "views": 605,
+      "views": 606,
       "story_set": "zipper_highway_set"
     },
     {
@@ -108,13 +115,6 @@
       "published_at": "2026-12-12T20:00:00Z",
       "views": 1104,
       "story_set": "checkout_queue_set"
-    },
-    {
-      "title": "Why Your Bus Wait Is Worse Than the Schedule Says",
-      "url": "https://www.youtube.com/shorts/1TWH0i88eJs",
-      "published_at": "2026-12-11T20:00:00Z",
-      "views": 1246,
-      "story_set": "bus_avenue_set"
     }
   ]
 }
