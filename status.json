@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-23T19:53:12Z",
+  "generated_at": "2026-12-24T19:46:02Z",
   "run": {
     "event": "schedule",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/51420104443"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/51653088093"
   },
-  "next_slot_utc": "2026-12-23T20:00:00Z",
+  "next_slot_utc": "2026-12-24T20:00:00Z",
   "scheduled_waiting": false,
-  "last_published_at": "2026-12-23T19:53:09Z",
+  "last_published_at": "2026-12-24T19:45:58Z",
   "totals": {
-    "videos": 51,
-    "views": 20137,
-    "views_7d": 3198
+    "videos": 52,
+    "views": 20430,
+    "views_7d": 2411
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -27,16 +27,23 @@
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-23T19:52:55Z",
-    "title": "Holding a Bus Back Speeds It Up",
+    "at": "2026-12-24T19:45:41Z",
+    "title": "Follow the Path, Not the Plan",
     "failures": 0
   },
   "videos": [
     {
+      "title": "Follow the Path, Not the Plan",
+      "url": "https://www.youtube.com/shorts/TN0Up7x_f44",
+      "published_at": "2026-12-24T19:45:58Z",
+      "views": 0,
+      "story_set": "shared_plaza_set"
+    },
+    {
       "title": "Holding a Bus Back Speeds It Up",
       "url": "https://www.youtube.com/shorts/5EcDnQ-Z1F8",
       "published_at": "2026-12-23T19:53:09Z",
-      "views": 0,
+      "views": 290,
       "story_set": "bus_avenue_set"
     },
     {
@@ -85,14 +92,14 @@
       "title": "Why Removing Elevator Buttons Can Make Rides Faster",
       "url": "https://www.youtube.com/shorts/-x72x13L2e4",
       "published_at": "2026-12-16T20:00:00Z",
-      "views": 1077,
+      "views": 1078,
       "story_set": "elevator_lobby_set"
     },
     {
       "title": "Why Lowering Speed Limits Makes Highways Faster",
       "url": "https://www.youtube.com/shorts/1umOk8vqCCU",
       "published_at": "2026-12-15T20:00:00Z",
-      "views": 606,
+      "views": 607,
       "story_set": "zipper_highway_set"
     },
     {
@@ -108,13 +115,6 @@
       "published_at": "2026-12-13T20:00:00Z",
       "views": 744,
       "story_set": "shared_plaza_set"
-    },
-    {
-      "title": "Why 1 Full Cart Beats 4 Small Baskets at Checkout",
-      "url": "https://www.youtube.com/shorts/rYlUBvGt5ck",
-      "published_at": "2026-12-12T20:00:00Z",
-      "views": 1104,
-      "story_set": "checkout_queue_set"
     }
   ]
 }
