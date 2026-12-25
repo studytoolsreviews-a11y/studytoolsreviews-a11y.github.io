@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T19:46:02Z",
+  "generated_at": "2026-12-25T19:39:25Z",
   "run": {
     "event": "schedule",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/51653088093"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/51835173948"
   },
-  "next_slot_utc": "2026-12-24T20:00:00Z",
-  "scheduled_waiting": false,
+  "next_slot_utc": "2026-12-25T20:00:00Z",
+  "scheduled_waiting": true,
   "last_published_at": "2026-12-24T19:45:58Z",
   "totals": {
     "videos": 52,
-    "views": 20430,
-    "views_7d": 2411
+    "views": 20630,
+    "views_7d": 1413
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -27,8 +27,8 @@
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-24T19:45:41Z",
-    "title": "Follow the Path, Not the Plan",
+    "at": "2026-12-25T19:39:05Z",
+    "title": "Escalators Are Faster Backward",
     "failures": 0
   },
   "videos": [
@@ -36,14 +36,14 @@
       "title": "Follow the Path, Not the Plan",
       "url": "https://www.youtube.com/shorts/TN0Up7x_f44",
       "published_at": "2026-12-24T19:45:58Z",
-      "views": 0,
+      "views": 190,
       "story_set": "shared_plaza_set"
     },
     {
       "title": "Holding a Bus Back Speeds It Up",
       "url": "https://www.youtube.com/shorts/5EcDnQ-Z1F8",
       "published_at": "2026-12-23T19:53:09Z",
-      "views": 290,
+      "views": 292,
       "story_set": "bus_avenue_set"
     },
     {
@@ -78,7 +78,7 @@
       "title": "Why Deleting Half the Bus Stops Speeds Up Commutes",
       "url": "https://www.youtube.com/shorts/XliGF1I8wDE",
       "published_at": "2026-12-18T20:00:00Z",
-      "views": 752,
+      "views": 758,
       "story_set": "bus_avenue_set"
     },
     {
@@ -106,7 +106,7 @@
       "title": "Why Shoving Onto Trains Makes Every Commute Slower",
       "url": "https://www.youtube.com/shorts/nDQDCdLoqKY",
       "published_at": "2026-12-14T20:00:00Z",
-      "views": 647,
+      "views": 648,
       "story_set": "escalator_station_set"
     },
     {

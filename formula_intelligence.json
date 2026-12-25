@@ -5,8 +5,8 @@
   "story3d_runway_remaining": 5,
   "avg_catalog_formula_score": 96.0,
   "adaptive_buckets": {
-    "updated_at": "2026-12-24T19:45:58Z",
-    "channel_median_views": 222.0,
+    "updated_at": "2026-12-25T19:39:22Z",
+    "channel_median_views": 190.0,
     "recommended_focus_bucket": "decision_paradoxes",
     "weights": {
       "decision_paradoxes": 1.0,
@@ -19,10 +19,10 @@
         "label": "Everyday Paradoxes & 3D Simulations",
         "playlist": "AskOrson 3D: Decision Paradoxes & Game Theory",
         "active": true,
-        "videos_count": 27,
-        "total_views": 18578,
-        "avg_views": 688.1,
-        "outlier_x": 3.1,
+        "videos_count": 28,
+        "total_views": 18778,
+        "avg_views": 670.6,
+        "outlier_x": 3.53,
         "base_weight": 1.0,
         "adaptive_weight": 1.0
       },
@@ -33,7 +33,7 @@
         "videos_count": 12,
         "total_views": 580,
         "avg_views": 48.3,
-        "outlier_x": 0.22,
+        "outlier_x": 0.25,
         "base_weight": 0.0,
         "adaptive_weight": 0.0
       },
@@ -55,7 +55,7 @@
         "videos_count": 3,
         "total_views": 326,
         "avg_views": 108.7,
-        "outlier_x": 0.49,
+        "outlier_x": 0.57,
         "base_weight": 0.0,
         "adaptive_weight": 0.0
       }
