@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-25T19:39:25Z",
+  "generated_at": "2026-12-26T18:14:08Z",
   "run": {
     "event": "schedule",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/51835173948"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/51986605105"
   },
-  "next_slot_utc": "2026-12-25T20:00:00Z",
+  "next_slot_utc": "2026-12-26T20:00:00Z",
   "scheduled_waiting": true,
-  "last_published_at": "2026-12-24T19:45:58Z",
+  "last_published_at": "2026-12-25T20:00:00Z",
   "totals": {
-    "videos": 52,
-    "views": 20630,
-    "views_7d": 1413
+    "videos": 53,
+    "views": 20635,
+    "views_7d": 656
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -27,11 +27,18 @@
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-25T19:39:05Z",
-    "title": "Escalators Are Faster Backward",
+    "at": "2026-12-26T18:13:37Z",
+    "title": "Charge to Drive, Cities Speed Up",
     "failures": 0
   },
   "videos": [
+    {
+      "title": "Escalators Are Faster Backward",
+      "url": "https://www.youtube.com/shorts/XxhAqxGaKSc",
+      "published_at": "2026-12-25T20:00:00Z",
+      "views": 0,
+      "story_set": "escalator_station_set"
+    },
     {
       "title": "Follow the Path, Not the Plan",
       "url": "https://www.youtube.com/shorts/TN0Up7x_f44",
@@ -50,7 +57,7 @@
       "title": "Why Saving More Slows Pay",
       "url": "https://www.youtube.com/shorts/NCfsnjkiolc",
       "published_at": "2026-12-22T20:12:19Z",
-      "views": 168,
+      "views": 167,
       "story_set": "checkout_queue_set"
     },
     {
@@ -71,14 +78,14 @@
       "title": "Why Painted Crosswalks Can Make Streets Riskier",
       "url": "https://www.youtube.com/shorts/kZPQXiwi3rk",
       "published_at": "2026-12-19T20:00:00Z",
-      "views": 2,
+      "views": 4,
       "story_set": "shared_plaza_set"
     },
     {
       "title": "Why Deleting Half the Bus Stops Speeds Up Commutes",
       "url": "https://www.youtube.com/shorts/XliGF1I8wDE",
       "published_at": "2026-12-18T20:00:00Z",
-      "views": 758,
+      "views": 762,
       "story_set": "bus_avenue_set"
     },
     {
@@ -108,13 +115,6 @@
       "published_at": "2026-12-14T20:00:00Z",
       "views": 648,
       "story_set": "escalator_station_set"
-    },
-    {
-      "title": "Why Roundabouts Cut Deadly Crashes",
-      "url": "https://www.youtube.com/shorts/gM0xOTTua7M",
-      "published_at": "2026-12-13T20:00:00Z",
-      "views": 744,
-      "story_set": "shared_plaza_set"
     }
   ]
 }

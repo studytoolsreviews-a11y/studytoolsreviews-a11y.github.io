@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-25T19:39:22Z",
+  "updated_at": "2026-12-26T18:14:05Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "wiki_boarding_transport",
+      "title": "Escalators Are Faster Backward",
+      "niche": "decision_paradoxes",
+      "story_set": "escalator_station_set",
+      "diorama": "crowd_bottleneck",
+      "duration_sec": 17.9,
+      "renderedAt": "2026-12-25T19:39:22Z",
+      "youtube_url": "https://www.youtube.com/shorts/XxhAqxGaKSc",
+      "tiktok_caption": "Escalators Are Faster Backward\n\nWould you walk backward on an escalator?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Escalators Are Faster Backward — explained in AskOrson Story-3D.\n\nWould you walk backward on an escalator?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "wiki_desire_path",
       "title": "Follow the Path, Not the Plan",
