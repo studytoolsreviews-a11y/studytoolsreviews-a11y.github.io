@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-26T18:14:05Z",
+  "updated_at": "2026-12-27T18:40:20Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "wiki_congestion_pricing",
+      "title": "Charge to Drive, Cities Speed Up",
+      "niche": "decision_paradoxes",
+      "story_set": "zipper_highway_set",
+      "diorama": "zipper_merge",
+      "duration_sec": 22.6,
+      "renderedAt": "2026-12-26T18:14:05Z",
+      "youtube_url": "https://www.youtube.com/shorts/NN45Wcb2Xug",
+      "tiktok_caption": "Charge to Drive, Cities Speed Up\n\nWould you pay to drive?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Charge to Drive, Cities Speed Up — explained in AskOrson Story-3D.\n\nWould you pay to drive?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "wiki_boarding_transport",
       "title": "Escalators Are Faster Backward",
