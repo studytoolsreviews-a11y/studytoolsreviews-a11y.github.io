@@ -1,18 +1,18 @@
 {
-  "timestamp_utc": "2026-12-27T18:39:51Z",
-  "file": "askorson3d_wiki_self_checkout_1798396484.mp4",
-  "sha256": "19f2c8a5d222c2f0eea360647d5047f09ac40712fcc21cde09cfa1f371e40067",
-  "episode_id": "wiki_self_checkout",
-  "diorama": "crowd_bottleneck",
-  "story_set": "checkout_queue_set",
-  "title": "Why the Long Line Is Faster",
+  "timestamp_utc": "2026-12-28T23:55:39Z",
+  "file": "askorson3d_wiki_bus_rapid_transit_1798501635.mp4",
+  "sha256": "e4b01d088e1e5fc27d654d2904fdc64b0206d240a9e213b9602277a84eba402d",
+  "episode_id": "wiki_bus_rapid_transit",
+  "diorama": "bus_bunching",
+  "story_set": "bus_avenue_set",
+  "title": "Pay First, Ride Faster",
   "passed": true,
   "stage": "qa_verify",
   "failures": [],
   "warnings": [],
   "metrics": {
-    "size_mb": 9.95,
-    "duration_sec": 18.83,
+    "size_mb": 9.45,
+    "duration_sec": 17.23,
     "video_codec": "h264",
     "width": 1080,
     "height": 1920,
@@ -23,33 +23,33 @@
     "audio_codec": "aac",
     "audio_channels": 2,
     "audio_sample_rate": 48000,
-    "lufs": -14.06,
-    "true_peak_dbtp": -1.35,
-    "lra_lu": 2.5,
+    "lufs": -14.2,
+    "true_peak_dbtp": -1.36,
+    "lra_lu": 1.8,
     "long_silence_count": 0,
     "black_segment_count": 0,
-    "opening_ssim": 0.7133,
+    "opening_ssim": 0.7389,
     "frame_samples": [
       {
         "t_sec": 0.15,
-        "mean_luma": 89.64,
-        "std_luma": 70.82,
-        "dark_pct": 14.9,
-        "laplacian_var": 1696.99
+        "mean_luma": 47.05,
+        "std_luma": 53.79,
+        "dark_pct": 25.21,
+        "laplacian_var": 1198.9
       },
       {
-        "t_sec": 8.47,
-        "mean_luma": 92.19,
-        "std_luma": 63.28,
-        "dark_pct": 9.71,
-        "laplacian_var": 1103.0
+        "t_sec": 7.75,
+        "mean_luma": 52.76,
+        "std_luma": 49.55,
+        "dark_pct": 20.7,
+        "laplacian_var": 874.15
       },
       {
-        "t_sec": 14.69,
-        "mean_luma": 96.77,
-        "std_luma": 61.22,
-        "dark_pct": 9.05,
-        "laplacian_var": 1031.69
+        "t_sec": 13.44,
+        "mean_luma": 56.44,
+        "std_luma": 50.99,
+        "dark_pct": 18.17,
+        "laplacian_var": 920.0
       }
     ]
   }

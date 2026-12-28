@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T18:40:23Z",
+  "generated_at": "2026-12-28T23:56:07Z",
   "run": {
     "event": "schedule",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/52152363666"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/52407209479"
   },
-  "next_slot_utc": "2026-12-27T20:00:00Z",
-  "scheduled_waiting": true,
-  "last_published_at": "2026-12-26T20:00:00Z",
+  "next_slot_utc": "2026-12-29T20:00:00Z",
+  "scheduled_waiting": false,
+  "last_published_at": "2026-12-28T23:56:02Z",
   "totals": {
-    "videos": 54,
-    "views": 20636,
-    "views_7d": 653
+    "videos": 56,
+    "views": 20670,
+    "views_7d": 681
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -27,11 +27,25 @@
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-27T18:39:51Z",
-    "title": "Why the Long Line Is Faster",
+    "at": "2026-12-28T23:55:39Z",
+    "title": "Pay First, Ride Faster",
     "failures": 0
   },
   "videos": [
+    {
+      "title": "Pay First, Ride Faster",
+      "url": "https://www.youtube.com/shorts/62-XUh9JqKY",
+      "published_at": "2026-12-28T23:56:02Z",
+      "views": 0,
+      "story_set": "bus_avenue_set"
+    },
+    {
+      "title": "Why the Long Line Is Faster",
+      "url": "https://www.youtube.com/shorts/yVhBYw8TQKY",
+      "published_at": "2026-12-27T20:00:00Z",
+      "views": 32,
+      "story_set": "checkout_queue_set"
+    },
     {
       "title": "Charge to Drive, Cities Speed Up",
       "url": "https://www.youtube.com/shorts/NN45Wcb2Xug",
@@ -50,7 +64,7 @@
       "title": "Follow the Path, Not the Plan",
       "url": "https://www.youtube.com/shorts/TN0Up7x_f44",
       "published_at": "2026-12-24T19:45:58Z",
-      "views": 190,
+      "views": 191,
       "story_set": "shared_plaza_set"
     },
     {
@@ -85,7 +99,7 @@
       "title": "Why Painted Crosswalks Can Make Streets Riskier",
       "url": "https://www.youtube.com/shorts/kZPQXiwi3rk",
       "published_at": "2026-12-19T20:00:00Z",
-      "views": 4,
+      "views": 5,
       "story_set": "shared_plaza_set"
     },
     {
@@ -101,20 +115,6 @@
       "published_at": "2026-12-17T20:00:00Z",
       "views": 1196,
       "story_set": "checkout_queue_set"
-    },
-    {
-      "title": "Why Removing Elevator Buttons Can Make Rides Faster",
-      "url": "https://www.youtube.com/shorts/-x72x13L2e4",
-      "published_at": "2026-12-16T20:00:00Z",
-      "views": 1078,
-      "story_set": "elevator_lobby_set"
-    },
-    {
-      "title": "Why Lowering Speed Limits Makes Highways Faster",
-      "url": "https://www.youtube.com/shorts/1umOk8vqCCU",
-      "published_at": "2026-12-15T20:00:00Z",
-      "views": 607,
-      "story_set": "zipper_highway_set"
     }
   ]
 }

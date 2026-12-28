@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-27T18:40:20Z",
+  "updated_at": "2026-12-28T23:56:02Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "wiki_bus_rapid_transit",
+      "title": "Pay First, Ride Faster",
+      "niche": "decision_paradoxes",
+      "story_set": "bus_avenue_set",
+      "diorama": "bus_bunching",
+      "duration_sec": 17.2,
+      "renderedAt": "2026-12-28T23:56:02Z",
+      "youtube_url": "https://www.youtube.com/shorts/62-XUh9JqKY",
+      "tiktok_caption": "Pay First, Ride Faster\n\nWould you pay before boarding?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Pay First, Ride Faster — explained in AskOrson Story-3D.\n\nWould you pay before boarding?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
+    {
+      "episode_id": "wiki_self_checkout",
+      "title": "Why the Long Line Is Faster",
+      "niche": "decision_paradoxes",
+      "story_set": "checkout_queue_set",
+      "diorama": "crowd_bottleneck",
+      "duration_sec": 18.8,
+      "renderedAt": "2026-12-27T18:40:20Z",
+      "youtube_url": "https://www.youtube.com/shorts/yVhBYw8TQKY",
+      "tiktok_caption": "Why the Long Line Is Faster\n\nIs the long line really faster?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Why the Long Line Is Faster — explained in AskOrson Story-3D.\n\nIs the long line really faster?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "wiki_congestion_pricing",
       "title": "Charge to Drive, Cities Speed Up",
