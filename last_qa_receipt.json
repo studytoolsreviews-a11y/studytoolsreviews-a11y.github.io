@@ -1,20 +1,18 @@
 {
-  "timestamp_utc": "2026-12-29T21:00:45Z",
-  "file": "askorson3d_wiki_diverging_diamond_i_1798577625.mp4",
-  "sha256": "60d57021d186045b2b0b656a8b1eca736a03bd7dea489688d57622c79c9ce0ce",
-  "episode_id": "wiki_diverging_diamond_in",
+  "timestamp_utc": "2026-12-29T22:30:29Z",
+  "file": "askorson3d_wiki_pedestrian_scramble_1798582990.mp4",
+  "sha256": "ccac694c946223d76c0a7962a2a6ea7d07d4f49fc8a6734e2e0dfd7e5fe35e16",
+  "episode_id": "wiki_pedestrian_scramble",
   "diorama": "shared_space",
   "story_set": "shared_plaza_set",
-  "title": "Drive Left. Get Through Faster.",
-  "passed": false,
+  "title": "Why Crossing All at Once Moves More People",
+  "passed": true,
   "stage": "qa_verify",
-  "failures": [
-    "Audio True Peak too hot / clipping risk: 0.57 dBTP (must be <= -0.8)"
-  ],
+  "failures": [],
   "warnings": [],
   "metrics": {
-    "size_mb": 9.26,
-    "duration_sec": 15.37,
+    "size_mb": 9.68,
+    "duration_sec": 16.1,
     "video_codec": "h264",
     "width": 1080,
     "height": 1920,
@@ -25,33 +23,33 @@
     "audio_codec": "aac",
     "audio_channels": 2,
     "audio_sample_rate": 48000,
-    "lufs": -14.01,
-    "true_peak_dbtp": 0.57,
+    "lufs": -14.2,
+    "true_peak_dbtp": -1.27,
     "lra_lu": 1.7,
     "long_silence_count": 0,
     "black_segment_count": 0,
-    "opening_ssim": 0.6171,
+    "opening_ssim": 0.617,
     "frame_samples": [
       {
         "t_sec": 0.15,
-        "mean_luma": 97.91,
-        "std_luma": 62.46,
-        "dark_pct": 13.79,
-        "laplacian_var": 2007.14
+        "mean_luma": 97.79,
+        "std_luma": 64.68,
+        "dark_pct": 14.78,
+        "laplacian_var": 2030.37
       },
       {
-        "t_sec": 6.92,
-        "mean_luma": 100.99,
-        "std_luma": 56.3,
-        "dark_pct": 11.92,
-        "laplacian_var": 1275.83
+        "t_sec": 7.25,
+        "mean_luma": 102.65,
+        "std_luma": 56.66,
+        "dark_pct": 11.77,
+        "laplacian_var": 1354.57
       },
       {
-        "t_sec": 11.99,
-        "mean_luma": 100.76,
-        "std_luma": 55.89,
-        "dark_pct": 11.33,
-        "laplacian_var": 1186.67
+        "t_sec": 12.56,
+        "mean_luma": 105.05,
+        "std_luma": 55.75,
+        "dark_pct": 10.23,
+        "laplacian_var": 1244.39
       }
     ]
   }

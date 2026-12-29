@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T23:56:02Z",
+  "updated_at": "2026-12-29T22:30:51Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "wiki_pedestrian_scramble",
+      "title": "Why Crossing All at Once Moves More People",
+      "niche": "decision_paradoxes",
+      "story_set": "shared_plaza_set",
+      "diorama": "shared_space",
+      "duration_sec": 16.1,
+      "renderedAt": "2026-12-29T22:30:51Z",
+      "youtube_url": "https://www.youtube.com/shorts/7PgrT0Z1Rcg",
+      "tiktok_caption": "Why Crossing All at Once Moves More People\n\nWould you cross diagonally?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Why Crossing All at Once Moves More People — explained in AskOrson Story-3D.\n\nWould you cross diagonally?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "wiki_bus_rapid_transit",
       "title": "Pay First, Ride Faster",
