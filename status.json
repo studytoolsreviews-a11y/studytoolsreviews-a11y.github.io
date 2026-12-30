@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T22:30:55Z",
+  "generated_at": "2026-12-30T20:25:55Z",
   "run": {
     "event": "schedule",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/52624529889"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/52831000887"
   },
-  "next_slot_utc": "2026-12-30T20:00:00Z",
+  "next_slot_utc": "2026-12-31T20:00:00Z",
   "scheduled_waiting": false,
-  "last_published_at": "2026-12-29T22:30:51Z",
+  "last_published_at": "2026-12-30T20:25:52Z",
   "totals": {
-    "videos": 57,
-    "views": 20918,
-    "views_7d": 762
+    "videos": 58,
+    "views": 20923,
+    "views_7d": 474
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -27,16 +27,23 @@
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-29T22:30:29Z",
-    "title": "Why Crossing All at Once Moves More People",
+    "at": "2026-12-30T20:25:32Z",
+    "title": "Doors Make Trains Leave Faster",
     "failures": 0
   },
   "videos": [
     {
+      "title": "Doors Make Trains Leave Faster",
+      "url": "https://www.youtube.com/shorts/3Ud3885Ng48",
+      "published_at": "2026-12-30T20:25:52Z",
+      "views": 0,
+      "story_set": "escalator_station_set"
+    },
+    {
       "title": "Why Crossing All at Once Moves More People",
       "url": "https://www.youtube.com/shorts/7PgrT0Z1Rcg",
       "published_at": "2026-12-29T22:30:51Z",
-      "views": 0,
+      "views": 3,
       "story_set": "shared_plaza_set"
     },
     {
@@ -108,13 +115,6 @@
       "published_at": "2026-12-19T20:00:00Z",
       "views": 5,
       "story_set": "shared_plaza_set"
-    },
-    {
-      "title": "Why Deleting Half the Bus Stops Speeds Up Commutes",
-      "url": "https://www.youtube.com/shorts/XliGF1I8wDE",
-      "published_at": "2026-12-18T20:00:00Z",
-      "views": 762,
-      "story_set": "bus_avenue_set"
     }
   ]
 }
