@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-30T20:25:52Z",
+  "updated_at": "2026-12-31T22:04:42Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "wiki_traffic_wave",
+      "title": "Drive Faster. Get Stuck.",
+      "niche": "decision_paradoxes",
+      "story_set": "zipper_highway_set",
+      "diorama": "zipper_merge",
+      "duration_sec": 15.6,
+      "renderedAt": "2026-12-31T22:04:42Z",
+      "youtube_url": "https://www.youtube.com/shorts/FkqE8_mDY7g",
+      "tiktok_caption": "Drive Faster. Get Stuck.\n\nWhy does traffic move slower when you speed?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "Drive Faster. Get Stuck. — explained in AskOrson Story-3D.\n\nWhy does traffic move slower when you speed?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "wiki_platform_screen_door",
       "title": "Doors Make Trains Leave Faster",

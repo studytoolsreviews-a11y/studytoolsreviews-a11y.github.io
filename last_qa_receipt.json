@@ -1,20 +1,18 @@
 {
-  "timestamp_utc": "2026-12-31T20:43:23Z",
-  "file": "askorson3d_wiki_braess_s_paradox_1798749468.mp4",
-  "sha256": "4e6c499046d17d8b82cb86318e8e28b205ff3b6a3c30e94164c4face8eedb1c2",
-  "episode_id": "wiki_braess_s_paradox",
+  "timestamp_utc": "2026-12-31T22:04:22Z",
+  "file": "askorson3d_wiki_traffic_wave_1798754345.mp4",
+  "sha256": "922bafe63684b33f49228a824129245af886aba97b7e7bcf0c8031d4ec8b276e",
+  "episode_id": "wiki_traffic_wave",
   "diorama": "zipper_merge",
   "story_set": "zipper_highway_set",
-  "title": "Add a Road. Slow All.",
-  "passed": false,
+  "title": "Drive Faster. Get Stuck.",
+  "passed": true,
   "stage": "qa_verify",
-  "failures": [
-    "Short duration out of safe 15-59s window (14.50s)"
-  ],
+  "failures": [],
   "warnings": [],
   "metrics": {
-    "size_mb": 8.79,
-    "duration_sec": 14.5,
+    "size_mb": 9.33,
+    "duration_sec": 15.6,
     "video_codec": "h264",
     "width": 1080,
     "height": 1920,
@@ -25,33 +23,33 @@
     "audio_codec": "aac",
     "audio_channels": 2,
     "audio_sample_rate": 48000,
-    "lufs": -14.15,
-    "true_peak_dbtp": -1.36,
+    "lufs": -14.11,
+    "true_peak_dbtp": -1.35,
     "lra_lu": 1.9,
     "long_silence_count": 0,
     "black_segment_count": 0,
-    "opening_ssim": 0.7022,
+    "opening_ssim": 0.7026,
     "frame_samples": [
       {
         "t_sec": 0.15,
-        "mean_luma": 104.04,
-        "std_luma": 71.63,
-        "dark_pct": 20.67,
-        "laplacian_var": 1682.14
+        "mean_luma": 106.35,
+        "std_luma": 71.53,
+        "dark_pct": 21.19,
+        "laplacian_var": 1734.2
       },
       {
-        "t_sec": 6.53,
-        "mean_luma": 109.4,
-        "std_luma": 60.85,
-        "dark_pct": 13.78,
-        "laplacian_var": 1351.0
+        "t_sec": 7.02,
+        "mean_luma": 109.25,
+        "std_luma": 60.69,
+        "dark_pct": 13.89,
+        "laplacian_var": 1269.36
       },
       {
-        "t_sec": 11.31,
-        "mean_luma": 107.36,
-        "std_luma": 61.66,
-        "dark_pct": 16.15,
-        "laplacian_var": 1184.8
+        "t_sec": 12.17,
+        "mean_luma": 107.3,
+        "std_luma": 61.71,
+        "dark_pct": 15.9,
+        "laplacian_var": 1270.26
       }
     ]
   }
