@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T22:04:46Z",
+  "generated_at": "2027-01-01T21:02:42Z",
   "run": {
     "event": "schedule",
     "outcome": "",
-    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/53043834293"
+    "url": "https://github.com/studytoolsreviews-a11y/ai-tools-affiliate/actions/runs/53197693803"
   },
-  "next_slot_utc": "2027-01-01T20:00:00Z",
+  "next_slot_utc": "2027-01-02T20:00:00Z",
   "scheduled_waiting": false,
-  "last_published_at": "2026-12-31T22:04:42Z",
+  "last_published_at": "2027-01-01T21:02:38Z",
   "totals": {
-    "videos": 59,
-    "views": 21187,
-    "views_7d": 547
+    "videos": 60,
+    "views": 21193,
+    "views_7d": 552
   },
   "best": {
     "title": "Why Deleting a Road Fixes Traffic",
@@ -27,11 +27,18 @@
   },
   "qa": {
     "passed": true,
-    "at": "2026-12-31T22:04:22Z",
-    "title": "Drive Faster. Get Stuck.",
+    "at": "2027-01-01T21:02:14Z",
+    "title": "One Line is Fairer",
     "failures": 0
   },
   "videos": [
+    {
+      "title": "One Line is Fairer",
+      "url": "https://www.youtube.com/shorts/O5n7_1hX7iU",
+      "published_at": "2027-01-01T21:02:38Z",
+      "views": 0,
+      "story_set": "checkout_queue_set"
+    },
     {
       "title": "Drive Faster. Get Stuck.",
       "url": "https://www.youtube.com/shorts/FkqE8_mDY7g",
@@ -43,14 +50,14 @@
       "title": "Doors Make Trains Leave Faster",
       "url": "https://www.youtube.com/shorts/3Ud3885Ng48",
       "published_at": "2026-12-30T20:25:52Z",
-      "views": 257,
+      "views": 259,
       "story_set": "escalator_station_set"
     },
     {
       "title": "Why Crossing All at Once Moves More People",
       "url": "https://www.youtube.com/shorts/7PgrT0Z1Rcg",
       "published_at": "2026-12-29T22:30:51Z",
-      "views": 4,
+      "views": 7,
       "story_set": "shared_plaza_set"
     },
     {
@@ -108,13 +115,6 @@
       "published_at": "2026-12-21T23:28:54Z",
       "views": 3,
       "story_set": "zipper_highway_set"
-    },
-    {
-      "title": "Why Blocking a Subway Hall Clears Crowds Faster",
-      "url": "https://www.youtube.com/shorts/FwLPFLkieRk",
-      "published_at": "2026-12-20T20:00:00Z",
-      "views": 2,
-      "story_set": "escalator_station_set"
     }
   ]
 }

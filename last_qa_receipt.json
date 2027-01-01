@@ -1,18 +1,18 @@
 {
-  "timestamp_utc": "2026-12-31T22:04:22Z",
-  "file": "askorson3d_wiki_traffic_wave_1798754345.mp4",
-  "sha256": "922bafe63684b33f49228a824129245af886aba97b7e7bcf0c8031d4ec8b276e",
-  "episode_id": "wiki_traffic_wave",
-  "diorama": "zipper_merge",
-  "story_set": "zipper_highway_set",
-  "title": "Drive Faster. Get Stuck.",
+  "timestamp_utc": "2027-01-01T21:02:14Z",
+  "file": "askorson3d_wiki_little_s_law_1798837040.mp4",
+  "sha256": "7d669f85552dfde65217f492432e842d714a9f376637fbfa845b0796b42111e4",
+  "episode_id": "wiki_little_s_law",
+  "diorama": "crowd_bottleneck",
+  "story_set": "checkout_queue_set",
+  "title": "One Line is Fairer",
   "passed": true,
   "stage": "qa_verify",
   "failures": [],
   "warnings": [],
   "metrics": {
-    "size_mb": 9.33,
-    "duration_sec": 15.6,
+    "size_mb": 8.98,
+    "duration_sec": 16.7,
     "video_codec": "h264",
     "width": 1080,
     "height": 1920,
@@ -23,33 +23,33 @@
     "audio_codec": "aac",
     "audio_channels": 2,
     "audio_sample_rate": 48000,
-    "lufs": -14.11,
-    "true_peak_dbtp": -1.35,
-    "lra_lu": 1.9,
+    "lufs": -14.1,
+    "true_peak_dbtp": -1.22,
+    "lra_lu": 2.0,
     "long_silence_count": 0,
     "black_segment_count": 0,
-    "opening_ssim": 0.7026,
+    "opening_ssim": 0.716,
     "frame_samples": [
       {
         "t_sec": 0.15,
-        "mean_luma": 106.35,
-        "std_luma": 71.53,
-        "dark_pct": 21.19,
-        "laplacian_var": 1734.2
+        "mean_luma": 88.44,
+        "std_luma": 71.36,
+        "dark_pct": 14.69,
+        "laplacian_var": 1681.7
       },
       {
-        "t_sec": 7.02,
-        "mean_luma": 109.25,
-        "std_luma": 60.69,
-        "dark_pct": 13.89,
-        "laplacian_var": 1269.36
+        "t_sec": 7.51,
+        "mean_luma": 91.17,
+        "std_luma": 64.29,
+        "dark_pct": 9.46,
+        "laplacian_var": 1118.62
       },
       {
-        "t_sec": 12.17,
-        "mean_luma": 107.3,
-        "std_luma": 61.71,
-        "dark_pct": 15.9,
-        "laplacian_var": 1270.26
+        "t_sec": 13.03,
+        "mean_luma": 95.67,
+        "std_luma": 63.21,
+        "dark_pct": 9.42,
+        "laplacian_var": 1124.74
       }
     ]
   }

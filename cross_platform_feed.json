@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-31T22:04:42Z",
+  "updated_at": "2027-01-01T21:02:38Z",
   "channel_name": "AskOrson Story-3D Studio",
   "format": "AskOrson Story-3D v12 (30-35s High-Retention Loop)",
   "items": [
+    {
+      "episode_id": "wiki_little_s_law",
+      "title": "One Line is Fairer",
+      "niche": "decision_paradoxes",
+      "story_set": "checkout_queue_set",
+      "diorama": "crowd_bottleneck",
+      "duration_sec": 16.7,
+      "renderedAt": "2027-01-01T21:02:38Z",
+      "youtube_url": "https://www.youtube.com/shorts/O5n7_1hX7iU",
+      "tiktok_caption": "One Line is Fairer\n\nWhich line is better?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #math #3danimation #learnontiktok",
+      "reels_caption": "One Line is Fairer — explained in AskOrson Story-3D.\n\nWhich line is better?\n\nMore 3D paradox tools & resources — link in bio.\n#askorson #paradox #gametheory #3danimation #visualexplainer #reels"
+    },
     {
       "episode_id": "wiki_traffic_wave",
       "title": "Drive Faster. Get Stuck.",
